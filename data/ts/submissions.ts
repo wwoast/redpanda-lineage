@@ -96,6 +96,7 @@ function convertJsonToPanda(
     commitdate: standardDate(),
     gender: entityJson.gender,
     species: entityJson.species,
+    type: "panda",
     zoo: zooString
   }
   output["language.order"] = distinct([entityJson.language, "en"]).join(", ")
@@ -132,6 +133,7 @@ function convertJsonToPhoto(
     output[`photo.${naturalIndex}.commitdate`] = standardDate()
     output[`photo.${naturalIndex}.link`] = guessLink
     if (entityJson.type == "photo") {
+      output.type = "photo"
       output[`photo.${naturalIndex}.tags`] = entityJson.tags.length > 0
         ? entityJson.tags.join(", ")
         : " "   // makes manual text input for tags slightly easier in vim
@@ -172,6 +174,7 @@ function convertJsonToZoo(
     latitude: entityJson.latitude.toString(),
     longitude: entityJson.longitude.toString(),
     map: "<Google-Maps-Link>",
+    type: "zoo",
     website: entityJson.website
   }
   output["country.name"] = entityJson.country
@@ -298,7 +301,7 @@ function displayImages(photoPaths: string[]) {
 }
 
 /** Get the vertex photo matching the given Instagram locator, if it exists */
-function findInstagramLocator(dataset: Dataset, id: number | string, locator?: string) {
+function findInstagramLocator(dataset: Dataset, id: string, locator?: string) {
   if (!locator)
     return
   // Coerce strings to numbers for now if needed
@@ -429,6 +432,8 @@ function mergeConfiguration(dataset: Dataset, result: ProcessedEntity) {
     case "panda": {
       fragment.path = getLocationPathForNewPanda(dataset, fragment)
       delete fragment._notes
+      // @ts-ignore serialized final .txt INI files doesn't keep the type field
+      delete fragment.type
       dataset.writeEntityToDisk(fragment)
       return {
         "config": fragment.path,
@@ -455,6 +460,8 @@ function mergeConfiguration(dataset: Dataset, result: ProcessedEntity) {
       } else {
         fragment.photos.forEach(photo => matchingVertex.photos.push(photo))
       }
+      // @ts-ignore serialized final .txt INI files doesn't keep the type field
+      delete fragment.type
       // Render the modified entity back to disk
       dataset.writeEntityToDisk(matchingVertex)
       const newPhoto = fragment.photos.shift() as Photo
@@ -471,6 +478,8 @@ function mergeConfiguration(dataset: Dataset, result: ProcessedEntity) {
       delete fragment._zoofilename
       delete fragment["country.folder"]
       delete fragment["country.name"]
+      // @ts-ignore serialized final .txt INI files doesn't keep the type field
+      delete fragment.type
       dataset.writeEntityToDisk(fragment)
       return {
         "config": fragment.path,
@@ -507,8 +516,11 @@ function printConfigFragmentContents(configPath: string) {
 }
 
 type ProcessedEntity = {
+  /** The `.txt` file written by `convertJsonToConfigFragment` */
   config: string,
+  /** List of photo filenames associated with the `config` fragment */
   photos: string[],
+  /** Tell subsequent functions whether the config fragment is retained */
   status: "keep" | "remove"
 }
 /**
