@@ -1243,11 +1243,16 @@ export class Dataset {
         case "family":
           if (edge.probability)
             working.children.push(`${num(edge._in._id)} ${edge.probability}`)
+          else if (["none", "unknown"].includes(edge._in._id))
+            working.children.push(edge._in._id)
           else
             working.children.push(`${num(edge._in._id)}`)
           break
         case "litter":
-          working.litter.push(`${num(edge._in._id)}`)
+          if (["none", "unknown"].includes(edge._in._id))
+            working.children.push(edge._in._id)
+          else
+            working.litter.push(`${num(edge._in._id)}`)
           break
         case "zoo":
           if (edge._in._id.startsWith("zoo"))
