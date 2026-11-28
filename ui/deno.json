@@ -11,6 +11,7 @@
     "jsx": "react",
     "jsxFactory": "h",
     "jsxFragmentFactory": "Fragment",
+    "types": ["../data/types/dagoba.d.ts", "../data/types/lineage.d.ts"]
   },
   "imports": {
     "@dependencies/html5-qrcode": "./js/html5-qrcode.js",

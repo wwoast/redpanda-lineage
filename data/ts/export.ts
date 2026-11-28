@@ -1,5 +1,3 @@
-import type { Vertex } from '@redpanda-lineage/data/dagoba'
-
 /**
  * Shared functions used by all the RPF projects. When moving to prefix-ids,
  * the `num()` function I had in `@redpanda-lineage/ui/ts/pandas.ts` was needed
@@ -30,7 +28,7 @@ export function num(prefixId: string) {
     : prefixId
   const numericId = parseInt(suffix)
   if (isNaN(numericId))
-    throw new Error(`TODO: ${prefixId} value or suffix is not numeric`)
+    throw new Error(`TODO: "${prefixId}": value or suffix is not numeric`)
   return numericId
 }
 

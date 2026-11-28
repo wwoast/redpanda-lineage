@@ -277,6 +277,8 @@ async function createSubmissionsBranch(dataset: Dataset, results: ProcessedEntit
     // Any changed files get added to the commit
     for (const path of changed)
       await repo.index.add(path)
+  } catch(error) {
+    throw error
   } finally {
     const commitMessage = messages.join("\n")
     await repo.commit.create({all: true, subject: commitMessage})
