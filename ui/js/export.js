@@ -19,7 +19,7 @@ export function isEmpty(obj) {
 /** Take a prefixed ID like `panda.100` and return 100 */ export function num(prefixId) {
   const suffix = prefixId.includes(".") ? prefixId.split(".").pop() ?? "" : prefixId;
   const numericId = parseInt(suffix);
-  if (isNaN(numericId)) throw new Error(`TODO: ${prefixId} value or suffix is not numeric`);
+  if (isNaN(numericId)) throw new Error(`TODO: "${prefixId}": value or suffix is not numeric`);
   return numericId;
 }
 /** 
