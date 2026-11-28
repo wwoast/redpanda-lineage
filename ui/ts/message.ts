@@ -511,13 +511,13 @@ export const Text: Record<string, Record<Language, string>> = {
     "zh": `组合搜索:<INSERTNUM>相片。`
   },
   "tag_subject": {
-    "en": `<INSERTNUM> <INSERTNAME> photos tagged <INSERTEMOJI> <INSERTTAG>.`,
-    "es": `<INSERTNUM> fotos <INSERTNAME> etiquetadas con la palabra <INSERTTAG>.`,
-    "ja": `<INSERTNUM>枚の<INSERTNAME>の<INSERTEMOJI><INSERTTAG>。`,
-    "ko": `<INSERTNUM>장의 <INSERTNAME> 사진이 <INSERTEMOJI> <INSERTTAG>으로(로) 태그되었습니다.`,
-    "ne": `<INSERTNUM> <INSERTNAME> फोटोहरू ट्याग गरियो <INSERTEMOJI> <INSERTTAG>।`,
-    "pt": `<INSERTNUM> <INSERTNAME> fotos etiquetadas com <INSERTEMOJI> <INSERTTAG>.`,
-    "zh": `<INSERTNUM>张<INSERTNAME><INSERTEMOJI><INSERTTAG>的照片`
+    "en": `<INSERTNUM> *<INSERTNAME>* photos tagged <INSERTEMOJI> **<INSERTTAG>**.`,
+    "es": `<INSERTNUM> fotos *<INSERTNAME>* etiquetadas con la palabra **<INSERTTAG>**.`,
+    "ja": `<INSERTNUM>枚の*<INSERTNAME>*の<INSERTEMOJI>**<INSERTTAG>**。`,
+    "ko": `<INSERTNUM>장의 *<INSERTNAME>* 사진이 <INSERTEMOJI> **<INSERTTAG>**으로(로) 태그되었습니다.`,
+    "ne": `<INSERTNUM> *<INSERTNAME>* फोटोहरू ट्याग गरियो <INSERTEMOJI> **<INSERTTAG>**।`,
+    "pt": `<INSERTNUM> *<INSERTNAME>* fotos etiquetadas com <INSERTEMOJI> **<INSERTTAG>**.`,
+    "zh": `<INSERTNUM>张*<INSERTNAME>*<INSERTEMOJI>**<INSERTTAG>**的照片`
   },
   "trick_or_treat": {
     "en": `${Emoji.pumpkin} Trick or Treat! ${Emoji.pumpkin}`,
@@ -600,6 +600,22 @@ export const Text: Record<string, Record<Language, string>> = {
     "pt": `${Emoji.truck} Partiram recentemente`,
     "zh": `${Emoji.truck} 最近离开`
   }
+}
+
+/** Put strings or JSX-rendered Elements inside an existing DOM element. */
+function formatTextWrapper(container: Element, text: string) {
+  // Post-process bold and italics in the text
+  const content = render(FormatText({
+    "text": text
+  }))
+  // The rendering step makes strings out of JSX Fragments, so I need to make
+  // them nodes so that appendChild even makes sense. 
+  content.forEach((element: string | Element) => {
+    if (typeof element === "string")
+      container.appendChild(document.createTextNode(element))
+    else
+      container.appendChild(element)
+  })
 }
 
 /**
@@ -686,9 +702,6 @@ export function closed(date: string) {
  * Draw a header for crediting someone's photos contribution with the correct
  * language setting, with the name in italics and the photo count in boldface.
  * If someone has contributed a lot of photos, they get a special emoji header.
- * 
- * TODO-JSX: make this only return text and use the contents of these messages
- * inside the JSX components.
  */
 export function credit(credit: string | undefined, count: number) {
   if (credit == undefined)
@@ -702,38 +715,24 @@ export function credit(credit: string | undefined, count: number) {
       else return Emoji.gift
     })
   // Post-process bold and italics in the text
-  const content = render(FormatText({
-    "text": text
-  }))
-  // The rendering step makes strings out of JSX Fragments, so I need to make
-  // them nodes so that appendChild even makes sense. 
-  content.forEach((element: string | Element) => {
-    if (typeof element === "string")
-      p.appendChild(document.createTextNode(element))
-    else
-      p.appendChild(element)
-  })
+  formatTextWrapper(p, text)
   return shrinkBoxMessage("creditSummary", p)
 }
 
 /** 
  * Draw a header for crediting someone's photos contribution with the correct
  * language setting.
- * 
- * TODO-UI: pass through post-processing for count (bold) and user (italics)
  */
 export function creditSingleFilter(credit: string | undefined, filter: string, count: number) {
   if (credit == undefined)
     credit = Defaults.unknown[Env.language]
   filter = Language.capitalNames(filter)
   const p = document.createElement('p')
-  const msg = document.createTextNode(
-    Text.credit_animal_filter_single[Env.language]
-      .replace('<INSERTUSER>', credit)
-      .replace('<INSERTNUMBER>', count.toString())
-      .replace('<INSERTNAME>', filter)
-  )
-  p.appendChild(msg)
+  const text = Text.credit_animal_filter_single[Env.language]
+    .replace('<INSERTUSER>', credit)
+    .replace('<INSERTNUMBER>', count.toString())
+    .replace('<INSERTNAME>', filter)
+  formatTextWrapper(p, text)
   return shrinkBoxMessage("creditSummary", p)
 }
 
@@ -1072,17 +1071,14 @@ export function tag_subject(num: number, name: string | undefined, emoji: string
   else
     near_tag = Polyglots[tag][Env.language][0]
   const p = document.createElement('p')
-  // TODO-UI: name is italics, tag is bold. Use markdown and then postprocess
-  // into bold/italics elements
-  let msgText = Text.tag_subject[Env.language]
+  let text = Text.tag_subject[Env.language]
     .replace('<INSERTNUM>', num.toString())
     .replace('<INSERTNAME>', name)
     .replace('<INSERTEMOJI>', emoji)
     .replace('<INSERTTAG>', near_tag)
   if (num == 1)
-    msgText = Language.unpluralize([msgText]).join(" ")
-  const msg = document.createTextNode(msgText)
-  p.appendChild(msg)
+    text = Language.unpluralize([text]).join(" ")
+  formatTextWrapper(p, text)
   return shrinkBoxMessage("tagSummary", p)
 }
 
