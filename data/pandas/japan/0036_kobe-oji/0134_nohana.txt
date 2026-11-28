@@ -2,7 +2,7 @@
 _id: panda.134
 birthday: 2017/7/31
 birthplace: zoo.41
-children: none
+children: 
 commitdate: 2018/6/27
 en.name: Nohana
 en.nicknames: Flower
@@ -14,7 +14,7 @@ ja.nicknames: none
 ja.oldnames: ノリン
 ja.othernames: ノハナ
 language.order: ja, en
-litter: none
+litter: unknown
 location.1: zoo.41, 2017/7/31
 location.2: zoo.36, 2019/5/22
 photo.1: ig://BcM3yhghY4H/m
@@ -792,11 +792,11 @@ photo.158.author: tomo3700
 photo.158.commitdate: 2020/9/15
 photo.158.link: https://www.instagram.com/tomo3700/
 photo.158.tags: apple time, mofumofu, paws, portrait, whiskers
-photo.159: ig://CFzEp53HzPC/m
+photo.159: cwdc://XTjw04OADQA.jpg
 photo.159.author: mochan8686
 photo.159.commitdate: 2020/11/8
-photo.159.link: https://www.instagram.com/mochan8686/
-photo.159.tags: home, mofumofu, portrait, pumpkin
+photo.159.link: ig://CFzEp53HzPC
+photo.159.tags: home, mofumofu, paws, portrait, pumpkin, sample, whiskers
 photo.160: ig://CGM2xqFhsrl/m
 photo.160.author: i.satosato
 photo.160.commitdate: 2020/11/8
@@ -867,21 +867,21 @@ photo.173.author: riri_panda616
 photo.173.commitdate: 2021/1/14
 photo.173.link: https://www.instagram.com/riri_panda616/
 photo.173.tags: portrait
-photo.174: ig://CJ4crKgH0iv/m
+photo.174: cwdc://Xbug3ZgADQB.jpg
 photo.174.author: mochan8686
 photo.174.commitdate: 2022/6/20
-photo.174.link: https://www.instagram.com/mochan8686/
+photo.174.link: ig://CJ4crKgH0iv
 photo.174.tags: close-up, mofumofu, portrait, sample, whiskers
 photo.175: ig://CKUv0mfB7yv/m
 photo.175.author: akiakiakiko18
 photo.175.commitdate: 2021/2/4
 photo.175.link: https://www.instagram.com/akiakiakiko18/
 photo.175.tags: paws, portrait, standing, tail
-photo.176: ig://CLizzDjHO2F/m
+photo.176: cwdc://XfDPHLmADQC.jpg
 photo.176.author: mochan8686
 photo.176.commitdate: 2021/11/13
-photo.176.link: https://www.instagram.com/mochan8686/
-photo.176.tags: mofumofu, portrait, whiskers
+photo.176.link: ig://CLizzDjHO2F
+photo.176.tags: door, mofumofu, portrait, sample, whiskers
 photo.177: ig://CLpuI1hhyUA/m
 photo.177.author: tomo3700
 photo.177.commitdate: 2021/11/13
