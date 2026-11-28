@@ -969,10 +969,6 @@ export function searchPhotoTags(animal_list, tags, mode, fallback) {
           profilePhoto(animal, 1)
         ];
       }
-      // If no profile photo either, return empty set
-      if (set.length == 1 && Object.values(Defaults.unknown).includes(set[0].author)) {
-        set = [];
-      }
     }
     output = output.concat(set);
   }
