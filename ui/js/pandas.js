@@ -964,10 +964,14 @@ export function searchPhotoTags(animal_list, tags, mode, fallback) {
     }
     if (fallback == "first") {
       // Fallback to profile photo if possible
-      if (set.length == 1 && Object.values(Defaults.unknown).includes(set[0].author)) {
+      if (set.length == 0) {
         set = [
           profilePhoto(animal, 1)
         ];
+        // If no profile photo either, return empty set
+        if (set.length == 1 && Object.values(Defaults.unknown).includes(set[0].author)) {
+          set = [];
+        }
       }
     }
     output = output.concat(set);
