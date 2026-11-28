@@ -1270,8 +1270,6 @@ export class Dataset {
       else
         return list.join(", ")
     }
-    console.log(working.children)
-    console.log(working.litter)
     working.children = arrayFromEdges(working.children)
     working.litter = arrayFromEdges(working.litter)
     // Set the top-level key that will be treated as the section header
