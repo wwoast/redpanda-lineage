@@ -17,16 +17,16 @@ language.order: ja, en
 litter: none
 location.1: zoo.41, 2017/7/31
 location.2: zoo.36, 2019/5/22
-photo.1: ig://BcM3yhghY4H/m
+photo.1: cwdc://WAXXGHhADQA.jpg
 photo.1.author: st00dw00d
 photo.1.commitdate: 2018/7/25
-photo.1.link: https://www.instagram.com/st00dw00d/
-photo.1.tags: baby, mofumofu, portrait, tail
-photo.2: ig://BcM400Yh_qK/m
+photo.1.link: ig://BcM3yhghY4H
+photo.1.tags: baby, mofumofu, portrait, sample, tail
+photo.2: cwdc://WAXZKtRADQB.jpg
 photo.2.author: st00dw00d
 photo.2.commitdate: 2018/7/25
-photo.2.link: https://www.instagram.com/st00dw00d/
-photo.2.tags: baby, standing
+photo.2.link: ig://BcM400Yh_qK
+photo.2.tags: baby, door, paws, portrait, sample, standing
 photo.3: cwdc://WA_4ZRzADQA.jpg
 photo.3.author: hanamaru_redpanda
 photo.3.commitdate: 2018/12/23
