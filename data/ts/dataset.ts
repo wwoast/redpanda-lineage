@@ -1250,7 +1250,7 @@ export class Dataset {
           break
         case "litter":
           if (["none", "unknown"].includes(edge._in._id))
-            working.children.push(edge._in._id)
+            working.litter.push(edge._in._id)
           else
             working.litter.push(`${num(edge._in._id)}`)
           break
@@ -1262,7 +1262,7 @@ export class Dataset {
           console.log(`[dataset] unknown edge type: ${edge._label}`)
       }
     })
-    function arrayFromEdges(list: (number | string)[]) {
+    function arrayFromEdges(list: string[]) {
       if (list.length == 0)
         return "unknown"
       else if (list.length > 1)
@@ -1270,6 +1270,8 @@ export class Dataset {
       else
         return list.join(", ")
     }
+    console.log(working.children)
+    console.log(working.litter)
     working.children = arrayFromEdges(working.children)
     working.litter = arrayFromEdges(working.litter)
     // Set the top-level key that will be treated as the section header
