@@ -38,8 +38,7 @@
   "exports": {},
   "tasks": {
     "build": {
-      "command": "make",
-      "dependencies": ["bundle_nanojsx"]
+      "command": "make"
     },
     "bundle_nanojsx": {
       "command": "esbuild ~/.cache/deno/npm/registry.npmjs.org/nano-jsx/0.2.1/esm/index.js --bundle --format=esm --platform=browser --outfile=./js/nanojsx-0.2.1.js"

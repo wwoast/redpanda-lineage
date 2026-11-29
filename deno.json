@@ -12,7 +12,7 @@
       "command": "deno task -f data build"
     },
     "transpile": {
-      "command": "cd ui && make"
+      "command": "deno task -f ui build"
     },
     "view": {
       "command": "jq '.' ./export/redpanda.json"
