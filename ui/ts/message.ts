@@ -141,33 +141,32 @@ export const Text: Record<string, Record<Language, string>> = {
     "zh": `如果你喜爱小熊猫，请支持小熊猫网络（<INSERTLINK_RPN>）以及你当地的动物园。族谱数据归属于<INSERTLINK_RPF>
            但相关媒介内容（如图片等）版权归属于原作者。布局与设计©2026<INSERTLINK_WASHIMUMU>和<INSERTLINK_WUMPWOAST>`
   },
-  // TODO-UI: translate ja, ne, zh
   "found_animal": {
-    "en": `${Emoji.flower} ${Emoji.see_and_say} <INSERTNAME> has been found and is safe!`,
-    "es": `${Emoji.flower} ${Emoji.see_and_say} ¡<INSERTNAME> ha sido encontrado y está a salvo!`,
-    "ja": `${Emoji.flower} ${Emoji.see_and_say} <INSERTNAME> has been found and is safe!`,
-    "ko": `${Emoji.flower} ${Emoji.see_and_say} <INSERTNAME>이(가) 발견되었습니다!`,
-    "ne": `${Emoji.flower} ${Emoji.see_and_say} <INSERTNAME> has been found and is safe!`,
-    "pt": `${Emoji.flower} ${Emoji.see_and_say} <INSERTNAME> foi encontrado(a) e está a salvo!`,
-    "zh": `${Emoji.flower} ${Emoji.see_and_say} <INSERTNAME> has been found and is safe!`,
+    "en": `${Emoji.flower} ${Emoji.see_and_say} **<INSERTNAME>** has been found and is safe!`,
+    "es": `${Emoji.flower} ${Emoji.see_and_say} ¡**<INSERTNAME>** ha sido encontrado y está a salvo!`,
+    "ja": `${Emoji.flower} ${Emoji.see_and_say} **<INSERTNAME>**が見つかりました。無事です！`,
+    "ko": `${Emoji.flower} ${Emoji.see_and_say} **<INSERTNAME>**이(가) 발견되었습니다!`,
+    "ne": `${Emoji.flower} ${Emoji.see_and_say} **<INSERTNAME>**फेला परेको छ र सुरक्षित छ!`,
+    "pt": `${Emoji.flower} ${Emoji.see_and_say} **<INSERTNAME>** foi encontrado(a) e está a salvo!`,
+    "zh": `${Emoji.flower} ${Emoji.see_and_say} **<INSERTNAME>**已經找到了，很安全！`,
   },
   "goodbye": {
-    "en": `Good-bye, <INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "es": `Hasta siempre, <INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "ja": `ありがとう, <INSERTNAME>。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`,
-    "ko": `안녕... 잘 가,<INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,   
-    "ne": `विदाई, <INSERTNAME> ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "pt": `Adeus, <INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "zh": `后会有期, <INSERTNAME>。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`
+    "en": `Good-bye, **<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "es": `Hasta siempre, **<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "ja": `ありがとう, **<INSERTNAME>**。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`,
+    "ko": `안녕... 잘 가,**<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,   
+    "ne": `विदाई, **<INSERTNAME>** ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "pt": `Adeus, **<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "zh": `后会有期, **<INSERTNAME>**。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`
   },
   "happy_birthday": {
-    "en": `${Emoji.birthday} Happy Birthday, <INSERTNAME>! (<INSERTNUMBER>)`,
-    "es": `${Emoji.birthday} ¡Feliz cumpleaños, <INSERTNAME>! (<INSERTNUMBER>)`,
-    "ja": `${Emoji.birthday} <INSERTNAME>、誕生日おめでとう！（<INSERTNUMBER>歳）`,
-    "ko": `${Emoji.birthday} <INSERTNAME>의 생일을 축하합니다! (<INSERTNUMBER>세)`,
-    "ne": `${Emoji.birthday} जन्मदिनको शुभकामना, <INSERTNAME>! (<INSERTNUMBER>)`,
-    "pt": `${Emoji.birthday} Feliz aniversário, <INSERTNAME>! (<INSERTNUMBER>)`,
-    "zh": `${Emoji.birthday} <INSERTNAME>生日快乐！（<INSERTNUMBER>岁）`
+    "en": `${Emoji.birthday} Happy Birthday, **<INSERTNAME>**! (<INSERTNUMBER>)`,
+    "es": `${Emoji.birthday} ¡Feliz cumpleaños, **<INSERTNAME>**! (<INSERTNUMBER>)`,
+    "ja": `${Emoji.birthday} **<INSERTNAME>**、誕生日おめでとう！（<INSERTNUMBER>歳）`,
+    "ko": `${Emoji.birthday} **<INSERTNAME>**의 생일을 축하합니다! (<INSERTNUMBER>세)`,
+    "ne": `${Emoji.birthday} जन्मदिनको शुभकामना, **<INSERTNAME>**! (<INSERTNUMBER>)`,
+    "pt": `${Emoji.birthday} Feliz aniversário, **<INSERTNAME>**! (<INSERTNUMBER>)`,
+    "zh": `${Emoji.birthday} **<INSERTNAME>**生日快乐！（<INSERTNUMBER>岁）`
   },
   "landing_mothersday": {
     "en": 'Happy Mother’s Day!',
@@ -187,15 +186,14 @@ export const Text: Record<string, Record<Language, string>> = {
     "pt": ", ",
     "zh": "、",
   },
-  // TODO-UI: translate ja ko ne zh values
   "lost_animal": {
-    "en": `${Emoji.alert} ${Emoji.see_and_say} If you see <INSERTNAME>, contact <ZOONAME>: <ZOOCONTACT>`,
-    "es": `${Emoji.alert} ${Emoji.see_and_say} Si ves a <INSERTNAME> contact a <ZOONAME>: <ZOOCONTACT>`,
-    "ja": `${Emoji.alert} ${Emoji.see_and_say} If you see <INSERTNAME>, contact <ZOONAME>: <ZOOCONTACT>`,
-    "ko": `${Emoji.alert} ${Emoji.see_and_say} If you see <INSERTNAME>, contact <ZOONAME>: <ZOOCONTACT>`,
-    "ne": `${Emoji.alert} ${Emoji.see_and_say} If you see <INSERTNAME>, contact <ZOONAME>: <ZOOCONTACT>`,
-    "pt": `${Emoji.alert} ${Emoji.see_and_say} Se vir <INSERTNAME>, contacte <ZOONAME>: <ZOOCONTACT>`,
-    "zh": `${Emoji.alert} ${Emoji.see_and_say} If you see <INSERTNAME>, contact <ZOONAME>: <ZOOCONTACT>`,
+    "en": `${Emoji.alert} ${Emoji.see_and_say} If you see **<INSERTNAME>**, contact <ZOONAME>: <ZOOCONTACT>`,
+    "es": `${Emoji.alert} ${Emoji.see_and_say} Si ves a **<INSERTNAME>** contact a <ZOONAME>: <ZOOCONTACT>`,
+    "ja": `${Emoji.alert} ${Emoji.see_and_say} **<INSERTNAME>**を見かけたら,<ZOONAME>にご連絡ください: <ZOOCONTACT>`,
+    "ko": `${Emoji.alert} ${Emoji.see_and_say} **<INSERTNAME>**를 발견하시면 동 <ZOONAME>에 연락해 주세요: <ZOOCONTACT>`,
+    "ne": `${Emoji.alert} ${Emoji.see_and_say} यदि तपाईंले **<INSERTNAME>**लाई देख्नुभयो भने, <ZOONAME>लाई सम्पर्क गर्नुहोस्: <ZOOCONTACT>`,
+    "pt": `${Emoji.alert} ${Emoji.see_and_say} Se vir **<INSERTNAME>**, contacte <ZOONAME>: <ZOOCONTACT>`,
+    "zh": `${Emoji.alert} ${Emoji.see_and_say} 如果看到**<INSERTNAME>**,請聯絡<ZOONAME>: <ZOOCONTACT>`,
   },
   "lunch_time": {
     "en": `${Emoji.paws} What's for lunch? ${Emoji.greens}`,
@@ -207,13 +205,13 @@ export const Text: Record<string, Record<Language, string>> = {
     "zh": `${Emoji.paws} 午饭吃什么？ ${Emoji.greens}`
   },
   "missing_you": {
-    "en": `We miss you, <INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "es": `Te extrañamos, <INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "ja": `あなたがいなくてとても寂しい, <INSERTNAME>。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`,
-    "ko": `보고 싶어, <INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "ne": `हामी तिमीलाई सम्झिन्छौं <INSERTNAME> ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "pt": `Saudades de você, <INSERTNAME>. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
-    "zh": `我们想你, <INSERTNAME>。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`
+    "en": `We miss you, **<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "es": `Te extrañamos, **<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "ja": `あなたがいなくてとても寂しい, **<INSERTNAME>**。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`,
+    "ko": `보고 싶어, **<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "ne": `हामी तिमीलाई सम्झिन्छौं **<INSERTNAME>** ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "pt": `Saudades de você, **<INSERTNAME>**. ${Emoji.died} (<INSERTBIRTH> — <INSERTDEATH>)`,
+    "zh": `我们想你, **<INSERTNAME>**。${Emoji.died}（<INSERTBIRTH> — <INSERTDEATH>）`
   },
   // TODO-UI: crunch newlines and space
   "nearby_zoos": {
@@ -484,13 +482,13 @@ export const Text: Record<string, Record<Language, string>> = {
     "zh": `<INSERTNAME>住在哪里？`
   },
   "remembering_you_together": {
-    "en": `${Emoji.hearts} <INSERTNAMES>: We will never forget you. ${Emoji.paws}`,
-    "es": `${Emoji.hearts} <INSERTNAMES>: Nosotros nunca te olvidaremos. ${Emoji.paws}`,
-    "ja": `${Emoji.hearts} <INSERTNAMES>〜私たちは君を決して忘れません。${Emoji.paws}`,
-    "ko": `${Emoji.hearts} <INSERTNAMES>: 우리는 너를 절대 잊지 않을 거야. ${Emoji.paws}`,
-    "ne": `${Emoji.hearts} <INSERTNAMES>: हामी तिमीलाई कहिल्यै बिर्सिने छैनौं। ${Emoji.paws}`,
-    "pt": `${Emoji.hearts} <INSERTNAMES>: Nunca esqueceremos de você. ${Emoji.paws}`,
-    "zh": `${Emoji.hearts} <INSERTNAMES>: 我们永远不会忘记你。${Emoji.paws}`
+    "en": `${Emoji.hearts} **<INSERTNAMES>**: We will never forget you. ${Emoji.paws}`,
+    "es": `${Emoji.hearts} **<INSERTNAMES>**: Nosotros nunca te olvidaremos. ${Emoji.paws}`,
+    "ja": `${Emoji.hearts} **<INSERTNAMES>**〜私たちは君を決して忘れません。${Emoji.paws}`,
+    "ko": `${Emoji.hearts} **<INSERTNAMES>**: 우리는 너를 절대 잊지 않을 거야. ${Emoji.paws}`,
+    "ne": `${Emoji.hearts} **<INSERTNAMES>**: हामी तिमीलाई कहिल्यै बिर्सिने छैनौं। ${Emoji.paws}`,
+    "pt": `${Emoji.hearts} **<INSERTNAMES>**: Nunca esqueceremos de você. ${Emoji.paws}`,
+    "zh": `${Emoji.hearts} **<INSERTNAMES>**: 我们永远不会忘记你。${Emoji.paws}`
   },
   "shovel_pandas": {
     "en": `${Emoji.dig} Searching for buried treasure! ${Emoji.treasure}`,
@@ -672,11 +670,10 @@ export function birthday(name: string, animalId: number, years: string) {
   const link = document.createElement('a')
   link.href = `#panda/${animalId}`
   const p = document.createElement('p')
-  const msg = document.createTextNode(
-    Text.happy_birthday[Env.language]
-      .replace('<INSERTNAME>', name)
-      .replace('<INSERTNUMBER>', years))
-  p.appendChild(msg)
+  const text = Text.happy_birthday[Env.language]
+    .replace('<INSERTNAME>', name)
+    .replace('<INSERTNUMBER>', years)
+  formatTextWrapper(p, text)
   link.appendChild(p)
   return shrinkBoxMessage("birthdaySummary", link)
 }
@@ -779,9 +776,8 @@ export function foundAnimal(name: string, animalId: number) {
   const link = document.createElement('a')
   link.href = `#panda/${animalId}`
   const p = document.createElement('p')
-  const msg = document.createTextNode(
-    Text.found_animal[Env.language].replace("<INSERTNAME>", name))
-  p.appendChild(msg)
+  const text = Text.found_animal[Env.language].replace("<INSERTNAME>", name)
+  formatTextWrapper(p, text)
   link.appendChild(p)
   return shrinkBoxMessage("memorialSummary", link)
 }
@@ -797,12 +793,11 @@ export function lostAnimal(name: string, animalId: number, zooName: string, zooC
   const link = document.createElement('a')
   link.href = `#profile/${animalId}`
   const p = document.createElement('p')
-  const msg = document.createTextNode(
-    Text.lost_animal[Env.language]
-      .replace('<INSERTNAME>', name)
-      .replace('<ZOONAME>', zooName)
-      .replace('<ZOOCONTACT>', zooContact))
-  p.appendChild(msg)
+  const text = Text.lost_animal[Env.language]
+    .replace('<INSERTNAME>', name)
+    .replace('<ZOONAME>', zooName)
+    .replace('<ZOOCONTACT>', zooContact)
+  formatTextWrapper(p, text)
   link.appendChild(p)
   return shrinkBoxMessage("memorialSummary", link)
 }
@@ -821,13 +816,11 @@ export function memorial(name: string, animalId: number, birth: string, death: s
   const link = document.createElement('a')
   link.href = `#panda/${animalId}`
   const p = document.createElement('p')
-  const msg = document.createTextNode(
-    Text.goodbye[Env.language]
-      .replace("<INSERTNAME>", name)
-      .replace("<INSERTBIRTH>", birth)
-      .replace("<INSERTDEATH>", death)
-  )
-  p.appendChild(msg)
+  const text = Text.goodbye[Env.language]
+    .replace("<INSERTNAME>", name)
+    .replace("<INSERTBIRTH>", birth)
+    .replace("<INSERTDEATH>", death)
+  formatTextWrapper(p, text)
   link.appendChild(p)
   return shrinkBoxMessage("memorialSummary", link)
 }
@@ -836,9 +829,8 @@ export function memorial(name: string, animalId: number, birth: string, death: s
   const link = document.createElement('a')
   link.href = `#group/${numIdListString}`
   const p = document.createElement('p')
-  const msg = document.createTextNode(
-    Text.remembering_you_together[Env.language].replace('<INSERTNAMES>', nameString))
-  p.appendChild(msg)
+  const text = Text.remembering_you_together[Env.language].replace('<INSERTNAMES>', nameString)
+  formatTextWrapper(p, text)
   link.appendChild(p)
   return shrinkBoxMessage("memorialSummary", link)
 }
@@ -847,12 +839,11 @@ export function missing_you(name: string, animalId: number, birth: string, death
   const link = document.createElement('a')
   link.href = `#panda/${animalId}`
   const p = document.createElement('p')
-  const msg = document.createTextNode(
-    Text.missing_you[Env.language]
-      .replace('<INSERTNAME>', name)
-      .replace('<INSERTBIRTH>', birth)
-      .replace('<INSERTDEATH>', death))
-  p.appendChild(msg)
+  const text = Text.missing_you[Env.language]
+    .replace('<INSERTNAME>', name)
+    .replace('<INSERTBIRTH>', birth)
+    .replace('<INSERTDEATH>', death)
+  formatTextWrapper(p, text)
   link.appendChild(p)
   return shrinkBoxMessage("memorialSummary", link)
 }
