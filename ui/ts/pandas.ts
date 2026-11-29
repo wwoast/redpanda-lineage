@@ -664,21 +664,22 @@ export function searchPandaMedia(
   only_media=false
 ): (NodeMedia | NodePanda)[] {
   if (typeof query !== "string") return []
-  const animals = (!isNaN(parseInt(query)))
+  const animals = query.startsWith("panda.")
     ? [graphId<NodePanda>(query)]
     : searchPandaName(query)
   // Get an array of graph result arrays, and flatten them
   const media: NodeMedia[] = [].concat.apply([],
     animals.map(x => x._id).map(id => {
       // Search for graph nodes that have "panda.tags" values
-      // that match the ids of any animal in the original 
-      // searchPanda list.
-      const nodes = G.v().filter((vertex: GraphNode) => {
-        if (Object.keys(vertex).includes("panda.tags")) {
-          return vertex["panda.tags"].includes(num(id).toString())
-        }
-      })
-      .run()
+      // that match the ids of any animal in the original query
+      const nodes = G.v()
+        .filter((vertex: GraphNode) => vertex.type == "media")
+        .filter((vertex: NodeMedia) => {
+          if (Object.keys(vertex).includes("panda.tags")) {
+            return vertex["panda.tags"].includes(num(id).toString())
+          }
+        })
+        .run()
       return nodes
     })
   )

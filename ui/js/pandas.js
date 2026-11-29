@@ -535,15 +535,14 @@ function searchPandaNameFields(input, name_fields = []) {
  */
 export function searchPandaMedia(query, only_media = false) {
   if (typeof query !== "string") return [];
-  const animals = !isNaN(parseInt(query)) ? [
+  const animals = query.startsWith("panda.") ? [
     graphId(query)
   ] : searchPandaName(query);
   // Get an array of graph result arrays, and flatten them
   const media = [].concat.apply([], animals.map((x)=>x._id).map((id)=>{
     // Search for graph nodes that have "panda.tags" values
-    // that match the ids of any animal in the original 
-    // searchPanda list.
-    const nodes = G.v().filter((vertex)=>{
+    // that match the ids of any animal in the original query
+    const nodes = G.v().filter((vertex)=>vertex.type == "media").filter((vertex)=>{
       if (Object.keys(vertex).includes("panda.tags")) {
         return vertex["panda.tags"].includes(num(id).toString());
       }
