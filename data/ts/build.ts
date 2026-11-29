@@ -23,7 +23,8 @@ export async function buildDataset(metrics: boolean, commit: boolean): Promise<D
   // Create a JS object from the redpandafinder `.txt` files
   const dataset = new Dataset().build()
   // Determine what changed in the last week of Git commits
-  const updates = await new Updates().build(repo, dataset.graph)
+  const updates = new Updates()
+  await updates.build(repo, dataset.graph)
   // Generate the ouptut JSON file
   await dataset.exportJsonGraph(Paths.output, repo, updates, metrics)
   // Commit the output JSON file to the repository if desired
