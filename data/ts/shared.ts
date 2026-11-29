@@ -63,15 +63,15 @@ export function existsFileSync(path: string): boolean {
 
 export function entityTypeFromFileName(filename: string): Exclude<NodeType, "none"> {
   switch (true) {
-    case filename.includes(Paths.links):
+    case filename.startsWith(Paths.links):
       return "links"
-    case filename.includes(Paths.media):
+    case filename.startsWith(Paths.media):
       return "media"
-    case filename.includes(Paths.panda):
+    case filename.startsWith(Paths.pandas):
       return "panda"
-    case filename.includes(Paths.wild):
+    case filename.startsWith(Paths.wild):
       return "wild"
-    case filename.includes(Paths.zoo):
+    case filename.startsWith(Paths.zoo):
       return "zoo"
     default:
       throw new Error(`[shared] not an entity file: ${filename}\n`)

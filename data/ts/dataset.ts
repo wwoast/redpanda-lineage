@@ -1457,11 +1457,7 @@ export class Updates {
     const dataPatches = patches
       .filter(change => change.path.endsWith(".txt"))
       .filter(change => change.stats && change.stats.added > 0)
-      .filter(change => existsFileSync(change.path))
-    const testPatches = patches
-      .filter(change => change.path.endsWith(".txt"))
-      .filter(change => change.stats && change.stats.added > 0)
-    console.log(testPatches)
+      .filter(change => existsFileSync(change.path.replace("data/", "")))
     for (const change of dataPatches) {
       const filename = change.path
       change.hunks && change.hunks.forEach(hunk =>
