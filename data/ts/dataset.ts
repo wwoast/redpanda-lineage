@@ -1511,7 +1511,7 @@ export class Updates {
     raw = raw.trim()
     const photo = new PhotoEntry()
     photo.fromFile(filename, raw)
-    const entity = photo.entityLocator()
+    const entityId = photo.entityId
     const entityType = photo.entityType
     const locator = photo.photoLocator()
     // Recent enough photos are tracked by photo locator
@@ -1522,8 +1522,8 @@ export class Updates {
     }
     // Recent enough entities are tracked by entity locator
     const entityCommitTime = new Date(photo.entityCommitDate).getTime()
-    if (!this.recent[entityType].has(entity) && entityCommitTime >= this.earliestTime) {
-      this.recent[entityType].add(entity)
+    if (!this.recent[entityType].has(entityId) && entityCommitTime >= this.earliestTime) {
+      this.recent[entityType].add(entityId)
       this.tallies[entityType]++
     }
   }
