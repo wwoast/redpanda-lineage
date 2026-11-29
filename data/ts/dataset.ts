@@ -1,7 +1,7 @@
 import { Git } from '@dependencies/roka/git'
 import { IniMap, ReviverFunction } from '@dependencies/std/ini/ini-map'
 import { join } from '@dependencies/std/path'
-import Graph, { Vertex, Edge, cleanEdge, cleanVertex } from '@redpanda-lineage/data/dagoba'
+import Graph, { cleanEdge, cleanVertex } from '@redpanda-lineage/data/dagoba'
 import { distinct,
          num,
          toLinks,
@@ -610,7 +610,7 @@ export class Dataset {
           zoos: zoos,
         },
         _updates: {
-          authors: [...updates.recent.authors],
+          authors: [...updates.recent.authorLocators],
           entities: entityLocators,
           photos: [...updates.recent.photos]
         },
@@ -1437,12 +1437,11 @@ export class Updates {
    * constructor method. So we "build" the diff results instead.
    */
   build = async (repo: Git, graph: Graph) => {
-    // Simultaneously process update determination from git commits, and the
-    // full graph processing for determining who the new contributors are.
-    await Promise.all([
-      this.#determineUpdates(repo),
-      this.#newContributors(graph)
-    ])
+    // Determine who the new contributors are
+    await this.#newContributors(graph)
+    // Check photo updates, and determine which photos may be attributed to
+    // new contributors to redpandafinder
+    await this.#determineUpdates(repo)
     return this
   }
 
@@ -1520,6 +1519,9 @@ export class Updates {
       this.recent.photos.add(locator)
       this.tallies.photos++
     }
+    // Content by new contributors are also tracked by photo locators
+    if (this.recent.authors.has(photo.authorName))
+      this.recent.authorLocators.add(locator)
     // Recent enough entities are tracked by entity locator
     const entityCommitTime = new Date(photo.entityCommitDate).getTime()
     if (!this.recent[entityType].has(entityId) && entityCommitTime >= this.earliestTime) {
