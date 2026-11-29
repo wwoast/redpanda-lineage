@@ -1424,7 +1424,8 @@ export class Updates {
     this.recent = {}
     this.tallies = {}
     // Create sets and tallies for any content we want track updates about
-    const updateTypes = ["authors", "media", "panda", "photos", "wild", "zoo"]
+    const updateTypes = [
+      "authors", "authorLocators", "media", "panda", "photos", "wild", "zoo"]
     updateTypes.map(type => {
       this.recent[type] = new Set<string>
       this.tallies[type] = 0
