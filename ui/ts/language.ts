@@ -590,7 +590,7 @@ export function testString(input: string, test: LanguageTest) {
 export function unpluralize(pieces: string[]) {
   const output = []
   if (Env.language == "en") {
-    for (let input of pieces) {
+    for (let [index, input] of pieces.entries()) {
       input = input.replace(/\b1 photos/, "one photo")
                    .replace(/\b1 new photos/, "one new photo")
                    .replace(/\b1 boys/, "one boy")
@@ -612,11 +612,14 @@ export function unpluralize(pieces: string[]) {
                    .replace(/\bphotos tagged/, "photo tagged")
                    .replace(/^([^A-Za-z0-9]+)one\s/, "$1 One ")
                    .replace(/^one\s/, "One ")
+      if (index > 0) {
+        input = input.replace(/^One\s/, "one ")
+      }
       output.push(input)
     }
     return output
   } else if (Env.language == "es") {
-    for (let input of pieces) {
+    for (let [index, input] of pieces.entries()) {
       input = input.replace(/\b1 fotos/, "una foto")
                    .replace(/\b1 niños/, "un niño")
                    .replace(/\b1 niñas/, "una niña")
@@ -642,6 +645,11 @@ export function unpluralize(pieces: string[]) {
                    .replace(/^un\s/, "Un ")
                    .replace(/^uno\s/, "Uno ")
                    .replace(/^una\s/, "Una ")
+      if (index > 0) {
+        input = input.replace(/^Un\s/, "un ")
+                     .replace(/^Uno\s/, "uno ")
+                     .replace(/^Una\s/, "una ")
+      }
       output.push(input)
     }
     return output
@@ -656,7 +664,7 @@ export function unpluralize(pieces: string[]) {
     }
     return output
   } else if (Env.language == "pt") {
-    for (let input of pieces) {
+    for (let [index, input] of pieces.entries()) {
       input = input.replace(/\b1 fotos/, "uma foto")
                    .replace(/\b1 novas fotos/, "uma nova foto")
                    .replace(/\b1 meninos/, "um menino")
@@ -680,6 +688,10 @@ export function unpluralize(pieces: string[]) {
                    .replace(/^([^A-Za-z0-9]+)uma\s/, "$1 Uma ")
                    .replace(/^um\s/, "Um ")
                    .replace(/^uma\s/, "Uma ")
+      if (index > 0) {
+        input = input.replace(/^Um\s/, "um ")
+                     .replace(/^uma\s/, "uma ")
+      }
       output.push(input)
     }
     return output
