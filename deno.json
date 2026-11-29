@@ -5,6 +5,9 @@
   },
   "exports": {},
   "tasks": {
+    "build": {
+      "dependencies": ["transpile", "export"]
+    },
     "export": {
       "command": "deno task -f data build"
     },
