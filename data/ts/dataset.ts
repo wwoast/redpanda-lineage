@@ -1459,6 +1459,7 @@ export class Updates {
       .filter(change => change.stats && change.stats.added > 0)
       .filter(change => existsFileSync(change.path))
     for (const change of dataPatches) {
+      console.log(change)
       const filename = change.path
       change.hunks && change.hunks.forEach(hunk =>
         hunk.lines
