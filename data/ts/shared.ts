@@ -61,6 +61,7 @@ export function existsFileSync(path: string): boolean {
   }
 }
 
+/** Assumes task is running relative to the `data/` subproject directory */
 export function entityTypeFromFileName(filename: string): Exclude<NodeType, "none"> {
   switch (true) {
     case filename.startsWith(Paths.links):

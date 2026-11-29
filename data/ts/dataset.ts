@@ -1516,7 +1516,6 @@ export class Updates {
     const locator = photo.photoLocator()
     // Recent enough photos are tracked by photo locator
     const photoCommitTime = new Date(photo.photoCommitDate).getTime()
-    console.log(`${photoCommitTime} >=? ${this.earliestTime}`)
     if (photoCommitTime >= this.earliestTime) {
       this.recent.photos.add(locator)
       this.tallies.photos++

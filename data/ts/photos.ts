@@ -35,10 +35,6 @@ export class PhotoEntry {
   constructor() {
     this.ini = new IniMap({assignment: ":"})
   }
-  /** Entity locator to track which animals have photos or not */
-  entityLocator() {
-    return `${this.entityType}.${this.entityId}`
-  }
   /** 
    * Read a raw line of config for a photo, and populate it from the current
    * `.txt` INI-format files on disk
@@ -49,7 +45,7 @@ export class PhotoEntry {
   }
   /** Photo locator unique to a given entity */
   photoLocator() {
-    return `${this.entityLocator()}.photo.${this.photoIndex}`
+    return `${this.entityId}.photo.${this.photoIndex}`
   }
   /** Clear the ini map between entity reads */
   #ingest() {
