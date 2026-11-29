@@ -21,7 +21,8 @@ import { DataPaths, Paths } from '@redpanda-lineage/data/shared'
 export async function buildDataset(metrics: boolean, commit: boolean): Promise<Dataset> {
   const repo = git()
   // Create a JS object from the redpandafinder `.txt` files
-  const dataset = new Dataset().build()
+  const dataset = new Dataset()
+  dataset.build()
   // Determine what changed in the last week of Git commits
   const updates = new Updates()
   await updates.build(repo, dataset.graph)
