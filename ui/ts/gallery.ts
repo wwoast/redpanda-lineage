@@ -1161,9 +1161,10 @@ function updatedPhotoOrdering(photo_count: number) {
   const author_photos = Pandas.uniqueField(author_photos_all, "_id")
   let author_chosen = author_photos.slice()
   author_chosen = author_chosen.filter(photo => photo.type != "zoo")
+  const author_count = author_chosen.map(photo => photo.author).length 
   author_chosen = Pandas.randomChoice(author_chosen, photo_count)
-  if (author_chosen.length > 3) {
-    // If too many photos from one new person, reduce down to one per contributor
+  if (author_chosen.length > 3 && author_count > 1) {
+    // If too many photos from multiple new authors, take one per author
     author_chosen = Pandas.uniqueField(author_chosen, "author")
   }
   author_chosen = Pandas.sortPhotosByName(author_chosen)
