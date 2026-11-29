@@ -1459,7 +1459,7 @@ export class Updates {
       .filter(change => change.stats && change.stats.added > 0)
       .filter(change => existsFileSync(change.path.replace("data/", "")))
     for (const change of dataPatches) {
-      const filename = change.path
+      const filename = change.path.replace("data/", "")
       change.hunks && change.hunks.forEach(hunk =>
         hunk.lines
           .filter(line => line.type == "added")
