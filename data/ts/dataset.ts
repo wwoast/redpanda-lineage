@@ -1453,12 +1453,12 @@ export class Updates {
     // `redpanda.json`, so restrict the possible paths
     const patches = await repo.diff.patch({
       from: priorCommit, to: currentCommit, path: DataPaths})
-    console.log(priorCommit)
     // Don't care about patches without content or pointing at removed files
     const dataPatches = patches
       .filter(change => change.path.endsWith(".txt"))
       .filter(change => change.stats && change.stats.added > 0)
       .filter(change => existsFileSync(change.path))
+    console.log(dataPatches)
     for (const change of dataPatches) {
       const filename = change.path
       change.hunks && change.hunks.forEach(hunk =>
