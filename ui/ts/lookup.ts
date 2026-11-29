@@ -33,6 +33,7 @@ export const Flags: Record<string, string> = {
         "Russia": "🇷🇺",
      "Singapore": "🇸🇬",
       "Slovakia": "🇸🇰",
+      "Slovenia": "🇸🇮",
    "South Korea": "🇰🇷",
          "Spain": "🇪🇸",
         "Sweden": "🇸🇪",

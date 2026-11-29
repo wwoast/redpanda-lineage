@@ -32,6 +32,7 @@
   "Russia": "🇷🇺",
   "Singapore": "🇸🇬",
   "Slovakia": "🇸🇰",
+  "Slovenia": "🇸🇮",
   "South Korea": "🇰🇷",
   "Spain": "🇪🇸",
   "Sweden": "🇸🇪",
