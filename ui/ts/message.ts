@@ -320,7 +320,7 @@ export const Text: Record<string, Record<Language, string>> = {
     "pt": ` Mostrando os primeiros <INSERTLIMIT>.`,
     "zh": `显示前<INSERTLIMIT>个`
   },
-  "profile_babies_children": {has contributed
+  "profile_babies_children": {
     "en": `<INSERTNAME> has <INSERTBABIES> children.`,
     "es": `<INSERTNAME> tiene <INSERTBABIES> bebés.`,
     "ja": `<INSERTNAME>の子供<INSERTBABIES>人`,

@@ -679,10 +679,13 @@ export function closed(date) {
 export function credit(credit, count) {
   if (credit == undefined) credit = Defaults.unknown[Env.language];
   const p = document.createElement('p');
-  const text = Text.credit[Env.language].replace('<INSERTUSER>', credit).replace('<INSERTNUMBER>', count.toString()).replace(Emoji.gift, ()=>{
+  let text = Text.credit[Env.language].replace('<INSERTUSER>', credit).replace('<INSERTNUMBER>', count.toString()).replace(Emoji.gift, ()=>{
     if (count >= 1000) return Emoji.megagift;
     else return Emoji.gift;
   });
+  text = Language.unpluralize([
+    text
+  ]).join("");
   // Post-process bold and italics in the text
   formatTextWrapper(p, text);
   return shrinkBoxMessage("creditSummary", p);
@@ -695,7 +698,10 @@ export function creditSingleFilter(credit, filter, count) {
   if (credit == undefined) credit = Defaults.unknown[Env.language];
   filter = Language.capitalNames(filter);
   const p = document.createElement('p');
-  const text = Text.credit_animal_filter_single[Env.language].replace('<INSERTUSER>', credit).replace('<INSERTNUMBER>', count.toString()).replace('<INSERTNAME>', filter);
+  let text = Text.credit_animal_filter_single[Env.language].replace('<INSERTUSER>', credit).replace('<INSERTNUMBER>', count.toString()).replace('<INSERTNAME>', filter);
+  text = Language.unpluralize([
+    text
+  ]).join("");
   formatTextWrapper(p, text);
   return shrinkBoxMessage("creditSummary", p);
 }
