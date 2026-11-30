@@ -47,7 +47,17 @@ Taking advantage of a static JSON dataset, and the Dagoba client-side graph data
 
 A fully usable, GitHub-hosted search page for the Red Panda data is being developed as part of this repository, with `index.html` and the `ui/js/` folder having most of the contents. The JS files are built from TypeScript files in the `ui/ts/` folder using a `Makefile` which iterates on the `deno transpile` command.
 
-### Search Query Processing
+### ES6 Import Strategy and Import Maps
+
+Since code transpiling doesn't reliabily update JS module import filenames between TypeScript and JavaScript, there are a set of bare-literal import names used to represent each TS file. These bare literals are defined in two separate import maps: one for the [Deno](https://deno.land) command-line, and one for web browsers.
+
+When using Deno to run scripts or transpile TS to JS, Deno uses an import map defined inside the `ui/deno.json` import map.
+
+When the website loads in the browser, a browser-specific import map leverages the same bare-literal import names, but points them at the transpiled JS output. This import map is inlined into `index.html`.
+
+----
+
+## Search Query Processing
 
 Having a site focused on Red Panda searching makes it straightforward to process unstructured text to terms automatically keyed on types like "panda" or "zoo".
 
@@ -60,7 +70,6 @@ The process will have many steps:
   5. Merging Result Sets into a Final Set
 
 The current parsing strategy involves a left-to-right parser called _jsleri_. 
-
 
 ### Keywords
 
@@ -90,14 +99,11 @@ Each keyword rule defines a set of keywords in all possible search input languag
       * `relatives`, `siblings`
   
 
-## Resolving Search Subjects
+### Resolving Search Subjects
 
 The search query itself may lend a single possible interpretation to what a search subject may be. For instance, _grandpa <subject>_ clearly requires the subject to refer to a panda, not a zoo. However, _born before <subject>_ may have valid search strategies in the case that the subject is a date, or an animal's name.
 
-
-----
-
-## Search Result Sorting and Related Results
+### Search Result Sorting and Related Results
 
 In Dagoba's naive tree search, when you search for siblings of a panda, you'll get the animal's brothers and sisters twice in the dataset: once from following the mother's links, and once from following the father's links. Knowing this, you wouldn't expect Dagoba to have any notion of domain-relevant sorting of graph search results would be either.
 
@@ -134,6 +140,8 @@ If you want specific information about pandas at particular zoos, can do "born a
 ### Other Searches
 
 There are stubs for boolean logic in searches, as well as searching for children, littermates, and other family relations, on the lineage graph. None of these are implemented yet.
+
+----
 
 ## Single Page Application Routing
 
