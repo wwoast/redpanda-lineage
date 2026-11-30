@@ -70,9 +70,8 @@ export class PhotoEntry {
     }
     if (this.filename.includes(Paths.media)) {
       const ingest = this.#ingest() as Record<"media", Record<string, string>>
-      const entity = ingest.media._id
       this.entityType = "media"
-      this.entityId = entity.slice(this.entityType.length + 1)   // up to the first .
+      this.entityId = ingest.media._id
       this.entityCommitDate = ingest.media.commitdate
       this.authorName = ingest.media[`${key}.author`]
       this.photoCommitDate = ingest.media[`${key}.commitdate`]
