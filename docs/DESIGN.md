@@ -7,7 +7,7 @@
 
 ### Everything Is Text
 
-The Red Panda Lineage dataset is managed as a series of folders and text files. Inside the `pandas/` folder, each `.txt` file represents one panda. Inside the `zoos/` folder, each `.txt` file represents one zoo. The [schema docs](https://github.com/wwoast/redpanda-lineage/blob/master/docs/SCHEMAS.md) outline what our format is. 
+The Red Panda Lineage dataset is managed as a series of folders and text files. Inside the `data/pandas/` folder, each `.txt` file represents one panda. Inside the `data/zoos/` folder, each `.txt` file represents one zoo. The [schema docs](https://github.com/wwoast/redpanda-lineage/blob/master/docs/SCHEMAS.md) outline what our format is. 
 
 The intent is for anyone with a text editor to easily be able to contribute to the dataset. Unfortunately, it is burdensome to contribute for people that don't understand software development workflows with GitHub, partly because `git` itself has a high barrier to understanding, and partly because this dataset quickly grew to hundreds of text files, which requires a development-grade text editing strategy to effectively manage. 
 
@@ -36,11 +36,9 @@ GitHub and its related tools are near the forefront of how collaborative workflo
 
 All of these facets of the collaboration workflow are provided by GitHub absolutely free. The only curiosity in our use of GitHub is the "source code" being a dataset of Red Pandas and the Zoos they live in.
 
-### Automatic Machine Review
+### Machine Review
 
-For data consistency and analysis, GitHub's hooks for third party _Continuous Integration_ (CI) tooling is highly useful. Source code contributions, prior to being accepted, commonly run a large battery of automated tests, to better guarantee that no-one did a typo or made a mistake in their logic. 
-
-In the case of our Red Panda Lineage, _CI_ tests all contributed data to ensure that it follows a strict standard format, which better ensures consistent behavior from any software that consumes our data at a later point. Our _CI_ tools take all the input files, and write a single output dataset, `redpanda.json`, intended to be downloaded as part of a website that offers Red Panda searching. 
+The `export/redpanda.json` file is built with the `data/build.ts` script, and checks the input files for any misformatting or deficiencies. Previously this ran in GitHub _Continuous Integration_ but this feature began costing money so now it exists as manual pre-commit checks.
 
 ### A JSON Dataset, Built for Web Applications, and Always Up-To-Date
 
@@ -54,7 +52,7 @@ Taking advantage of a static JSON dataset, and the Dagoba client-side graph data
 
 ## Red Panda Search Forms
 
-A fully usable, GitHub-hosted search page for the Red Panda data is being developed as part of this repository, with `index.html` and the `js/` folder having most of the contents. Being built by red panda fans for red panda fans, the forms should illustrate the family relationships between related animals, and help visitors verify which animals they've taken photos of, or visited in zoos.
+A fully usable, GitHub-hosted search page for the Red Panda data is being developed as part of this repository, with `index.html` and the `ui/js/` folder having most of the contents. The JS files are built from TypeScript files in the `ui/ts/` folder using a `Makefile` which iterates on the `deno transpile` command.
 
 ### Search Query Processing
 

@@ -19,7 +19,7 @@ The global red panda population is estimated at under 10,000 animals, and around
 
 The Red Panda Lineage dataset is a flat-file human-editable dataset of pandas. A small group of passionate red panda lovers manually curates this dataset by making updates or commits to this repository.
 
-After each commit that changes panda or location data, running `deno task export` merges the database into a single JSON file. This file is queryable using the [Dagoba](https://github.com/dxnn/dagoba) graph query language, allowing a fully [browser-based red panda lineage viewer](https://redpandafinder.com) to be written. Peek at our [Design Documentation](https://github.com/wwoast/redpanda-lineage/blob/master/docs/DESIGN.md) for more details.
+After each commit that changes panda or location data, running `deno task export` merges the database into a single JSON file. This file is queryable using the [Dagoba](https://github.com/dxnn/dagoba) graph query language, by a fully [browser-based red panda lineage viewer](https://redpandafinder.com) written in TypeScript. Peek at our [Design Documentation](https://github.com/wwoast/redpanda-lineage/blob/master/docs/DESIGN.md) for more details.
 
 ## Updates
 
@@ -38,8 +38,6 @@ The underlying `.txt` files are also seeing minor changes, to disambiguate featu
 
 * In the _data/media_ `.txt` files, the pixel locations for pandas have a new name:
   * `photo.X.tags.ID.location` => `photo.X.tags.ID.coordinates`
-
-Currently TypeScript is only used for building the JSON file, but I intend to use it for the entire _redpandafinder_ codebase. I hope these changes improve the code quality and data consistency for anyone working with the _redpanda-lineage_ JSON data.
 
 ## Credits
 
