@@ -1164,10 +1164,14 @@ export class Dataset {
         if (photo.tags)
           working[`photo.${naturalIndex}.tags`] = photo.tags.join(', ')
         if (photo.coordinates) {
-          // If no photo.coordinates are here, the graph won't render
           Object.entries(photo.coordinates).map((entry: [string, [number, number]]) => {
             const [pandaId, coordinates] = entry
             working[`photo.${naturalIndex}.tags.${pandaId}.coordinates`] = coordinates.join(', ')
+          })
+        } else {
+          // default coordinates to replace later
+          working['panda.tags'].forEach((pandaId: string) => {
+            working[`photo.${naturalIndex}.tags.${pandaId}.coordinates`] = '-1, -1'
           })
         }
       })
