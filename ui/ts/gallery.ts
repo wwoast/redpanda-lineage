@@ -1264,7 +1264,7 @@ function updatedPhotoOrdering(photo_count: number) {
     }
     // New panda added, so make sure it gets the heart icon
     if ((panda_photos.map(panda => panda._id).includes(author_photo._id)) &&
-        (!author_photo._id.toString().includes("media"))) {   // TODO: id stringify
+        (!author_photo._id.startsWith("media"))) {
       author_photo.name_icon = Emoji.profile
     }
     author_photo.credit_icon = Emoji.giftwrap

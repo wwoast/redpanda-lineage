@@ -15,105 +15,126 @@ language.order: ja, en
 litter: none
 location.1: zoo.46, 2007/7/25
 location.2: zoo.3, 2009/11/25
-photo.1: ig://BARFr1CR0ts/m
+photo.1: cwdc://VIfy4ukADQA.jpg
 photo.1.author: ngsbiopark
 photo.1.commitdate: 2018/12/26
-photo.1.link: https://www.instagram.com/ngsbiopark/
+photo.1.link: ig://BARFr1CR0ts
 photo.1.tags: portrait, tail
-photo.2: ig://BX-egkWAP3N/m
+photo.2: cwdc://V36kiNMADQB.jpg
 photo.2.author: sbskyy
 photo.2.commitdate: 2018/12/26
-photo.2.link: https://www.instagram.com/sbskyy/
+photo.2.link: ig://BX-egkWAP3N
+photo.2.tags: sample, tail
 photo.3: cwdc://WD6A_89ADQA.jpg
 photo.3.author: sbskyy
 photo.3.commitdate: 2018/12/26
 photo.3.link: ig://Bd-MvcOnkfb
 photo.3.tags: portrait, profile, sample, tree
-photo.4: ig://BgxDSbtFje8/m
+photo.4: cwdc://WJfuF76ADQA.jpg
 photo.4.author: mochi_pine1733
 photo.4.commitdate: 2018/12/26
-photo.4.link: https://www.instagram.com/mochi_pine1733/
-photo.4.tags: portrait
-photo.5: ig://Bm8cw3ZgOWV/m
+photo.4.link: ig://BgxDSbtFje8
+photo.4.tags: distance, portrait
+photo.5: cwdc://WV2hCzTADQA.jpg
 photo.5.author: sbskyy
 photo.5.commitdate: 2018/9/10
-photo.5.link: https://www.instagram.com/sbskyy/
-photo.5.tags: tongue
-photo.6: ig://CE_gfHhBwaP/m
-photo.6.author: ngsbiopark
-photo.6.commitdate: 2020/11/1
-photo.6.link: https://www.instagram.com/ngsbiopark/
-photo.6.tags: laying down, peek, paws, portrait
-photo.7: ig://CYgQG-DPiL4/m
-photo.7.author: grskus_tk
-photo.7.commitdate: 2022/2/5
-photo.7.link: https://www.instagram.com/grskus_tk/
-photo.7.tags: paws, whiskers
-photo.8: ig://CZN3OYAvZU1/m
+photo.5.link: ig://Bm8cw3ZgOWV
+photo.5.tags: sample, tongue, tree
+photo.6: cwdc://XBiqzulADQC.jpg
+photo.6.author: kisshan324
+photo.6.commitdate: 2026/11/30
+photo.6.link: ig://B8yhpVChCho
+photo.6.tags: laying down, paws, portrait, sample, tail
+photo.7: cwdc://XR8ofTiADQB.jpg
+photo.7.author: ngsbiopark
+photo.7.commitdate: 2020/11/1
+photo.7.link: ig://CE_gfHhBwaP
+photo.7.tags: laying down, paws, peek, portrait, sample
+photo.8: cwdc://X4-HvAmADQB.jpg
 photo.8.author: grskus_tk
-photo.8.commitdate: 2022/4/8
-photo.8.link: https://www.instagram.com/grskus_tk/
-photo.8.tags: peek, whiskers
-photo.9: ig://CaEjpIpP3M5/m
+photo.8.commitdate: 2022/2/5
+photo.8.link: ig://CYgQG-DPiL4
+photo.8.tags: bridge, paws, whiskers
+photo.9: cwdc://X4-HvAmADQC.jpg
 photo.9.author: grskus_tk
-photo.9.commitdate: 2022/4/8
-photo.9.link: https://www.instagram.com/grskus_tk/
-photo.9.tags: close-up, paws, sample, whiskers
-photo.10: ig://CyqJw3SPL5d/m
-photo.10.author: miis_98
-photo.10.commitdate: 2023/10/24
-photo.10.link: https://www.instagram.com/miis_98/
-photo.10.tags: bamboo, lips, paws, portrait, sample
-photo.11: cwdc://Yyvvmr6ADQA.jpg
-photo.11.author: hamiiiii831_
-photo.11.commitdate: 2024/5/4
-photo.11.link: ig://C1ZECztPRmo
-photo.11.tags: laying down, sample, whiskers
-photo.12: cwdc://Yyvvmr6ADQB.jpg
-photo.12.author: hamiiiii831_
-photo.12.commitdate: 2024/5/4
-photo.12.link: ig://C1ZECztPRmo?img_index=2
-photo.12.tags: paws, sample, whiskers
-photo.13: cwdc://Yyvvmr6ADQC.jpg
-photo.13.author: hamiiiii831_
-photo.13.commitdate: 2024/5/4
-photo.13.link: ig://C1ZECztPRmo?img_index=3
-photo.13.tags: paws, sample, whiskers
-photo.14: cwdc://Yyvvmr6ADQD.jpg
-photo.14.author: hamiiiii831_
-photo.14.commitdate: 2024/5/4
-photo.14.link: ig://C1ZECztPRmo?img_index=4
-photo.14.tags: itchy, paws, sample, smile, tail, whiskers
-photo.15: cwdc://Yyvvmr6ADQE.jpg
+photo.9.commitdate: 2026/11/30
+photo.9.link: ig://CYgQG-DPiL5
+photo.9.tags: apple time
+photo.10: cwdc://X6ZV90hADQD.jpg
+photo.10.author: grskus_tk
+photo.10.commitdate: 2022/4/8
+photo.10.link: ig://CZN3OYAvZU1
+photo.10.tags: peek, sample, whiskers
+photo.11: cwdc://X8GuzVyADQA.jpg
+photo.11.author: grskus_tk
+photo.11.commitdate: 2022/4/8
+photo.11.link: ig://CaEjpIpP3M5
+photo.11.tags: bridge, close-up, paws, sample, whiskers
+photo.12: cwdc://YQDwcvxADQB.jpg
+photo.12.author: monmon_redpanda
+photo.12.commitdate: 2026/11/30
+photo.12.link: ig://CkDEd1ohadS
+photo.12.tags: bamboo, peek, portrait
+photo.13: cwdc://YtR7CzEADQA.webp
+photo.13.author: miis_98
+photo.13.commitdate: 2023/10/24
+photo.13.link: ig://CyqJw3SPL5d
+photo.13.tags: bamboo, lips, paws, portrait, sample
+photo.14: cwdc://YtR7CzEADQB.webp
+photo.14.author: miis_98
+photo.14.commitdate: 2026/11/30
+photo.14.link: ig://CyqJw3SPL5e
+photo.14.tags: bridge, close-up, laying down, portrait, sample, whiskers
+photo.15: cwdc://Yyvvmr6ADQA.jpg
 photo.15.author: hamiiiii831_
 photo.15.commitdate: 2024/5/4
-photo.15.link: ig://C1ZECztPRmo?img_index=5
-photo.15.tags: paws, sample, whiskers
-photo.16: cwdc://Yyvvmr6ADQF.jpg
+photo.15.link: ig://C1ZECztPRmo
+photo.15.tags: laying down, sample, whiskers
+photo.16: cwdc://Yyvvmr6ADQB.jpg
 photo.16.author: hamiiiii831_
 photo.16.commitdate: 2024/5/4
-photo.16.link: ig://C1ZECztPRmo?img_index=6
-photo.16.tags: itchy, paws, sample, whiskers
-photo.17: cwdc://Yyvvmr6ADQG.jpg
+photo.16.link: ig://C1ZECztPRmo?img_index=2
+photo.16.tags: paws, sample, whiskers
+photo.17: cwdc://Yyvvmr6ADQC.jpg
 photo.17.author: hamiiiii831_
 photo.17.commitdate: 2024/5/4
-photo.17.link: ig://C1ZECztPRmo?img_index=7
-photo.17.tags: bamboo, paws, sample, tongue
-photo.18: cwdc://Yyvvmr6ADQH.jpg
+photo.17.link: ig://C1ZECztPRmo?img_index=3
+photo.17.tags: paws, sample, whiskers
+photo.18: cwdc://Yyvvmr6ADQD.jpg
 photo.18.author: hamiiiii831_
 photo.18.commitdate: 2024/5/4
-photo.18.link: ig://C1ZECztPRmo?img_index=8
-photo.18.tags: bamboo, sample, tongue, whiskers
-photo.19: cwdc://Yyvvmr6ADQI.jpg
+photo.18.link: ig://C1ZECztPRmo?img_index=4
+photo.18.tags: itchy, paws, sample, smile, tail, whiskers
+photo.19: cwdc://Yyvvmr6ADQE.jpg
 photo.19.author: hamiiiii831_
 photo.19.commitdate: 2024/5/4
-photo.19.link: ig://C1ZECztPRmo?img_index=9
-photo.19.tags: bamboo, sample, tongue
-photo.20: cwdc://Yyvvmr6ADQJ.jpg
+photo.19.link: ig://C1ZECztPRmo?img_index=5
+photo.19.tags: paws, sample, whiskers
+photo.20: cwdc://Yyvvmr6ADQF.jpg
 photo.20.author: hamiiiii831_
 photo.20.commitdate: 2024/5/4
-photo.20.link: ig://C1ZECztPRmo?img_index=10
-photo.20.tags: laying down, sample, whiskers
+photo.20.link: ig://C1ZECztPRmo?img_index=6
+photo.20.tags: itchy, paws, sample, whiskers
+photo.21: cwdc://Yyvvmr6ADQG.jpg
+photo.21.author: hamiiiii831_
+photo.21.commitdate: 2024/5/4
+photo.21.link: ig://C1ZECztPRmo?img_index=7
+photo.21.tags: bamboo, paws, sample, tongue
+photo.22: cwdc://Yyvvmr6ADQH.jpg
+photo.22.author: hamiiiii831_
+photo.22.commitdate: 2024/5/4
+photo.22.link: ig://C1ZECztPRmo?img_index=8
+photo.22.tags: bamboo, sample, tongue, whiskers
+photo.23: cwdc://Yyvvmr6ADQI.jpg
+photo.23.author: hamiiiii831_
+photo.23.commitdate: 2024/5/4
+photo.23.link: ig://C1ZECztPRmo?img_index=9
+photo.23.tags: bamboo, sample, tongue
+photo.24: cwdc://Yyvvmr6ADQJ.jpg
+photo.24.author: hamiiiii831_
+photo.24.commitdate: 2024/5/4
+photo.24.link: ig://C1ZECztPRmo?img_index=10
+photo.24.tags: laying down, sample, whiskers
 species: 2
 studbook.id: 0780
 zoo: 3
