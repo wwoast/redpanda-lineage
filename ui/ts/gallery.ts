@@ -1152,6 +1152,11 @@ function updatedPhotoOrdering(photo_count: number) {
     })
   let zoo_chosen = Pandas.randomChoice(zoo_photos, photo_count)
   zoo_chosen = Pandas.sortPhotosByName(zoo_chosen)
+  // Get the total count of authors for all photos in the updates list
+  const all_locators = distinct(
+    [...P.db._updates.photos, ...P.db._updates.authors, ...P.db._updates.entities])
+  const author_count =
+    Pandas.uniqueField(Pandas.locatorsToPhotos(all_locators), "author").length
   // Photos from new contributors just for pandas, not for zoos
   const author_locators = P.db._updates.authors
   const author_photos_all = Pandas.locatorsToPhotos(author_locators)
@@ -1161,7 +1166,6 @@ function updatedPhotoOrdering(photo_count: number) {
   const author_photos = Pandas.uniqueField(author_photos_all, "_id")
   let author_chosen = author_photos.slice()
   author_chosen = author_chosen.filter(photo => photo.type != "zoo")
-  const author_count = distinct(author_chosen.map(photo => photo.author)).length 
   author_chosen = Pandas.randomChoice(author_chosen, photo_count)
   if (author_chosen.length > 3 && author_count > 1) {
     // If too many photos from multiple new authors, take one per author
