@@ -144,9 +144,10 @@ function convertJsonToPhoto(
       findInstagramLocator(dataset, entityJson._id, entityJson.ig_locator)
     if (originalPhoto) {
       output._ig_locator = entityJson.ig_locator   // Only when its in the dataset
+      const originalTags = originalPhoto.tags ?? []
       output[`photo.${naturalIndex}.commitdate`] = originalPhoto.commitdate
       output[`photo.${naturalIndex}.tags`] =
-        Array.from(new Set([...entityJson.tags, ...originalPhoto.tags]))
+        Array.from(new Set([...entityJson.tags, ...originalTags]))
           .sort()
           .join(", ")
     }
