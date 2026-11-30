@@ -56,15 +56,15 @@ photo.8.author: riri_panda616
 photo.8.commitdate: 2026/11/30
 photo.8.link: ig://B49DSMvBRif
 photo.8.tags: couple, portrait, tail
-photo.8.tags.134.coordinates: -1, -1
-photo.8.tags.165.coordinates: -1, -1
+photo.8.tags.134.coordinates: 675, 75
+photo.8.tags.165.coordinates: 150, 600
 photo.9: cwdc://W53uFd-ADQB.jpg
 photo.9.author: riri_panda616
 photo.9.commitdate: 2026/11/30
 photo.9.link: ig://B49DSMvBRig
 photo.9.tags: couple, portrait, whiskers
-photo.9.tags.134.coordinates: -1, -1
-photo.9.tags.165.coordinates: -1, -1
+photo.9.tags.134.coordinates: 655, 495
+photo.9.tags.165.coordinates: 330, 600
 photo.10: cwdc://W5457HKADQF.jpg
 photo.10.author: i.satosato
 photo.10.commitdate: 2019/12/5
@@ -224,8 +224,8 @@ photo.32.author: i.satosato
 photo.32.commitdate: 2026/11/30
 photo.32.link: ig://CgrUSA3hXa4
 photo.32.tags: couple, home, paws, portrait, sample, tail
-photo.32.tags.134.coordinates: -1, -1
-photo.32.tags.165.coordinates: -1, -1
+photo.32.tags.134.coordinates: 240, 90
+photo.32.tags.165.coordinates: 430, 630
 photo.33: cwdc://YRryXvaADQI.jpg
 photo.33.author: i.satosato
 photo.33.commitdate: 2024/6/25
