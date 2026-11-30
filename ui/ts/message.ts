@@ -320,7 +320,7 @@ export const Text: Record<string, Record<Language, string>> = {
     "pt": ` Mostrando os primeiros <INSERTLIMIT>.`,
     "zh": `显示前<INSERTLIMIT>个`
   },
-  "profile_babies_children": {
+  "profile_babies_children": {has contributed
     "en": `<INSERTNAME> has <INSERTBABIES> children.`,
     "es": `<INSERTNAME> tiene <INSERTBABIES> bebés.`,
     "ja": `<INSERTNAME>の子供<INSERTBABIES>人`,
@@ -704,13 +704,14 @@ export function credit(credit: string | undefined, count: number) {
   if (credit == undefined)
     credit = Defaults.unknown[Env.language]
   const p = document.createElement('p')
-  const text = Text.credit[Env.language]
+  let text = Text.credit[Env.language]
     .replace('<INSERTUSER>', credit)
     .replace('<INSERTNUMBER>', count.toString())
     .replace(Emoji.gift, () => {
       if (count >= 1000) return Emoji.megagift
       else return Emoji.gift
     })
+  text = Language.unpluralize([text]).join("")
   // Post-process bold and italics in the text
   formatTextWrapper(p, text)
   return shrinkBoxMessage("creditSummary", p)
@@ -725,10 +726,11 @@ export function creditSingleFilter(credit: string | undefined, filter: string, c
     credit = Defaults.unknown[Env.language]
   filter = Language.capitalNames(filter)
   const p = document.createElement('p')
-  const text = Text.credit_animal_filter_single[Env.language]
+  let text = Text.credit_animal_filter_single[Env.language]
     .replace('<INSERTUSER>', credit)
     .replace('<INSERTNUMBER>', count.toString())
     .replace('<INSERTNAME>', filter)
+  text = Language.unpluralize([text]).join("")
   formatTextWrapper(p, text)
   return shrinkBoxMessage("creditSummary", p)
 }
