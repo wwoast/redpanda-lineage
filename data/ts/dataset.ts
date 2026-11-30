@@ -1163,10 +1163,12 @@ export class Dataset {
           working[`photo.${naturalIndex}.link`] = photo.source
         if (photo.tags)
           working[`photo.${naturalIndex}.tags`] = photo.tags.join(', ')
-        Object.entries(photo.coordinates).map((entry: [string, [number, number]]) => {
-          const [pandaId, coordinates] = entry
-          working[`photo.${naturalIndex}.tags.${pandaId}.coordinates`] = coordinates.join(', ')
-        })
+        if (photo.coordinates) {
+          Object.entries(photo.coordinates).map((entry: [string, [number, number]]) => {
+            const [pandaId, coordinates] = entry
+            working[`photo.${naturalIndex}.tags.${pandaId}.coordinates`] = coordinates.join(', ')
+          })
+        }
       })
     }
     //@ts-ignore
