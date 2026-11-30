@@ -25,16 +25,9 @@ Hopefully the data curated by this project will be usable by a community of red 
 
 ### Background: Why GitHub
 
-GitHub and its related tools are near the forefront of how collaborative workflows are evolving. Most GitHub public projects allow anyone with development expertise to contribute fixes and updates back to the software they use. The key facet that enables collaboration is the _Code Review_ process.
+GitHub and similar "code forge" tools exist near the frontier of collaborative workflows. Most GitHub public projects allow anyone with software expertise to contribute fixes and updates back to open-source projects. _redpanda-lineage_ resembles many other software engineering projects with a public _Code Review_ and coordination process.
 
-  * GitHub accounts provide accountability and identification
-  * Project owners publicly review changes submitted as self-contained branches
-  * Discussion with contributors happens in public
-  * Contributions can be revised and refined before merging into the `master` branch
-  * Integration checks can offer a level of "machine review" above and beyond peer review 
-  * The `master` branch is _protected_ from unreviewed contributions
-
-All of these facets of the collaboration workflow are provided by GitHub absolutely free. The only curiosity in our use of GitHub is the "source code" being a dataset of Red Pandas and the Zoos they live in.
+The one thing that remains unusual about _redpanda-lineage_ is using these software engineering tools and principles for _data collection and aggregation_ about red pandas, not just code.
 
 ### Machine Review
 
@@ -42,9 +35,9 @@ The `export/redpanda.json` file is built with the `data/build.ts` script, and ch
 
 ### A JSON Dataset, Built for Web Applications, and Always Up-To-Date
 
-Since the entire dataset is designed to be downloaded as part of a search website, any user searches will query the locally-downloaded JSON data and finish almost instantly. On modern computers, datasets with many thousands of items can be easily stored in RAM, and there's no need to wait for a remote database to answer your questions. We don't expect a red panda dataset to grow larger than what a modest computer or smartphone can keep in memory.
+Since the entire dataset is designed to be downloaded as part of a search website, any user searches will query the locally-downloaded JSON data and finish almost instantly. On modern computers, datasets with many thousands of items can be easily stored in RAM, so you don't need to wait for a remote database to answer your questions. Just download the whole thing! We don't expect a red panda dataset to grow larger than what a modest computer or smartphone can keep in memory.
 
-Taking advantage of a static JSON dataset, and the Dagoba client-side graph database library, all search page behavior can occur in the browser, which means that static hosting is an option. GitHub itself offers static web hosting through its GitHub Pages feature. The Red Panda Lineage project leverages GitHub pages, not only for documentation and web content, but to store the latest-available copy of the `redpanda.json` dataset. Every time content is merged into the `master` branch, the `redpanda.json` dataset is updated automatically by the _CI_ tooling. 
+Taking advantage of a static JSON dataset, and the Dagoba client-side graph database library, all search page behavior can occur in the browser, which means that static hosting is an option. GitHub itself offers static web hosting through its GitHub Pages feature. _redpanda-lineage_ leverages GitHub pages, not only for documentation and web content, but to store the latest-available copy of the `redpanda.json` dataset.
 
 ----
 
@@ -112,11 +105,7 @@ What is the desired order of search results? And what related information might 
 
 ### Single Panda Result
 
-```
-Found one panda, {name}, and its family at {zoo}. 
-```
-
-If you search for a single panda, either by its id-number, or by specifying both a name and a zoo, you expect to have one clear match for your animal. However, a single result for the search page isn't terribly useful, especially since this is a site about families of red pandas. So if the search you perform returns just a single panda, it makes sense to also return, in order:
+If you search for a single panda, either by `panda.ID`, or by specifying both a name and a zoo, you expect to have one clear match for your animal. However, a single result for the search page isn't terribly useful, especially since this is a site about families of red pandas. So if the search you perform returns just a single panda, it makes sense to also return, in order:
 
 * Any litter mates the panda has, regardless of which zoo they're at
 * The panda's mother and father
@@ -134,75 +123,17 @@ Eventually single-panda results will also display timeline-related data for a pa
 
 ### Multiple Pandas with the Same Name
 
-```
-Found {number} pandas with {name}. Results are sorted from youngest to oldest.
-```
-
 If you search for a panda by name, and there are multiple pandas with that name, the search results should only provide the list of pandas whose names match what you searched for. Ideally, the sorting order would be based on what zoos are most popular, but this isn't something we can reasonably track in the lineage database. It's most likely that pandas you want are on display, which means we should sort based first on youthfulness, and then display any pandas who have passed away afterwards, also in order of age.
 
 ### Search for a Zoo
 
-```
-Found {number} pandas currently at {zoo}. Results are sorted from oldest to youngest. 
-```
-
 If you search for a zoo, you likely want to see all the pandas a zoo currently has. In this case, we'll display a single result card for every panda in the dataset, organized by birthday from oldest to youngest, and leaving out any pandas that have passed away at this zoo.
 
-It gets tricky to search for pandas that were at a zoo, or may have been born at a zoo but have moved. It's worth thinking about what a reasonable search workflow for these queries might be, as they're not captured by the search operators very well. We may end up prompting the user for what kind of search they want to perform, and based on their selection, either return an entire set of pandas for a zoo, alive or dead, or return a set of data for all pandas born at a particular zoo. A query supplement might pop up that says:
+If you want specific information about pandas at particular zoos, can do "born at" or "lived at" queries for a particular `zoo.ID`.
 
-```
-Search instead for all pandas ever born at {zoo}.
-Search instead for all pandas that ever lived at {zoo}.
-```
+### Other Searches
 
-Until timeline data is well fleshed-out, the "all pandas that ever lived at {zoo}" search will be impossible, as we can't account for pandas currently that were neither born nor died at a zoo, but lived there for a brief time.
-
-### Search for a Panda's Children or Litter
-
-```
-{name} has been {gender-noun} to {number} panda cubs. Results are sorted from oldest to youngest.
-{name} has {number} direct siblings in {gender-noun} litter.
-```
-
-If you search for a panda's children, you should get first a summary of the panda {name} you searched for, and then you should get a list of the children from oldest to youngest. Regardless of whether the children are alive or not, they should be in the search results. Similar rules should work for litter-mates, and while there is still a need for date-sorting for litter-mates born on consecutive days, the date information is not relevant to that search.
-
-### Search for a Panda's Siblings
-
-```
-{name} has {number} litter-mates, {number} direct siblings, and {number} half-siblings.
-```
-
-Sibling searches are interesting, because chances are you want to know whether the panda is one of twins or triplets, as well as whether they have any full or half siblings. The ordering priority here should be litter-mates first, followed by direct siblings, oldest to youngest, and lastly including half-siblings, oldest to youngest.
-
-### Search with No Results
-
-```
-No results for {name}, but here is a random zoo that may be of interest.
-No results for {name}, but here is a random panda to make you happy!
-No results for {name}, but today is {birthday-panda}'s birthday!
-```
-
-Heuristically, we should be able to determine whether someone was searching for a zoo or for a panda using some kind of word analysis. Based on that, if we think a zoo was searched for, we can offer a random zoo from the dataset, from a country which matches the currently configured language for the user. If we think a panda was searched for, we can offer a single random panda that lives in a zoo relevant for the currently configured language.
-
-If there is a panda with a birthday in the dataset, we could opt to show a birthday panda instead of doing the normal "no results" behavior.
-
-### Search for a Panda's Extended Family
-
-```
-Found {number} results for {family-type} relations to {name}.
-```
-
-As for other family searches, the priority should be on listing family members at the exact same zoo first, followed by others that no longer live at the same zoo, and followed lastly by others that are no longer alive.
-
-### Boolean Gobbledy-Gook Searches
-
-```
-Found {number} results for a complex query. Results are sorted from youngest to oldest.
-```
-
-If someone wants to mix and match operators and give the domain-specific language a hard time, we should default to a search result strategy that orders pandas from youngest to oldest, with alive and dead pandas interleaved in the search results.
-
-----
+There are stubs for boolean logic in searches, as well as searching for children, littermates, and other family relations, on the lineage graph. None of these are implemented yet.
 
 ## Single Page Application Routing
 

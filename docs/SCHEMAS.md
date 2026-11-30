@@ -15,16 +15,16 @@ from a panda's life in a time-ordered way. There's no upper limit on the
 number of photos that can appear in a panda file.
 
 ```
-pandas/0001_ichikawa/0001_harumaki.txt
+data/pandas/japan/0001_ichikawa/0001_harumaki.txt
 ```
 
 ```
 [panda]
-# panda ids are monotonic-ascending numbers assigned by hand
-_id: <panda-id-number> 
+# panda id numbers are monotonic-ascending numbers assigned by hand
+_id: panda.<id-number> 
 birthday: <YYYY/MM/DD string|unknown>
-birthplace: <zoo-id-number|unknown> 
-children: <ids-for-panda-children>
+birthplace: zoo.<id-number> | wild.<id-number> | unknown
+children: <id-numbers-of-children>
 commitdate: <YYYY/MM/DD this file was first added to this repository>
 # Each name field can have at max 100 characters
 en.name: Harumaki
@@ -36,9 +36,9 @@ ja.nicknames: <utf8-strings with comma separator|none>
 # first name in ja.othernames list used as furigana, or alternate kanji spelling
 ja.othernames: <utf8-strings with comma separator, first string is furigana|none>
 language.order: <list-of-language-prefixes-most-meaningful-for-this-entity>
-litter: <ids-for-panda-siblings-born-in-same-litter>
-location.1: <zoo-id-number>, <date-arrived-at-zoo>
-location.2: <zoo-id-number>, <date-arrived-at-zoo>
+litter: <id-numbers-for-panda-siblings-born-in-same-litter>
+location.1: wild.<id-number>
+location.2: zoo.<id-number>, <date-arrived-at-zoo>
 location.3: ...
 photo.1: <url>
 photo.1.author: <name or instagram handle of the photographer>
@@ -49,24 +49,22 @@ photo.1.tags: <comma-separated-strings, or omitted if none>
 photo.2: ...
 video.1: <url>
 video.1.author: ...
-zoo: <zoo-names-translated-into-zoo-id> 
+zoo: <id-number> 
 ```
 
 #### /zoos
 
 To make it simpler to write panda files, the Zoo information is split off into
-a separate folder and schema. Note that in the final compiled graph of zoos and
-pandas, the zoos are distinguished from pandas by their negative ID numbers,
-while pandas have positive ID numbers. Hackity hack!
+a separate folder and schema.
 
 ```
-zoos/japan/0001_ichikawa.txt
+data/zoos/japan/0001_ichikawa.txt
 ```
 
 ```
 [zoo]
-# zoo ids are monotonic-ascending numbers assigned by hand
-_id: <zoo-id-number>
+# zoo id numbers are monotonic-ascending numbers assigned by hand
+_id: zoo.<id-number>
 commitdate: <YYYY/MM/DD this first appeared in this repository>
 en.address: <google maps address info from google.com> 
 en.location: Chiba Prefecture, Japan
@@ -89,7 +87,7 @@ media files takes a different format than zoos and pandas, one that might
 become the standard format later on since it's not an awful hack.
 
 ```
-media/japan/0001_ichikawa/meito-tell.txt
+data/media/japan/0001_ichikawa/meito-tell.txt
 ```
 
 ```
