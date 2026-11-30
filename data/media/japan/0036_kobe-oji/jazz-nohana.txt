@@ -14,8 +14,8 @@ photo.2.author: i.satosato
 photo.2.commitdate: 2026/11/29
 photo.2.link: ig://CJqWtkYBTyc
 photo.2.tags: couple, keeper, portrait
-photo.2.tags.134.coordinates: -1, -1
-photo.2.tags.166.coordinates: -1, -1
+photo.2.tags.134.coordinates: 455, 125
+photo.2.tags.166.coordinates: 575, 215
 photo.3: cwdc://XbWNWyIADQA.jpg
 photo.3.author: i.satosato
 photo.3.commitdate: 2021/8/6
@@ -28,8 +28,8 @@ photo.4.author: i.satosato
 photo.4.commitdate: 2026/11/29
 photo.4.link: ig://CJsS620BniI
 photo.4.tags: bamboo, couple, home, tail
-photo.4.tags.134.coordinates: -1, -1
-photo.4.tags.166.coordinates: -1, -1
+photo.4.tags.134.coordinates: 575, 155
+photo.4.tags.166.coordinates: 155, 140
 photo.5: cwdc://XbZ4R6oADQA.jpg
 photo.5.author: tomo3700
 photo.5.commitdate: 2021/8/6
@@ -65,17 +65,10 @@ photo.9.link: ig://CKUv0mfB7yx
 photo.9.tags: couple, paws, portrait, sample
 photo.9.tags.134.coordinates: 615, 290
 photo.9.tags.166.coordinates: 530, 535
-photo.10: cwdc://XcnHKReADQA.jpg
-photo.10.author: akiakiakiko18
-photo.10.commitdate: 2026/11/29
-photo.10.link: ig://CKUv0mfB7yx
-photo.10.tags: couple, paws, portrait, sample
-photo.10.tags.134.coordinates: -1, -1
-photo.10.tags.166.coordinates: -1, -1
-photo.11: cwdc://XeL99CJADQD.jpg
-photo.11.author: i.satosato
-photo.11.commitdate: 2021/8/6
-photo.11.link: ig://CLHLN-0hA6F
-photo.11.tags: apple time, couple, paws, portrait, standing
-photo.11.tags.134.coordinates: 115, 100
-photo.11.tags.166.coordinates: 355, 185
+photo.10: cwdc://XeL99CJADQD.jpg
+photo.10.author: i.satosato
+photo.10.commitdate: 2021/8/6
+photo.10.link: ig://CLHLN-0hA6F
+photo.10.tags: apple time, couple, paws, portrait, standing
+photo.10.tags.134.coordinates: 115, 100
+photo.10.tags.166.coordinates: 355, 185

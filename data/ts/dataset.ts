@@ -1163,7 +1163,6 @@ export class Dataset {
           working[`photo.${naturalIndex}.link`] = photo.source
         if (photo.tags)
           working[`photo.${naturalIndex}.tags`] = photo.tags.join(', ')
-        console.log("pre-coordinates")
         if (photo.coordinates) {
           Object.entries(photo.coordinates).map((entry: [string, [number, number]]) => {
             const [pandaId, coordinates] = entry
