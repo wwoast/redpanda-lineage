@@ -33,7 +33,7 @@ The one thing that remains unusual about _redpanda-lineage_ is using these softw
 
 The `export/redpanda.json` file is built with the `data/build.ts` script, and checks the input files for any misformatting or deficiencies. Previously this ran in GitHub _Continuous Integration_ but this feature began costing money so now it exists as manual pre-commit checks.
 
-### A JSON Dataset, Built for Web Applications, and Always Up-To-Date
+### The JSON Dataset
 
 Since the entire dataset is designed to be downloaded as part of a search website, any user searches will query the locally-downloaded JSON data and finish almost instantly. On modern computers, datasets with many thousands of items can be easily stored in RAM, so you don't need to wait for a remote database to answer your questions. Just download the whole thing! We don't expect a red panda dataset to grow larger than what a modest computer or smartphone can keep in memory.
 
