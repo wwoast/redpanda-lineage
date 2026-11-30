@@ -592,6 +592,7 @@ export function unpluralize(pieces: string[]) {
   if (Env.language == "en") {
     for (let [index, input] of pieces.entries()) {
       input = input.replace(/\b1 photos/, "one photo")
+                   .replace(/\b\*\*1\*\* photos/, "**one** photo")
                    .replace(/\b1 new photos/, "one new photo")
                    .replace(/\b1 boys/, "one boy")
                    .replace(/\b1 girls/, "one girl")
@@ -621,6 +622,7 @@ export function unpluralize(pieces: string[]) {
   } else if (Env.language == "es") {
     for (let [index, input] of pieces.entries()) {
       input = input.replace(/\b1 fotos/, "una foto")
+                   .replace(/\b\*\*1\*\* fotos/, "**una** foto")
                    .replace(/\b1 niños/, "un niño")
                    .replace(/\b1 niñas/, "una niña")
                    .replace(/\b1 hermanos/, "un hermano")
@@ -666,6 +668,7 @@ export function unpluralize(pieces: string[]) {
   } else if (Env.language == "pt") {
     for (let [index, input] of pieces.entries()) {
       input = input.replace(/\b1 fotos/, "uma foto")
+                   .replace(/\b\*\*1\*\* fotos/, "**uma** foto")
                    .replace(/\b1 novas fotos/, "uma nova foto")
                    .replace(/\b1 meninos/, "um menino")
                    .replace(/\b1 meninas/, "uma menina")
