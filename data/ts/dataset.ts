@@ -1163,14 +1163,14 @@ export class Dataset {
           working[`photo.${naturalIndex}.link`] = photo.source
         if (photo.tags)
           working[`photo.${naturalIndex}.tags`] = photo.tags.join(', ')
+        console.log("pre-coordinates")
         if (photo.coordinates) {
           Object.entries(photo.coordinates).map((entry: [string, [number, number]]) => {
             const [pandaId, coordinates] = entry
             working[`photo.${naturalIndex}.tags.${pandaId}.coordinates`] = coordinates.join(', ')
           })
         } else {
-          // default coordinates to replace later
-          working['panda.tags'].forEach((pandaId: string) => {
+          entity['panda.tags'].forEach((pandaId: string) => {
             working[`photo.${naturalIndex}.tags.${pandaId}.coordinates`] = '-1, -1'
           })
         }
