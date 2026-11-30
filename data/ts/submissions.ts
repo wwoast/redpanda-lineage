@@ -452,8 +452,9 @@ function mergeConfiguration(dataset: Dataset, result: ProcessedEntity) {
         // Union-set the tags and clobber most photo properties, but keep commitdate
         matchingPhoto.author = fragment.photos[0].author
         matchingPhoto.source = fragment.photos[0].source
+        const matchingTags = matchingPhoto.tags ?? []
         matchingPhoto.tags =
-          Array.from(new Set([...fragment.photos[0].tags, ...matchingPhoto.tags])).sort()
+          Array.from(new Set([...fragment.photos[0].tags, ...matchingTags])).sort()
         matchingPhoto.url = fragment.photos[0].url
       } else {
         fragment.photos.forEach(photo => matchingVertex.photos.push(photo))
