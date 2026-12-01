@@ -169,20 +169,23 @@ export function shrinkNames() {
     span.classList.remove("condensed")
     span.classList.remove("ultraCondensed")
     span.classList.remove("adjusted")
-    // Still apply the condenser style to author nodes, so the updates page
-    // doesn't have super long names in the author boxes
+    // Still apply the condenser style, so the updates page doesn't have
+    // super long names in the author boxes
+    const birthday_nodes =
+      document.querySelectorAll<HTMLHeadingElement>(".caption.birthdayMessage")
+    const memorial_nodes =
+      document.querySelectorAll<HTMLHeadingElement>(".caption.memorialMessage")
     const author_nodes =
       document.querySelectorAll<HTMLHeadingElement>(".caption.updateAuthor")
     const more_author_nodes =
       document.querySelectorAll<HTMLHeadingElement>(".caption.updateAuthorCredit")
-    for (let caption of author_nodes) {
-      // shrinker(caption, 0, "inner", caption.clientWidth - 10, caption.clientWidth)
-      shrinker(caption, 0, "inner", 160)
-    }
-    for (let caption of more_author_nodes) {
-      // shrinker(caption, 0, "inner", caption.clientWidth - 10, caption.clientWidth)
-      shrinker(caption, 0, "inner", 160)
-    }
+    const media_author_nodes =
+      document.querySelectorAll<HTMLHeadingElement>(".caption.groupMediaAuthor")
+    birthday_nodes.forEach(caption => shrinker(caption, 0, "inner", 160))
+    memorial_nodes.forEach(caption => shrinker(caption, 0, "inner", 160))
+    author_nodes.forEach(caption => shrinker(caption, 0, "inner", 160))
+    more_author_nodes.forEach(caption => shrinker(caption, 0, "inner", 160))
+    media_author_nodes.forEach(caption => shrinker(caption, 0, "inner", 160))
   }
   let action = shrinker
   if (mediaQuery().matches == false)
@@ -199,18 +202,13 @@ export function shrinkNames() {
     document.querySelectorAll<HTMLHeadingElement>(".caption.updateAuthorCredit")
   const media_author_nodes =
     document.querySelectorAll<HTMLHeadingElement>(".caption.groupMediaAuthor")
-  for (const link of link_nodes)
-    shrinker(link, 1, "outer", 125)
-  for (const caption of birthday_nodes)
-    action(caption, 0, "inner", 130)
-  for (const caption of memorial_nodes)
-    action(caption, 0, "inner", 130)
-  for (const caption of author_nodes)
-    action(caption, 0, "inner", 130)
-  for (const caption of more_author_nodes)
-    action(caption, 0, "inner", 130)
-  for (const caption of media_author_nodes)
-    action(caption, 0, "inner", 130)
+  // Always shrinker for result card layout names
+  link_nodes.forEach(link => shrinker(link, 1, "outer", 125))
+  birthday_nodes.forEach(caption => action(caption, 0, "inner", 130))
+  memorial_nodes.forEach(caption => action(caption, 0, "inner", 130))
+  author_nodes.forEach(caption => action(caption, 0, "inner", 130))
+  more_author_nodes.forEach(caption => action(caption, 0, "inner", 130))
+  media_author_nodes.forEach(caption => action(caption, 0, "inner", 130))
 }
 
 type SubSection = "children" | "litter" | "parents" | "siblings"

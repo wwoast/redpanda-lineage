@@ -152,18 +152,18 @@ export function shrinkNames() {
     span.classList.remove("condensed");
     span.classList.remove("ultraCondensed");
     span.classList.remove("adjusted");
-    // Still apply the condenser style to author nodes, so the updates page
-    // doesn't have super long names in the author boxes
+    // Still apply the condenser style, so the updates page doesn't have
+    // super long names in the author boxes
+    const birthday_nodes = document.querySelectorAll(".caption.birthdayMessage");
+    const memorial_nodes = document.querySelectorAll(".caption.memorialMessage");
     const author_nodes = document.querySelectorAll(".caption.updateAuthor");
     const more_author_nodes = document.querySelectorAll(".caption.updateAuthorCredit");
-    for (let caption of author_nodes){
-      // shrinker(caption, 0, "inner", caption.clientWidth - 10, caption.clientWidth)
-      shrinker(caption, 0, "inner", 160);
-    }
-    for (let caption of more_author_nodes){
-      // shrinker(caption, 0, "inner", caption.clientWidth - 10, caption.clientWidth)
-      shrinker(caption, 0, "inner", 160);
-    }
+    const media_author_nodes = document.querySelectorAll(".caption.groupMediaAuthor");
+    birthday_nodes.forEach((caption)=>shrinker(caption, 0, "inner", 160));
+    memorial_nodes.forEach((caption)=>shrinker(caption, 0, "inner", 160));
+    author_nodes.forEach((caption)=>shrinker(caption, 0, "inner", 160));
+    more_author_nodes.forEach((caption)=>shrinker(caption, 0, "inner", 160));
+    media_author_nodes.forEach((caption)=>shrinker(caption, 0, "inner", 160));
   };
   let action = shrinker;
   if (mediaQuery().matches == false) action = expander;
@@ -173,12 +173,13 @@ export function shrinkNames() {
   const author_nodes = document.querySelectorAll(".caption.updateAuthor");
   const more_author_nodes = document.querySelectorAll(".caption.updateAuthorCredit");
   const media_author_nodes = document.querySelectorAll(".caption.groupMediaAuthor");
-  for (const link of link_nodes)shrinker(link, 1, "outer", 125);
-  for (const caption of birthday_nodes)action(caption, 0, "inner", 130);
-  for (const caption of memorial_nodes)action(caption, 0, "inner", 130);
-  for (const caption of author_nodes)action(caption, 0, "inner", 130);
-  for (const caption of more_author_nodes)action(caption, 0, "inner", 130);
-  for (const caption of media_author_nodes)action(caption, 0, "inner", 130);
+  // Always shrinker for result card layout names
+  link_nodes.forEach((link)=>shrinker(link, 1, "outer", 125));
+  birthday_nodes.forEach((caption)=>action(caption, 0, "inner", 130));
+  memorial_nodes.forEach((caption)=>action(caption, 0, "inner", 130));
+  author_nodes.forEach((caption)=>action(caption, 0, "inner", 130));
+  more_author_nodes.forEach((caption)=>action(caption, 0, "inner", 130));
+  media_author_nodes.forEach((caption)=>action(caption, 0, "inner", 130));
 }
 /**
  * Instance a Layout object for arranging the names of panda relatives in a
