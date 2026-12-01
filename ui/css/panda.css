@@ -3192,3 +3192,56 @@ div.profileFrame div.profileDossier div.nicknameContainer h4,
 div.profileFrame div.profileDossier div.othernamesContainer h4 { margin: 8px 0 2px; }
 div.profileFrame div.profileDossier div.nicknameContainer ul,
 div.profileFrame div.profileDossier div.othernamesContainer ul { margin: 0; }
+
+/* photo cell on panda / zoo result cards and the panda profile card:
+   shown at the photo's own aspect ratio instead of being stretched to the
+   dossier height (a tall dossier used to turn the photo into a narrow strip
+   and crop faces out). Only very tall photos get cropped, keeping the upper
+   part where the face usually is. */
+div.pandaResult > div.pandaPhoto img,
+div.zooResult > div.zooPhoto img,
+div.profileFrame > div.pandaPhoto img {
+  display: block;
+  height: auto;
+  min-height: 0;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+/* desktop: 320px photo column, photo centred vertically in it; the column
+   keeps the green slab colour all the way down, and the photo stays in view
+   while scrolling (overflow: clip instead of hidden so sticky can work) */
+@media (min-width: 701px) {
+  div.profileFrame:has(> div.pandaPhoto),
+  div.pandaResult,
+  div.zooResult {
+    overflow: clip;
+    background: linear-gradient(to right,
+      var(--green-800) 320px, var(--white) 320px);
+  }
+  div.profileFrame > div.pandaPhoto,
+  div.pandaResult > div.pandaPhoto,
+  div.zooResult > div.zooPhoto {
+    align-self: center;
+    position: sticky;
+    top: 16px;
+  }
+  div.pandaResult > div.pandaPhoto img,
+  div.zooResult > div.zooPhoto img,
+  div.profileFrame > div.pandaPhoto img {
+    width: 320px;
+    max-height: 480px;          /* crop only beyond 2:3 */
+  }
+}
+
+/* phones: photo on top at full card width, same no-crop rule; very tall
+   photos are capped so the dossier still starts within the first screen */
+@media (max-width: 700px) {
+  div.pandaResult > div.pandaPhoto img,
+  div.zooResult > div.zooPhoto img,
+  div.profileFrame > div.pandaPhoto img {
+    width: 100%;
+    max-width: none;
+    max-height: 70vh;
+  }
+}
