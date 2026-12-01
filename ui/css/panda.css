@@ -3245,3 +3245,30 @@ div.profileFrame > div.pandaPhoto img {
     max-height: 70vh;
   }
 }
+
+/* note laid over the placeholder photo when a panda has no photo, or its
+   photo can't be loaded (set by photoMissingNote in gallery.ts) */
+div.pandaPhoto > div.photoMissingNote {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 2;
+  padding: 36px 18px 16px;
+  background: linear-gradient(to top, rgba(0,0,0,.82) 55%, rgba(0,0,0,0));
+  color: var(--white);
+  font-size: 11pt;
+  line-height: 1.5;
+  text-align: center;
+  pointer-events: none;
+}
+div.pandaPhoto > div.photoMissingNote a {
+  display: table;               /* own line, centred under the text */
+  margin: 10px auto 0;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--green-deep);
+  font-weight: 700;
+  text-decoration: none;
+  pointer-events: auto;
+}
+div.pandaPhoto > div.photoMissingNote a:hover { background: var(--lime-2); }
