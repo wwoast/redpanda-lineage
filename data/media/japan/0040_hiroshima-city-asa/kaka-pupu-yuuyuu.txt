@@ -23,9 +23,9 @@ photo.3.author: yossi929
 photo.3.commitdate: 2026/12/1
 photo.3.link: ig://B5SVAj4hzFR
 photo.3.tags: apple time, dish, family, paws, whiskers
-photo.3.tags.224.coordinates: -1, -1
-photo.3.tags.994.coordinates: -1, -1
-photo.3.tags.995.coordinates: -1, -1
+photo.3.tags.224.coordinates: 190, 300
+photo.3.tags.994.coordinates: 430, 370
+photo.3.tags.995.coordinates: 635, 390
 photo.4: cwdc://W6wmDzyADQA.jpg
 photo.4.author: re_ichimaru
 photo.4.commitdate: 2019/11/29
@@ -39,9 +39,9 @@ photo.5.author: re_ichimaru
 photo.5.commitdate: 2026/12/1
 photo.5.link: ig://B5ZfRXpBT0u
 photo.5.tags: family, portrait, whiskers
-photo.5.tags.224.coordinates: -1, -1
-photo.5.tags.994.coordinates: -1, -1
-photo.5.tags.995.coordinates: -1, -1
+photo.5.tags.224.coordinates: 335, 600
+photo.5.tags.994.coordinates: 380, 305
+photo.5.tags.995.coordinates: 620, 350
 photo.6: cwdc://W6xPOASADQA.jpg
 photo.6.author: kmasahon
 photo.6.commitdate: 2020/1/20
