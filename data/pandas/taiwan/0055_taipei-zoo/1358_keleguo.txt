@@ -13,21 +13,16 @@ ja.nicknames: none
 ja.othernames: none
 language.order: zh, en, ja
 litter: none
-photo.1: ig://CeiETk4P3Rv/m
+photo.1: cwdc://Y10GjHUADQA.jpg
 photo.1.author: yuredpanda
-photo.1.commitdate: 2022/8/30
-photo.1.link: https://www.instagram.com/yuredpanda/
-photo.1.tags: portrait, profile
-photo.2: cwdc://Y10GjHUADQA.jpg
+photo.1.commitdate: 2025/10/9
+photo.1.link: ig://C27PhBaOOkb
+photo.1.tags: bamboo, portrait, sample, whiskers
+photo.2: cwdc://Y_2C3SiADQB.jpg
 photo.2.author: yuredpanda
 photo.2.commitdate: 2025/10/9
-photo.2.link: ig://C27PhBaOOkb
-photo.2.tags: bamboo, portrait, sample, whiskers
-photo.3: cwdc://Y_2C3SiADQB.jpg
-photo.3.author: yuredpanda
-photo.3.commitdate: 2025/10/9
-photo.3.link: ig://C78NrHBSFk4
-photo.3.tags: bamboo, portrait, sample, whiskers
+photo.2.link: ig://C78NrHBSFk4
+photo.2.tags: bamboo, portrait, profile, sample, whiskers
 species: 2
 zh.name: 可樂果
 zh.nicknames: none
