@@ -266,8 +266,9 @@ export class Carousel {
 
   /** Switch the currently displayed photo to the next one in the list */
   photoSwap(photo: HTMLImageElement, desired_index: number) {
-    const span_link =
-      photo.parentNode.childNodes[photo.parentNode.childNodes.length - 1]
+    // Find the dog ear by class, not by position: the frame can also hold
+    // a photoMissingNote after it
+    const span_link = photo.parentNode.querySelector('.navigatorLink')
     const [_rnt, entity_num, _, last_index] = photo.id.split("/")
     const max_index = this.photoCount()
     let new_index = 1   // Fallback value
