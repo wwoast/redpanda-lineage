@@ -183,7 +183,7 @@ photo.26.commitdate: 2026/12/1
 photo.26.link: ig://B5po8dbhAzj
 photo.26.tags: baby, brothers, siblings, twins, tail
 photo.26.tags.994.coordinates: 400, 370
-photo.26.tags.995.coordinates: 560 335
+photo.26.tags.995.coordinates: 560, 
 photo.27: cwdc://W7Q5Z_XADQD.jpg
 photo.27.author: apple_jasmine33
 photo.27.commitdate: 2026/12/1
@@ -212,10 +212,10 @@ photo.30.link: ig://B5tUUt5hHP7
 photo.30.tags: baby, bamboo, mofumofu, paws, sample
 photo.30.tags.994.coordinates: 160, 420
 photo.30.tags.995.coordinates: 510, 445
-photo.31: ig://B5u9IUXhORK/m
+photo.31: cwdc://W7bhxtPADQD.jpg
 photo.31.author: craig_craig_craig
 photo.31.commitdate: 2020/1/17
-photo.31.link: https://www.instagram.com/craig_craig_craig/
+photo.31.link: ig://B5u9IUXhORK
 photo.31.tags: baby, keeper
 photo.31.tags.994.coordinates: 215, 75
 photo.31.tags.995.coordinates: 285, 75
