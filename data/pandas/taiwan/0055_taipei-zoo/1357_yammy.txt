@@ -13,21 +13,11 @@ ja.nicknames: none
 ja.othernames: ユミー
 language.order: zh, en, ja
 litter: none
-photo.1: ig://CaPGZzCvTDH/m
+photo.1: cwdc://YGRTBsvADQA.jpg
 photo.1.author: yuredpanda
-photo.1.commitdate: 2022/4/19
-photo.1.link: https://www.instagram.com/yuredpanda/
-photo.1.tags: portrait, whiskers
-photo.2: ig://CbeqIqbLNWj/m
-photo.2.author: yuredpanda
-photo.2.commitdate: 2022/4/19
-photo.2.link: https://www.instagram.com/yuredpanda/
-photo.2.tags: close-up, portrait, whiskers
-photo.3: cwdc://YGRTBsvADQA.jpg
-photo.3.author: yuredpanda
-photo.3.commitdate: 2022/7/3
-photo.3.link: ig://CfJ1wUHv4JW
-photo.3.tags: portrait, profile, smile, tail
+photo.1.commitdate: 2022/7/3
+photo.1.link: ig://CfJ1wUHv4JW
+photo.1.tags: portrait, profile, smile, tail
 species: 2
 zh.name: Yammy
 zh.nicknames: none
