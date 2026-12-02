@@ -15,9 +15,9 @@ photo.2.author: i.satosato
 photo.2.commitdate: 2026/12/1
 photo.2.link: ig://B5QCI2lh4kR
 photo.2.tags: apple time, bite, family, mother's day, portrait, whiskers
-photo.2.tags.224.coordinates: -1, -1
-photo.2.tags.994.coordinates: -1, -1
-photo.2.tags.995.coordinates: -1, -1
+photo.2.tags.224.coordinates: 210, 510
+photo.2.tags.994.coordinates: 565, 310
+photo.2.tags.995.coordinates: 420, 495
 photo.3: ig://B5ZfRXpBT0t/m
 photo.3.author: re_ichimaru
 photo.3.commitdate: 2019/11/29
@@ -55,6 +55,6 @@ photo.7.author: resapanlove
 photo.7.commitdate: 2026/12/1
 photo.7.link: ig://DaKvVB6mgfo
 photo.7.tags: family, door, mofumofu, tail
-photo.7.tags.224.coordinates: -1, -1
-photo.7.tags.994.coordinates: -1, -1
-photo.7.tags.995.coordinates: -1, -1
+photo.7.tags.224.coordinates: 85, 685
+photo.7.tags.994.coordinates: 150, 160
+photo.7.tags.995.coordinates: 365, 340

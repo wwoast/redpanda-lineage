@@ -21,8 +21,8 @@ photo.3.author: resapanlove
 photo.3.commitdate: 2026/12/1
 photo.3.link: ig://B37_RTLh-wu
 photo.3.tags: baby, mofumofu, portrait, sample, siblings, tree, twins
-photo.3.tags.994.coordinates: -1, -1
-photo.3.tags.995.coordinates: -1, -1
+photo.3.tags.994.coordinates: 135, 600
+photo.3.tags.995.coordinates: 350, 115
 photo.4: cwdc://W38x7OrADQA.jpg
 photo.4.author: kmasahon
 photo.4.commitdate: 2019/11/18
@@ -63,8 +63,8 @@ photo.9.author: resapanlove
 photo.9.commitdate: 2026/12/1
 photo.9.link: ig://B5MSaARBZDl
 photo.9.tags: baby, keeper, mofumofu, portrait
-photo.9.tags.994.coordinates: -1, -1
-photo.9.tags.995.coordinates: -1, -1
+photo.9.tags.994.coordinates: 440, 410
+photo.9.tags.995.coordinates: 255, 295
 photo.10: cwdc://W6dryxrADQA.jpg
 photo.10.author: i.satosato
 photo.10.commitdate: 2019/11/29
@@ -77,8 +77,8 @@ photo.11.author: i.satosato
 photo.11.commitdate: 2026/12/1
 photo.11.link: ig://B5QCI2lh4kT
 photo.11.tags: apple time, baby, dish, keeper, lips, portrait, sample, whiskers
-photo.11.tags.994.coordinates: -1, -1
-photo.11.tags.995.coordinates: -1, -1
+photo.11.tags.994.coordinates: 250, 400
+photo.11.tags.995.coordinates: 535, 455
 photo.12: cwdc://W6fge6tADQA.jpg
 photo.12.author: redpanda_nippon_takashi
 photo.12.commitdate: 2019/11/29
@@ -91,8 +91,8 @@ photo.13.author: redpanda_nippon_takashi
 photo.13.commitdate: 2026/12/1
 photo.13.link: ig://B5Q8e7GhPTx
 photo.13.tags: baby, mofumofu, peek, portrait
-photo.13.tags.994.coordinates: -1, -1
-photo.13.tags.995.coordinates: -1, -1
+photo.13.tags.994.coordinates: 225, 480
+photo.13.tags.995.coordinates: 585, 525
 photo.14: ig://B5SVAj4hzFQ/l
 photo.14.author: yossi929
 photo.14.commitdate: 2020/7/28
@@ -140,8 +140,8 @@ photo.20.author: fetorus_mami
 photo.20.commitdate: 2026/12/1
 photo.20.link: ig://B5tUUt5hHP7
 photo.20.tags: baby, bamboo, mofumofu, paws, sample
-photo.20.tags.994.coordinates: -1, -1
-photo.20.tags.995.coordinates: -1, -1
+photo.20.tags.994.coordinates: 160, 420
+photo.20.tags.995.coordinates: 510, 445
 photo.21: ig://B5u9IUXhORK/m
 photo.21.author: craig_craig_craig
 photo.21.commitdate: 2020/1/17
@@ -161,8 +161,8 @@ photo.23.author: fetorus_mami
 photo.23.commitdate: 2026/12/1
 photo.23.link: ig://B6C3XFNhX5b
 photo.23.tags: baby, bamboo, mofumofu, paws, sample, siblings, twins
-photo.23.tags.994.coordinates: -1, -1
-photo.23.tags.995.coordinates: -1, -1
+photo.23.tags.994.coordinates: 215, 370
+photo.23.tags.995.coordinates: 570, 300
 photo.24: ig://B6Tq4HUBwZW/l
 photo.24.author: kisshan324
 photo.24.commitdate: 2020/9/28
@@ -210,8 +210,8 @@ photo.30.author: fetorus_mami
 photo.30.commitdate: 2026/12/1
 photo.30.link: ig://B7-9hRXh8YU
 photo.30.tags: brothers, paws, sample, siblings, twins, whiskers
-photo.30.tags.994.coordinates: -1, -1
-photo.30.tags.995.coordinates: -1, -1
+photo.30.tags.994.coordinates: 620, 160
+photo.30.tags.995.coordinates: 370, 165
 photo.31: ig://B8bd5v_hEPd/l
 photo.31.author: satoshi_jimny
 photo.31.commitdate: 2020/7/28
@@ -231,29 +231,29 @@ photo.33.author: kmasahon
 photo.33.commitdate: 2026/12/1
 photo.33.link: ig://B8gDqMWhqTk
 photo.33.tags: brothers, paws, siblings, twins
-photo.33.tags.994.coordinates: -1, -1
-photo.33.tags.995.coordinates: -1, -1
+photo.33.tags.994.coordinates: 385, 130
+photo.33.tags.995.coordinates: 180, 370
 photo.34: cwdc://XA9u1dNADQD.jpg
 photo.34.author: kmasahon
 photo.34.commitdate: 2026/12/1
 photo.34.link: ig://B8gDqMWhqTl
 photo.34.tags: brothers, paws, siblings, twins
-photo.34.tags.994.coordinates: -1, -1
-photo.34.tags.995.coordinates: -1, -1
+photo.34.tags.994.coordinates: 355, 80
+photo.34.tags.995.coordinates: 230, 350
 photo.35: cwdc://XA9u1dNADQE.jpg
 photo.35.author: kmasahon
 photo.35.commitdate: 2026/12/1
 photo.35.link: ig://B8gDqMWhqTm
 photo.35.tags: brothers, paws, playing, siblings, twins
-photo.35.tags.994.coordinates: -1, -1
-photo.35.tags.995.coordinates: -1, -1
+photo.35.tags.994.coordinates: 265, 350
+photo.35.tags.995.coordinates: 495, 310
 photo.36: cwdc://XA9u1dNADQF.jpg
 photo.36.author: kmasahon
 photo.36.commitdate: 2026/12/1
 photo.36.link: ig://B8gDqMWhqTn
 photo.36.tags: brothers, paws, playing, siblings, twins
-photo.36.tags.994.coordinates: -1, -1
-photo.36.tags.995.coordinates: -1, -1
+photo.36.tags.994.coordinates: 295, 330
+photo.36.tags.995.coordinates: 475, 315
 photo.37: ig://B9ZSF82h17C/l
 photo.37.author: satoshi_jimny
 photo.37.commitdate: 2020/7/28
@@ -266,5 +266,5 @@ photo.38.author: resapanlove
 photo.38.commitdate: 2026/12/1
 photo.38.link: ig://DaKvVB6mgfp
 photo.38.tags: mofumofu, tail
-photo.38.tags.994.coordinates: -1, -1
-photo.38.tags.995.coordinates: -1, -1
+photo.38.tags.994.coordinates: 265, 500
+photo.38.tags.995.coordinates: 570, 300
