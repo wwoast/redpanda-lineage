@@ -114,11 +114,11 @@ photo.16.link: ig://B5Q8e7GhPTx
 photo.16.tags: baby, mofumofu, peek, portrait
 photo.16.tags.994.coordinates: 225, 480
 photo.16.tags.995.coordinates: 585, 525
-photo.17: ig://B5SVAj4hzFQ/l
+photo.17: cwdc://W6iRiMRADQF.jpg
 photo.17.author: yossi929
 photo.17.commitdate: 2020/7/28
-photo.17.link: https://www.instagram.com/yossi929/
-photo.17.tags: brothers, mofumofu, siblings, twins
+photo.17.link: ig://B5SVAj4hzFQ
+photo.17.tags: brothers, mofumofu, portrait, sample, siblings, twins
 photo.17.tags.994.coordinates: 870, 465
 photo.17.tags.995.coordinates: 260, 415
 photo.18: cwdc://W6iRiMRADQB.jpg
@@ -219,136 +219,143 @@ photo.31.link: https://www.instagram.com/craig_craig_craig/
 photo.31.tags: baby, keeper
 photo.31.tags.994.coordinates: 215, 75
 photo.31.tags.995.coordinates: 285, 75
-photo.32: ig://B6C3XFNhX5a/m
-photo.32.author: fetorus_mami
-photo.32.commitdate: 2020/1/7
-photo.32.link: https://www.instagram.com/fetorus_mami/
-photo.32.tags: baby, bamboo, siblings, twins
-photo.32.tags.994.coordinates: 105, 180
-photo.32.tags.995.coordinates: 230, 190
-photo.33: cwdc://W8DWPO7ADQG.jpg
+photo.32: cwdc://W7bhxtPADQC.jpg
+photo.32.author: craig_craig_craig
+photo.32.commitdate: 2026/12/1
+photo.32.link: ig://B5u9IUXhORM
+photo.32.tags: brothers, mofumofu, siblings, twins, whiskers
+photo.32.tags.994.coordinates: -1, -1
+photo.32.tags.995.coordinates: -1, -1
+photo.33: cwdc://W8DWPO7ADQA.jpg
 photo.33.author: fetorus_mami
-photo.33.commitdate: 2026/12/1
-photo.33.link: ig://B6C3XFNhX5b
-photo.33.tags: baby, bamboo, mofumofu, paws, sample, siblings, twins
-photo.33.tags.994.coordinates: 215, 370
-photo.33.tags.995.coordinates: 570, 300
-photo.34: ig://B6Tq4HUBwZW/l
-photo.34.author: kisshan324
-photo.34.commitdate: 2020/9/28
-photo.34.link: https://www.instagram.com/kisshan324/
-photo.34.tags: brothers, paws, portrait, siblings, twins
-photo.34.tags.994.coordinates: 695, 390
-photo.34.tags.995.coordinates: 320, 395
-photo.35: cwdc://W_LksQCADQB.jpg
-photo.35.author: re_ichimaru
-photo.35.commitdate: 2020/1/31
-photo.35.link: ig://B7m-llxBItt
-photo.35.tags: dish, keeper, lunch time, siblings, smile, twins
-photo.35.tags.994.coordinates: 215, 125
-photo.35.tags.995.coordinates: 145, 140
-photo.36: cwdc://W_LksQCADQC.jpg
+photo.33.commitdate: 2020/1/7
+photo.33.link: ig://B6C3XFNhX5a
+photo.33.tags: baby, bamboo, portrait, sample, siblings, twins
+photo.33.tags.994.coordinates: 105, 180
+photo.33.tags.995.coordinates: 230, 190
+photo.34: cwdc://W8DWPO7ADQG.jpg
+photo.34.author: fetorus_mami
+photo.34.commitdate: 2026/12/1
+photo.34.link: ig://B6C3XFNhX5b
+photo.34.tags: baby, bamboo, mofumofu, paws, sample, siblings, twins
+photo.34.tags.994.coordinates: 215, 370
+photo.34.tags.995.coordinates: 570, 300
+photo.35: cwdc://W8k9RTIADQA.jpg
+photo.35.author: kisshan324
+photo.35.commitdate: 2020/9/28
+photo.35.link: ig://B6Tq4HUBwZW
+photo.35.tags: brothers, home, paws, portrait, sample, siblings, twins
+photo.35.tags.994.coordinates: 695, 390
+photo.35.tags.995.coordinates: 320, 395
+photo.36: cwdc://W_LksQCADQB.jpg
 photo.36.author: re_ichimaru
-photo.36.commitdate: 2026/12/1
-photo.36.link: ig://B7m-llxBItu
-photo.36.tags: apple time, dish, keeper, paws, portrait, standing
-photo.36.tags.994.coordinates: -1, -1
-photo.36.tags.995.coordinates: -1, -1
-photo.37: cwdc://W_k8bS3ADQC.jpg
-photo.37.author: redpanda_nippon_takashi
-photo.37.commitdate: 2020/1/31
-photo.37.link: ig://B7zqdHLhumN
-photo.37.tags: bamboo, bite, siblings, twins
-photo.37.tags.994.coordinates: 860, 209
-photo.37.tags.995.coordinates: 315, 345
-photo.38: cwdc://W_pGYQlADQD.jpg
+photo.36.commitdate: 2020/1/31
+photo.36.link: ig://B7m-llxBItt
+photo.36.tags: dish, keeper, lunch time, siblings, smile, twins
+photo.36.tags.994.coordinates: 215, 125
+photo.36.tags.995.coordinates: 145, 140
+photo.37: cwdc://W_LksQCADQC.jpg
+photo.37.author: re_ichimaru
+photo.37.commitdate: 2026/12/1
+photo.37.link: ig://B7m-llxBItu
+photo.37.tags: apple time, dish, keeper, paws, portrait, standing
+photo.37.tags.994.coordinates: -1, -1
+photo.37.tags.995.coordinates: -1, -1
+photo.38: cwdc://W_k8bS3ADQC.jpg
 photo.38.author: redpanda_nippon_takashi
 photo.38.commitdate: 2020/1/31
-photo.38.link: ig://B71vbmChoTn
-photo.38.tags: dish, keeper, paws, siblings, standing, twins
-photo.38.tags.994.coordinates: 110, 120
-photo.38.tags.995.coordinates: 200, 135
-photo.39: cwdc://W_x5Je8ADQA.jpg
-photo.39.author: kipekaila
-photo.39.commitdate: 2020/2/16
-photo.39.link: ig://B76I0NOBXH9
-photo.39.tags: brothers, laying down, mofumofu, siblings, twins
-photo.39.tags.994.coordinates: 225, 55
-photo.39.tags.995.coordinates: 75, 160
-photo.40: cwdc://W_7ijnPADQF.jpg
-photo.40.author: fetorus_mami
-photo.40.commitdate: 2020/5/7
-photo.40.link: ig://B7-9hRXh8YO
-photo.40.tags: brothers, siblings, twins
-photo.40.tags.994.coordinates: 435, 340
-photo.40.tags.995.coordinates: 875, 365
-photo.41: cwdc://W_7ijnPADQJ.jpg
+photo.38.link: ig://B7zqdHLhumN
+photo.38.tags: bamboo, bite, siblings, twins
+photo.38.tags.994.coordinates: 860, 209
+photo.38.tags.995.coordinates: 315, 345
+photo.39: cwdc://W_pGYQlADQD.jpg
+photo.39.author: redpanda_nippon_takashi
+photo.39.commitdate: 2020/1/31
+photo.39.link: ig://B71vbmChoTn
+photo.39.tags: dish, keeper, paws, siblings, standing, twins
+photo.39.tags.994.coordinates: 110, 120
+photo.39.tags.995.coordinates: 200, 135
+photo.40: cwdc://W_x5Je8ADQA.jpg
+photo.40.author: kipekaila
+photo.40.commitdate: 2020/2/16
+photo.40.link: ig://B76I0NOBXH9
+photo.40.tags: brothers, laying down, mofumofu, siblings, twins
+photo.40.tags.994.coordinates: 225, 55
+photo.40.tags.995.coordinates: 75, 160
+photo.41: cwdc://W_7ijnPADQF.jpg
 photo.41.author: fetorus_mami
-photo.41.commitdate: 2026/12/1
-photo.41.link: ig://B7-9hRXh8YU
-photo.41.tags: brothers, paws, sample, siblings, twins, whiskers
-photo.41.tags.994.coordinates: 620, 160
-photo.41.tags.995.coordinates: 370, 165
-photo.42: ig://B8bd5v_hEPd/l
-photo.42.author: satoshi_jimny
-photo.42.commitdate: 2020/7/28
-photo.42.link: https://www.instagram.com/satoshi_jimny/
-photo.42.tags: brothers, paws, playing, siblings, twins
-photo.42.tags.994.coordinates: 755, 580
-photo.42.tags.995.coordinates: 300, 430
-photo.43: cwdc://XA9u1dNADQB.jpg
-photo.43.author: kmasahon
-photo.43.commitdate: 2020/2/23
-photo.43.link: ig://B8gDqMWhqTj
-photo.43.tags: brothers, siblings, twins
-photo.43.tags.994.coordinates: 555, 245
-photo.43.tags.995.coordinates: 285, 425
-photo.44: cwdc://XA9u1dNADQC.jpg
+photo.41.commitdate: 2020/5/7
+photo.41.link: ig://B7-9hRXh8YO
+photo.41.tags: brothers, siblings, twins
+photo.41.tags.994.coordinates: 435, 340
+photo.41.tags.995.coordinates: 875, 365
+photo.42: cwdc://W_7ijnPADQJ.jpg
+photo.42.author: fetorus_mami
+photo.42.commitdate: 2026/12/1
+photo.42.link: ig://B7-9hRXh8YU
+photo.42.tags: brothers, paws, sample, siblings, twins, whiskers
+photo.42.tags.994.coordinates: 620, 160
+photo.42.tags.995.coordinates: 370, 165
+photo.43: cwdc://XA0jUkfADQA.jpg
+photo.43.author: satoshi_jimny
+photo.43.commitdate: 2020/7/28
+photo.43.link: ig://B8bd5v_hEPd
+photo.43.tags: brothers, paws, playing, siblings, twins
+photo.43.tags.994.coordinates: 755, 580
+photo.43.tags.995.coordinates: 300, 430
+photo.44: cwdc://XA9u1dNADQB.jpg
 photo.44.author: kmasahon
-photo.44.commitdate: 2026/12/1
-photo.44.link: ig://B8gDqMWhqTk
-photo.44.tags: brothers, paws, siblings, twins
-photo.44.tags.994.coordinates: 385, 130
-photo.44.tags.995.coordinates: 180, 370
-photo.45: cwdc://XA9u1dNADQD.jpg
+photo.44.commitdate: 2020/2/23
+photo.44.link: ig://B8gDqMWhqTj
+photo.44.tags: brothers, siblings, twins
+photo.44.tags.994.coordinates: 555, 245
+photo.44.tags.995.coordinates: 285, 425
+photo.45: cwdc://XA9u1dNADQC.jpg
 photo.45.author: kmasahon
 photo.45.commitdate: 2026/12/1
-photo.45.link: ig://B8gDqMWhqTl
+photo.45.link: ig://B8gDqMWhqTk
 photo.45.tags: brothers, paws, siblings, twins
-photo.45.tags.994.coordinates: 355, 80
-photo.45.tags.995.coordinates: 230, 350
-photo.46: cwdc://XA9u1dNADQE.jpg
+photo.45.tags.994.coordinates: 385, 130
+photo.45.tags.995.coordinates: 180, 370
+photo.46: cwdc://XA9u1dNADQD.jpg
 photo.46.author: kmasahon
 photo.46.commitdate: 2026/12/1
-photo.46.link: ig://B8gDqMWhqTm
-photo.46.tags: brothers, paws, playing, siblings, twins
-photo.46.tags.994.coordinates: 265, 350
-photo.46.tags.995.coordinates: 495, 310
-photo.47: cwdc://XA9u1dNADQF.jpg
+photo.46.link: ig://B8gDqMWhqTl
+photo.46.tags: brothers, paws, siblings, twins
+photo.46.tags.994.coordinates: 355, 80
+photo.46.tags.995.coordinates: 230, 350
+photo.47: cwdc://XA9u1dNADQE.jpg
 photo.47.author: kmasahon
 photo.47.commitdate: 2026/12/1
-photo.47.link: ig://B8gDqMWhqTn
+photo.47.link: ig://B8gDqMWhqTm
 photo.47.tags: brothers, paws, playing, siblings, twins
-photo.47.tags.994.coordinates: 295, 330
-photo.47.tags.995.coordinates: 475, 315
-photo.48: ig://B9ZSF82h17C/l
-photo.48.author: satoshi_jimny
-photo.48.commitdate: 2020/7/28
-photo.48.link: https://www.instagram.com/satoshi_jimny/
-photo.48.tags: brothers, siblings, twins
-photo.48.tags.994.coordinates: 465, 455
-photo.48.tags.995.coordinates: 645, 420
-photo.49: cwdc://YLFLa2mADQD.webp
-photo.49.author: minatomirai215
-photo.49.commitdate: 2026/12/1
-photo.49.link: ig://Chjx85DB3hh
-photo.49.tags: brothers, mofumofu, portrait, sample, siblings, twins, whiskers
-photo.49.tags.994.coordinates: -1, -1
-photo.49.tags.995.coordinates: -1, -1
-photo.50: cwdc://Z8TGLIVADQG.webp
-photo.50.author: resapanlove
+photo.47.tags.994.coordinates: 265, 350
+photo.47.tags.995.coordinates: 495, 310
+photo.48: cwdc://XA9u1dNADQF.jpg
+photo.48.author: kmasahon
+photo.48.commitdate: 2026/12/1
+photo.48.link: ig://B8gDqMWhqTn
+photo.48.tags: brothers, paws, playing, siblings, twins
+photo.48.tags.994.coordinates: 295, 330
+photo.48.tags.995.coordinates: 475, 315
+photo.49: cwdc://XCwLs-NADQB.jpg
+photo.49.author: satoshi_jimny
+photo.49.commitdate: 2020/7/28
+photo.49.link: ig://B9ZSF82h17C
+photo.49.tags: brothers, siblings, twins
+photo.49.tags.994.coordinates: 465, 455
+photo.49.tags.995.coordinates: 645, 420
+photo.50: cwdc://YLFLa2mADQD.webp
+photo.50.author: minatomirai215
 photo.50.commitdate: 2026/12/1
-photo.50.link: ig://DaKvVB6mgfp
-photo.50.tags: mofumofu, tail
-photo.50.tags.994.coordinates: 265, 500
-photo.50.tags.995.coordinates: 570, 300
+photo.50.link: ig://Chjx85DB3hh
+photo.50.tags: brothers, mofumofu, portrait, sample, siblings, twins, whiskers
+photo.50.tags.994.coordinates: -1, -1
+photo.50.tags.995.coordinates: -1, -1
+photo.51: cwdc://Z8TGLIVADQG.webp
+photo.51.author: resapanlove
+photo.51.commitdate: 2026/12/1
+photo.51.link: ig://DaKvVB6mgfp
+photo.51.tags: mofumofu, tail
+photo.51.tags.994.coordinates: 265, 500
+photo.51.tags.995.coordinates: 570, 300

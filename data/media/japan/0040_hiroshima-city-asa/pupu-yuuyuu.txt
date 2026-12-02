@@ -16,3 +16,10 @@ photo.2.link: ig://B5YwuHmhThf
 photo.2.tags: baby, mother's day, paws, portrait, sample, train
 photo.2.tags.224.coordinates: 270, 215
 photo.2.tags.995.coordinates: 70, 100
+photo.3: cwdc://XCwLs-NADQA.jpg
+photo.3.author: satoshi_jimny
+photo.3.commitdate: 2026/12/1
+photo.3.link: ig://B9ZSF82h17L
+photo.3.tags: bamboo, mother's day
+photo.3.tags.224.coordinates: -1, -1
+photo.3.tags.995.coordinates: -1, -1
