@@ -180,7 +180,7 @@ function animalLink(animal, link_text, options) {
 function appleLink(info, container_element) {
   const other_photos = document.createElement(container_element);
   const credit_count_link = document.createElement('a');
-  credit_count_link.id = `${num(info._id)}/counts/${info.photo_index}`; // Carousel
+  credit_count_link.id = `${info.type}/${num(info._id)}/counts/${info.photo_index}`; // Carousel
   credit_count_link.href = `#credit/${info.photo_credit}`;
   if (Object.keys(Defaults.authors).includes(info.photo_credit)) {
     // Anonymous/uncredited photos get no apple link
@@ -224,7 +224,7 @@ function childIcon(gender) {
 }
 /** Display a link to a photo credit on Instagram or elsewhere */ function creditLink(info, container_element) {
   const credit_link = document.createElement('a');
-  credit_link.id = `${num(info._id)}/author/${info.photo_index}`; // Carousel
+  credit_link.id = `${info.type}/${num(info._id)}/author/${info.photo_index}`; // Carousel
   credit_link.target = "_blank"; // Open in new tab
   credit_link.href = Pandas.authorLink(info.photo_credit, info.photo_link);
   if (Object.keys(Defaults.authors).includes(info.photo_credit)) {
