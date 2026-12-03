@@ -166,8 +166,8 @@ function determine(touch: TouchStats) {
 
 /** Callback to change the photo based on where the touch event happened */
 export function processPhoto(touch: TouchStats, gallery: Gallery.Carousel, elementId: string) {
-  const animalId = elementId.split('/')[0]
-  const navigatorId = `${animalId}/navigator`
+  const [frameId, animalId, _] = elementId.split('/')
+  const navigatorId = `${frameId}/${animalId}/navigator`
   const navigator = document.getElementById(navigatorId)
   const span = navigator?.childNodes[0] as HTMLSpanElement
   if (((touch.diffHorz > 2*MinLength) && (touch.turnCount > 0)) &&

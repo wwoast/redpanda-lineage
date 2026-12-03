@@ -114,8 +114,8 @@ function end(event, touch, gallery, elementId, callback) {
   }
 }
 /** Callback to change the photo based on where the touch event happened */ export function processPhoto(touch, gallery, elementId) {
-  const animalId = elementId.split('/')[0];
-  const navigatorId = `${animalId}/navigator`;
+  const [frameId, animalId, _] = elementId.split('/');
+  const navigatorId = `${frameId}/${animalId}/navigator`;
   const navigator = document.getElementById(navigatorId);
   const span = navigator?.childNodes[0];
   if (touch.diffHorz > 2 * MinLength && touch.turnCount > 0 && (touch.swipeDirection == 'right' || touch.swipeDirection == 'left')) {
