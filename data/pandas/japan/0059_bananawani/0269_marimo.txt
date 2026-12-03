@@ -14,26 +14,36 @@ ja.nicknames: none
 ja.othernames: none
 language.order: ja, en
 litter: 1042
-photo.1: ig://BCASwUmRnb3/m
+photo.1: cwdc://VL-NBtsADQA.jpg
 photo.1.author: image7010
 photo.1.commitdate: 2018/12/15
-photo.1.link: https://www.instagram.com/image7010/
+photo.1.link: ig://BCASwUmRnb3
 photo.1.tags: bamboo, white face
-photo.2: ig://BNoRpfTF_75/m
+photo.2: cwdc://VjOK0DGADQA.jpg
 photo.2.author: kipekaila
 photo.2.commitdate: 2018/12/15
-photo.2.link: https://www.instagram.com/kipekaila/
-photo.2.tags: dish, white face
+photo.2.link: ig://BNoRpfTF_75
+photo.2.tags: dish, sample, whiskers, white face
 photo.3: cwdc://WDAeS2-ADQA.jpg
 photo.3.author: hanamaru_redpanda
 photo.3.commitdate: 2018/12/15
 photo.3.link: ig://BdhbY5PFECi
 photo.3.tags: bamboo, portrait, profile, white face
-photo.4: ig://BiYTY0Al0xw/m
+photo.4: cwdc://WMuOSshADQA.jpg
 photo.4.author: craig_craig_craig
 photo.4.commitdate: 2019/10/8
-photo.4.link: https://www.instagram.com/craig_craig_craig/
-photo.4.tags: climb, spider, white face
+photo.4.link: ig://BiYTY0Al0xw
+photo.4.tags: climb, sample, spider, white face
+photo.5: cwdc://WMuOSshADQB.jpg
+photo.5.author: craig_craig_craig
+photo.5.commitdate: 2026/12/3
+photo.5.link: ig://BiYTY0Al0xx
+photo.5.tags: climb, paws, sample, spider, white face
+photo.6: cwdc://WMuOSshADQC.jpg
+photo.6.author: craig_craig_craig
+photo.6.commitdate: 2026/12/3
+photo.6.link: ig://BiYTY0Al0xy
+photo.6.tags: home, sample, tail, white face
 species: 1
 studbook.id: 0687
 zoo: 59
