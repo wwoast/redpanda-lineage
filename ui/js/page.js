@@ -383,6 +383,7 @@ export const footer = new FooterComponent();
       // new_content.appendChild(kingin)
       // Current memorials
       const memorial_ids = [
+        "panda.330",
         "panda.461"
       ];
       if (!Options.Data.hideDeadPandas) {
@@ -391,7 +392,7 @@ export const footer = new FooterComponent();
       }
       // Please remember these pandas
       // const memorial = 
-      //   Gallery.memorialPhotoCredits(["59"], 3, Message.missing_you)
+      //   Gallery.memorialPhotoCredits(["panda.59"], 3, Message.missing_you)
       // new_content.appendChild(memorial)
       // Birthday logic
       const min_photo_count = 3;
