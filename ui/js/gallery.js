@@ -173,8 +173,8 @@ export class Carousel {
   }
   /** Replace the photographer's credit info for a panda's photo */ singlePhotoCredit(info, last_index, current_index) {
     const entity_id = info._id;
-    const querySafeId = CSS.escape(`#${this.type}/${num(entity_id)}/author/${last_index}`);
-    const credit_link = document.querySelector(querySafeId);
+    const querySafeId = `#${this.type}/${num(entity_id)}/author/${last_index}`;
+    const credit_link = document.getElementById(querySafeId);
     if (!credit_link) return;
     credit_link.id = `${this.type}/${num(entity_id)}/author/${current_index}`;
     if (!Object.keys(Defaults.authors).includes(info.author)) credit_link.href = info.reference;
@@ -184,8 +184,8 @@ export class Carousel {
   }
   /** Replace the photographer's apple points (number of photos on the site) */ userApplePoints(info, last_index, current_index) {
     const entity_id = info._id;
-    const querySafeId = CSS.escape(`#${this.type}/${num(entity_id)}/counts/${last_index}`);
-    const apple_link = document.querySelector(querySafeId);
+    const querySafeId = `#${this.type}/${num(entity_id)}/counts/${last_index}`;
+    const apple_link = document.getElementById(querySafeId);
     if (!apple_link) return;
     apple_link.id = `${this.type}/${num(entity_id)}/counts/${current_index}`;
     if (!Object.keys(Defaults.authors).includes(info.author)) {
