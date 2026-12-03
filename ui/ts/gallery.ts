@@ -255,7 +255,7 @@ export class Carousel {
   /** Replace the photographer's credit info for a panda's photo */
   singlePhotoCredit(info: EnrichedPhoto, last_index: number, current_index: number) {
     const entity_id = info._id
-    const querySafeId = `#${this.type}/${num(entity_id)}/author/${last_index}`
+    const querySafeId = `${this.type}/${num(entity_id)}/author/${last_index}`
     const credit_link = document.getElementById(querySafeId) as HTMLAnchorElement
     if (!credit_link) return
     credit_link.id = `${this.type}/${num(entity_id)}/author/${current_index}`
@@ -270,7 +270,7 @@ export class Carousel {
   /** Replace the photographer's apple points (number of photos on the site) */
   userApplePoints(info: EnrichedPhoto, last_index: number, current_index: number) {
     const entity_id = info._id
-    const querySafeId = `#${this.type}/${num(entity_id)}/counts/${last_index}`
+    const querySafeId = `${this.type}/${num(entity_id)}/counts/${last_index}`
     const apple_link = document.getElementById(querySafeId) as HTMLAnchorElement
     if (!apple_link) return
     apple_link.id = `${this.type}/${num(entity_id)}/counts/${current_index}`
