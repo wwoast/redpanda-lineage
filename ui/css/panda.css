@@ -3192,3 +3192,85 @@ div.profileFrame div.profileDossier div.nicknameContainer h4,
 div.profileFrame div.profileDossier div.othernamesContainer h4 { margin: 8px 0 2px; }
 div.profileFrame div.profileDossier div.nicknameContainer ul,
 div.profileFrame div.profileDossier div.othernamesContainer ul { margin: 0; }
+
+/* photo cell on panda / zoo result cards and the panda profile card:
+   shown at the photo's own aspect ratio instead of being stretched to the
+   dossier height (a tall dossier used to turn the photo into a narrow strip
+   and crop faces out). Only very tall photos get cropped, keeping the upper
+   part where the face usually is. */
+div.pandaResult > div.pandaPhoto img,
+div.zooResult > div.zooPhoto img,
+div.profileFrame > div.pandaPhoto img {
+  display: block;
+  height: auto;
+  min-height: 0;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+/* desktop: 320px photo column, photo pinned to the top of it so the dog ear
+   in its upper left corner stays under the cursor when paging through photos
+   of different shapes; the column keeps the green slab colour all the way
+   down, and the photo stays in view while scrolling (overflow: clip instead
+   of hidden so sticky can work) */
+@media (min-width: 701px) {
+  div.profileFrame:has(> div.pandaPhoto),
+  div.pandaResult,
+  div.zooResult {
+    overflow: clip;
+    background: linear-gradient(to right,
+      var(--green-800) 320px, var(--white) 320px);
+  }
+  div.profileFrame > div.pandaPhoto,
+  div.pandaResult > div.pandaPhoto,
+  div.zooResult > div.zooPhoto {
+    align-self: flex-start;
+    position: sticky;
+    top: 16px;
+  }
+  div.pandaResult > div.pandaPhoto img,
+  div.zooResult > div.zooPhoto img,
+  div.profileFrame > div.pandaPhoto img {
+    width: 320px;
+    max-height: 480px;          /* crop only beyond 2:3 */
+  }
+}
+
+/* phones: photo on top at full card width, same no-crop rule; very tall
+   photos are capped so the dossier still starts within the first screen */
+@media (max-width: 700px) {
+  div.pandaResult > div.pandaPhoto img,
+  div.zooResult > div.zooPhoto img,
+  div.profileFrame > div.pandaPhoto img {
+    width: 100%;
+    max-width: none;
+    max-height: 70vh;
+  }
+}
+
+/* note laid over the placeholder photo when a panda has no photo, or its
+   photo can't be loaded (set by photoMissingNote in gallery.ts) */
+div.pandaPhoto > div.photoMissingNote {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 2;
+  padding: 36px 18px 16px;
+  background: linear-gradient(to top, rgba(0,0,0,.82) 55%, rgba(0,0,0,0));
+  color: var(--white);
+  font-size: 11pt;
+  line-height: 1.5;
+  text-align: center;
+  pointer-events: none;
+}
+div.pandaPhoto > div.photoMissingNote a {
+  display: table;               /* own line, centred under the text */
+  margin: 10px auto 0;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--green-deep);
+  font-weight: 700;
+  text-decoration: none;
+  pointer-events: auto;
+}
+div.pandaPhoto > div.photoMissingNote a:hover { background: var(--lime-2); }

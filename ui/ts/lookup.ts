@@ -1029,6 +1029,42 @@ export const Gui: Record<string, Record<Language, string>> = {
     "pt": "Pais",
     "zh": Defaults.relations.parents["zh"]
   },
+  "photo_instagram": {
+    "en": "This Instagram photo can't be shown here for now.",
+    "es": "Por ahora no se puede mostrar aquí esta foto de Instagram.",
+    "ja": "このInstagramの写真は、現在ここでは表示できません。",
+    "ko": "이 인스타그램 사진은 현재 여기에서 표시할 수 없습니다.",
+    "ne": "यो इन्स्टाग्राम फोटो अहिले यहाँ देखाउन सकिँदैन।",
+    "pt": "No momento, esta foto do Instagram não pode ser exibida aqui.",
+    "zh": "这张 Instagram 照片暂时无法在这里显示。"
+  },
+  "photo_instagram_link": {
+    "en": "View on Instagram",
+    "es": "Ver en Instagram",
+    "ja": "Instagramで見る",
+    "ko": "인스타그램에서 보기",
+    "ne": "इन्स्टाग्राममा हेर्नुहोस्",
+    "pt": "Ver no Instagram",
+    "zh": "在 Instagram 查看"
+  },
+  "photo_none": {
+    "en": "We don't have a photo of this panda yet.",
+    "es": "Todavía no tenemos una foto de este panda.",
+    "ja": "このパンダの写真はまだありません。",
+    "ko": "아직 이 레서판다의 사진이 없습니다.",
+    "ne": "यो निगल्य पोन्याको फोटो अहिलेसम्म छैन।",
+    "pt": "Ainda não temos uma foto deste panda.",
+    "zh": "暂时还没有这只小熊猫的照片。"
+  },
+  "photo_unavailable": {
+    "en": "This photo couldn't be loaded. The original post may have been removed.",
+    "es": "No se pudo cargar esta foto. Es posible que la publicación original se haya eliminado.",
+    "ja": "写真を読み込めませんでした。元の投稿が削除された可能性があります。",
+    "ko": "사진을 불러올 수 없습니다. 원본 게시물이 삭제되었을 수 있습니다.",
+    "ne": "यो फोटो लोड हुन सकेन। मूल पोस्ट हटाइएको हुन सक्छ।",
+    "pt": "Não foi possível carregar esta foto. A publicação original pode ter sido removida.",
+    "zh": "照片无法加载，原帖可能已被删除。"
+  },
   "profile": {
     "en": "Profile",
     "es": "Perfil",

@@ -7,6 +7,39 @@ import * as Page from '@redpanda-lineage/ui/page';
 import P, * as Pandas from '@redpanda-lineage/ui/pandas';
 import * as Show from '@redpanda-lineage/ui/show';
 import * as Touch from '@redpanda-lineage/ui/touch';
+/**
+ * Lay a short explanation over the placeholder image when an animal has no
+ * photo, when its photo is an Instagram post (no longer embeddable), or when
+ * its photo fails to load. Pass `null` to clear the note when a real photo is
+ * shown again (e.g. paging through the carousel).
+ */ function photoMissingNote(image, reason, photoUrl) {
+  const attach = ()=>{
+    const frame = image.parentElement;
+    if (!frame) return false;
+    let note = frame.querySelector(':scope > .photoMissingNote');
+    if (reason == null) {
+      note?.remove();
+      return true;
+    }
+    if (!note) {
+      note = document.createElement('div');
+      note.className = "photoMissingNote";
+      frame.appendChild(note);
+    }
+    note.replaceChildren(document.createTextNode(Gui[reason][Env.language]));
+    if (reason == "photo_instagram" && photoUrl) {
+      const link = document.createElement('a');
+      link.href = url.href(photoUrl);
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.innerText = `${Gui.photo_instagram_link[Env.language]} ↗`;
+      note.appendChild(link);
+    }
+    return true;
+  };
+  // The carousel image isn't in its frame yet on the first render
+  if (!attach()) requestAnimationFrame(attach);
+}
 export class Carousel {
   type = "panda";
   element_class = "pandaPhoto";
@@ -45,13 +78,19 @@ export class Carousel {
     // Fill in details of the image we are displaying
     if (photoUrl == undefined) {
       image.src = this.fallback_url;
+      if (this.type != "zoo") photoMissingNote(image, "photo_none");
     } else {
       // HACK: passing just the animal id from touch handlers
       image.id = `${this.unique}_${this.type}/${num(id)}/photo/${index}`; // For carousel
       image.className = `${this.unique}_${this.type}/${num(id)}/photo`;
-      url.process(image, photoUrl);
+      photoMissingNote(image, null);
+      const shown = url.process(image, photoUrl);
+      if (!shown && this.type != "zoo") photoMissingNote(image, photoUrl.indexOf("ig") == 0 ? "photo_instagram" : "photo_unavailable", photoUrl);
     }
-    image.addEventListener("error", ()=>image.src = this.fallback_url);
+    image.addEventListener("error", ()=>{
+      image.src = this.fallback_url;
+      if (this.type != "zoo") photoMissingNote(image, "photo_unavailable");
+    });
   }
   /** The hover over or swipe menu for photo navigation */ displayPhotoNavigation() {
     const span_link = document.createElement('a');
@@ -146,7 +185,9 @@ export class Carousel {
     this.photoSwap(current_photo_element, next_index);
   }
   /** Switch the currently displayed photo to the next one in the list */ photoSwap(photo, desired_index) {
-    const span_link = photo.parentNode.childNodes[photo.parentNode.childNodes.length - 1];
+    // Find the dog ear by class, not by position: the frame can also hold
+    // a photoMissingNote after it
+    const span_link = photo.parentNode.querySelector('.navigatorLink');
     const [_rnt, entity_num, _, last_index] = photo.id.split("/");
     const max_index = this.photoCount();
     let new_index = 1 // Fallback value
@@ -233,7 +274,9 @@ export class Carousel {
       url.codaworry(image, uri);
     } else {
       image.src = Defaults.photo.url; // Default image
+      return false; // Format we can't display (e.g. `ig://` posts)
     }
+    return true;
   }
 };
 /** 
