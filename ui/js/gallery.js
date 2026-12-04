@@ -52,11 +52,11 @@ export class Carousel {
       image.className = `${this.unique}_${this.type}/${num(id)}/photo`;
       photoMissingNote(image, null);
       const shown = url.process(image, photoUrl);
-      if (!shown && this.type != "zoo") photoMissingNote(image, photoUrl.indexOf("ig") == 0 ? "photo_instagram" : "photo_unavailable", photoUrl);
+      if (!shown && this.info.photos.length > 0) photoMissingNote(image, photoUrl.indexOf("ig") == 0 ? "photo_instagram" : "photo_unavailable", photoUrl);
     }
     image.addEventListener("error", ()=>{
       image.src = this.fallback_url;
-      if (this.type != "zoo") photoMissingNote(image, "photo_unavailable");
+      if (this.info.photos.length > 0) photoMissingNote(image, "photo_unavailable");
     });
   }
   /** The hover over or swipe menu for photo navigation */ displayPhotoNavigation() {
