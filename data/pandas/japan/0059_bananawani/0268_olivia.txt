@@ -21,16 +21,16 @@ photo.1.author: hanamaru_redpanda
 photo.1.commitdate: 2018/12/23
 photo.1.link: ig://BbeJYJ_FXWv
 photo.1.tags: bamboo, paws, portrait, sample
-photo.2: ig://BcymzY5gJY2/m
+photo.2: cwdc://WBi1H2TADQA.jpg
 photo.2.author: chizora1221
 photo.2.commitdate: 2018/7/30
-photo.2.link: https://www.instagram.com/chizora1221/
-photo.2.tags: laying down, tree
-photo.3: ig://BesrIVkhe6-/m
+photo.2.link: ig://BcymzY5gJY2
+photo.2.tags: laying down, portrait, sample, tree, whiskers
+photo.3: cwdc://WFW9xvpADQA.jpg
 photo.3.author: miis_98
 photo.3.commitdate: 2018/7/30
-photo.3.link: https://www.instagram.com/miis_98/
-photo.3.tags: tree
+photo.3.link: ig://BesrIVkhe6-
+photo.3.tags: paws, portrait, sample, tree, whiskers
 photo.4: cwdc://WLTMO9NADQB.jpg
 photo.4.author: hanamaru_redpanda
 photo.4.commitdate: 2018/7/30
@@ -46,66 +46,91 @@ photo.6.author: roko_mm
 photo.6.commitdate: 2018/12/14
 photo.6.link: https://www.instagram.com/p/BrVB5d8FmDe
 photo.6.tags: portrait, profile, sample, whiskers
-photo.7: ig://BydxTyihnrA/m
+photo.7: cwdc://Ws5KIplADQB.jpg
 photo.7.author: miis_98
 photo.7.commitdate: 2019/6/9
-photo.7.link: https://www.instagram.com/miis_98/
-photo.7.tags: dish, paws
-photo.8: ig://B0NehcjhVX1/m
+photo.7.link: ig://BydxTyihnrA
+photo.7.tags: dish, paws, portrait, sample, whiskers
+photo.8: cwdc://WwYkj9nADQA.jpg
 photo.8.author: bananawani_official
 photo.8.commitdate: 2019/8/27
-photo.8.link: https://www.instagram.com/bananawani_official/
-photo.8.tags: portrait, smile
-photo.9: ig://B2-4KsghALu/m
+photo.8.link: ig://B0NehcjhVX1
+photo.8.tags: close-up, portrait, sample, smile, tree, whiskers
+photo.9: cwdc://W17X2dhADQA.jpg
 photo.9.author: takahisakaneuchi
 photo.9.commitdate: 2019/10/8
-photo.9.link: https://www.instagram.com/takahisakaneuchi/
-photo.9.tags: paws, portrait, tree
-photo.10: ig://B91R3t3B34H/m
+photo.9.link: ig://B2-4KsghALu
+photo.9.tags: paws, portrait, sample, tree, whiskers
+photo.10: cwdc://XDoLQgOADQA.jpg
 photo.10.author: _sah_ax7
 photo.10.commitdate: 2020/3/19
-photo.10.link: https://www.instagram.com/_sah_ax7/
+photo.10.link: ig://B91R3t3B34H
 photo.10.tags: bamboo, paws
 photo.11: cwdc://XH_ucHfADQA.jpg
 photo.11.author: wumpwoast
 photo.11.commitdate: 2020/5/17
 photo.11.link: ig://CABDdhfh0fq
 photo.11.tags: paws, portrait
-photo.12: ig://CANCIiQhxiZ/m
+photo.12: cwdc://XIXryJBADQB.jpg
 photo.12.author: bananawani_official
 photo.12.commitdate: 2020/8/3
-photo.12.link: https://www.instagram.com/bananawani_official/
-photo.12.tags: tongue, tree
-photo.13: ig://CDsFidVh1ec/m
+photo.12.link: ig://CANCIiQhxiZ
+photo.12.tags: sample, tongue, tree
+photo.13: cwdc://XPVyl_LADQB.jpg
 photo.13.author: _sah_ax7
 photo.13.commitdate: 2020/9/12
-photo.13.link: https://www.instagram.com/_sah_ax7/
-photo.13.tags: laying down, smile
-photo.14: ig://CEDAzckBFwS/m
+photo.13.link: ig://CDsFidVh1ec
+photo.13.tags: laying down, sample, smile, tongue
+photo.14: cwdc://XQDpH9oADQF.jpg
 photo.14.author: tetusara.ki_
 photo.14.commitdate: 2021/10/7
-photo.14.link: https://www.instagram.com/tetusara.ki_/
-photo.14.tags: portrait, smile, tongue, whiskers
-photo.15: ig://CE7k3O5hmo0/m
+photo.14.link: ig://CEDAzckBFwS
+photo.14.tags: peek, portrait, sample, smile, tongue, whiskers
+photo.15: cwdc://XR0xPiTADQA.jpg
 photo.15.author: tetusara.ki_
 photo.15.commitdate: 2020/11/10
-photo.15.link: https://www.instagram.com/tetusara.ki_/
-photo.15.tags: bamboo, mofumofu, paws, portrait, tongue
-photo.16: ig://CE7lCcEBBw4/m
+photo.15.link: ig://CE7k3O5hmo0
+photo.15.tags: bamboo, mofumofu, paws, portrait, sample, tongue, whiskers
+photo.16: cwdc://XR0xPiTADQB.jpg
 photo.16.author: tetusara.ki_
-photo.16.commitdate: 2020/11/10
-photo.16.link: https://www.instagram.com/tetusara.ki_/
-photo.16.tags: bamboo, peek, portrait, techitechi, whiskers
-photo.17: ig://CFPO7MSBbGm/m
-photo.17.author: fetorus_mami
-photo.17.commitdate: 2020/11/6
-photo.17.link: https://www.instagram.com/fetorus_mami/
-photo.17.tags: bamboo, bite, tongue
-photo.18: ig://CFbUDFwBb3O/m
-photo.18.author: tamazoowalking
-photo.18.commitdate: 2023/1/13
-photo.18.link: https://www.instagram.com/tamazoowalking/
-photo.18.tags: smile
+photo.16.commitdate: 2026/12/4
+photo.16.link: ig://CE7k3O5hmo1
+photo.16.tags: bamboo, paws, portrait, sample
+photo.17: cwdc://XR0xPiTADQC.jpg
+photo.17.author: tetusara.ki_
+photo.17.commitdate: 2026/12/4
+photo.17.link: ig://CE7k3O5hmo2
+photo.17.tags: bamboo, paws, portrait, sample
+photo.18: cwdc://XR0xl8oADQD.jpg
+photo.18.author: tetusara.ki_
+photo.18.commitdate: 2020/11/10
+photo.18.link: ig://CE7lCcEBBw4
+photo.18.tags: bamboo, peek, portrait, techitechi, whiskers
+photo.19: cwdc://XR0xl8oADQE.jpg
+photo.19.author: tetusara.ki_
+photo.19.commitdate: 2026/12/4
+photo.19.link: ig://CE7lCcEBBw5
+photo.19.tags: peek, portrait, sample, tongue
+photo.20: cwdc://XScFXdEADQA.jpg
+photo.20.author: fetorus_mami
+photo.20.commitdate: 2020/11/6
+photo.20.link: ig://CFPO7MSBbGm
+photo.20.tags: bamboo, bite, sample, tongue
+photo.21: cwdc://XS0PnQAADQA.jpg
+photo.21.author: tamazoowalking
+photo.21.commitdate: 2023/1/13
+photo.21.link: ig://CFbUDFwBb3O
+photo.21.tags: sample, smile
+photo.22: cwdc://XS0PnQAADQB.jpg
+photo.22.author: tamazoowalking
+photo.22.commitdate: 2026/12/4
+photo.22.link: ig://CFbUDFwBb3P
+photo.22.tags: paws, sample, smile
+photo.23: cwdc://XS0PnQAADQC.jpg
+photo.23.author: tamazoowalking
+photo.23.commitdate: 2026/12/4
+photo.23.link: ig://CFbUDFwBb3Q
+photo.23.tags: paws, sample, smile, tongue
 species: 1
 studbook.id: 1187
 uncertainty: death exact date
