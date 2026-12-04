@@ -20,44 +20,6 @@ import * as Touch from '@redpanda-lineage/ui/touch'
  * with multiple pandas).
  */
 
-/**
- * Lay a short explanation over the placeholder image when an animal has no
- * photo, when its photo is an Instagram post (no longer embeddable), or when
- * its photo fails to load. Pass `null` to clear the note when a real photo is
- * shown again (e.g. paging through the carousel).
- */
-type PhotoMissingReason = "photo_none" | "photo_instagram" | "photo_unavailable"
-function photoMissingNote(image: HTMLImageElement, reason: PhotoMissingReason | null, photoUrl?: string) {
-  const attach = (): boolean => {
-    const frame = image.parentElement
-    if (!frame)
-      return false
-    let note = frame.querySelector<HTMLDivElement>(':scope > .photoMissingNote')
-    if (reason == null) {
-      note?.remove()
-      return true
-    }
-    if (!note) {
-      note = document.createElement('div')
-      note.className = "photoMissingNote"
-      frame.appendChild(note)
-    }
-    note.replaceChildren(document.createTextNode(Gui[reason][Env.language]))
-    if (reason == "photo_instagram" && photoUrl) {
-      const link = document.createElement('a')
-      link.href = url.href(photoUrl)
-      link.target = "_blank"
-      link.rel = "noopener"
-      link.innerText = `${Gui.photo_instagram_link[Env.language]} ↗`
-      note.appendChild(link)
-    }
-    return true
-  }
-  // The carousel image isn't in its frame yet on the first render
-  if (!attach())
-    requestAnimationFrame(attach)
-}
-
 type CarouselType = "panda" | "wild" | "zoo"
 /** 
  * On the panda results card, a single photo is shown. On mobile, this photo
@@ -132,7 +94,7 @@ export class Carousel {
     // Fill in details of the image we are displaying
     if (photoUrl == undefined) {
       image.src = this.fallback_url
-      if (this.type != "zoo") photoMissingNote(image, "photo_none")
+      if (this.info.photos.length > 0) photoMissingNote(image, "photo_none")
     } else {
       // HACK: passing just the animal id from touch handlers
       image.id = `${this.unique}_${this.type}/${num(id)}/photo/${index}`   // For carousel
@@ -967,6 +929,45 @@ function pandaPhotoCreditSingle(photo: EnrichedPhoto) {
   container.appendChild(img_link)
   container.appendChild(caption_link)
   return container
+}
+
+
+/**
+ * Lay a short explanation over the placeholder image when an animal has no
+ * photo, when its photo is an Instagram post (no longer embeddable), or when
+ * its photo fails to load. Pass `null` to clear the note when a real photo is
+ * shown again (e.g. paging through the carousel).
+ */
+type PhotoMissingReason = "photo_none" | "photo_instagram" | "photo_unavailable"
+function photoMissingNote(image: HTMLImageElement, reason: PhotoMissingReason | null, photoUrl?: string) {
+  const attach = (): boolean => {
+    const frame = image.parentElement
+    if (!frame)
+      return false
+    let note = frame.querySelector<HTMLDivElement>(':scope > .photoMissingNote')
+    if (reason == null) {
+      note?.remove()
+      return true
+    }
+    if (!note) {
+      note = document.createElement('div')
+      note.className = "photoMissingNote"
+      frame.appendChild(note)
+    }
+    note.replaceChildren(document.createTextNode(Gui[reason][Env.language]))
+    if (reason == "photo_instagram" && photoUrl) {
+      const link = document.createElement('a')
+      link.href = url.href(photoUrl)
+      link.target = "_blank"
+      link.rel = "noopener"
+      link.innerText = `${Gui.photo_instagram_link[Env.language]} ↗`
+      note.appendChild(link)
+    }
+    return true
+  }
+  // The carousel image isn't in its frame yet on the first render
+  if (!attach())
+    requestAnimationFrame(attach)
 }
 
 /** Display a gallery of photos with a given tag. */
