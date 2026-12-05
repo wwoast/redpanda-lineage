@@ -19,31 +19,51 @@ photo.1.author: hanamaru_redpanda
 photo.1.commitdate: 2018/12/23
 photo.1.link: ig://BbWlNEml0tj
 photo.1.tags: close-up, mofumofu, portrait, sample, whiskers, white face
-photo.2: ig://Bebmd0jhH8_/m
+photo.2: cwdc://WE00ctnADQA.jpg
 photo.2.author: miis_98
 photo.2.commitdate: 2018/8/21
-photo.2.link: https://www.instagram.com/miis_98/
-photo.2.tags: grooming, white face
-photo.3: ig://BhZB_OOF3kA/m
+photo.2.link: ig://Bebmd0jhH8_
+photo.2.tags: grooming, paws, portrait, sample, white face
+photo.3: cwdc://WKvrfg8ADQA.jpg
 photo.3.author: perie1027vivi
 photo.3.commitdate: 2018/12/15
-photo.3.link: https://www.instagram.com/perie1027vivi/
-photo.3.tags: white face
-photo.4: cwdc://WLniXb9ADQA.jpg
-photo.4.author: hanamaru_redpanda
-photo.4.commitdate: 2018/8/21
-photo.4.link: https://www.instagram.com/p/Bh09bLulgr1
-photo.4.tags: dish, lunch time, portrait, profile, white face
-photo.5: ig://BieTmnelM4y/m
-photo.5.author: craig_craig_craig
+photo.3.link: ig://BhZB_OOF3kA
+photo.3.tags: paws, portrait, sample, whiskers, white face
+photo.4: cwdc://WKvrfg8ADQB.jpg
+photo.4.author: perie1027vivi
+photo.4.commitdate: 2026/12/5
+photo.4.link: ig://BhZB_OOF3kB
+photo.4.tags: bridge, paws, portrait, sample, whiskers
+photo.5: cwdc://WLniXb9ADQA.jpg
+photo.5.author: hanamaru_redpanda
 photo.5.commitdate: 2018/8/21
-photo.5.link: https://www.instagram.com/craig_craig_craig/
-photo.5.tags: white face
-photo.6: ig://BjVvlezFDt4/m
+photo.5.link: https://www.instagram.com/p/Bh09bLulgr1
+photo.5.tags: dish, lunch time, portrait, profile, white face
+photo.6: cwdc://WM6OuTdADQA.jpg
 photo.6.author: craig_craig_craig
 photo.6.commitdate: 2018/8/21
-photo.6.link: https://www.instagram.com/craig_craig_craig/
-photo.6.tags: white face
+photo.6.link: ig://BieTmnelM4y
+photo.6.tags: portrait, sample, whiskers, white face
+photo.7: cwdc://WM6OuTdADQB.jpg
+photo.7.author: craig_craig_craig
+photo.7.commitdate: 2026/12/5
+photo.7.link: ig://BieTmnelM4z
+photo.7.tags: portrait, sample, white face
+photo.8: cwdc://WM6OuTdADQC.jpg
+photo.8.author: craig_craig_craig
+photo.8.commitdate: 2026/12/5
+photo.8.link: ig://BieTmnelM40
+photo.8.tags: bridge, laying down, paws, peek, portrait, sample, tail
+photo.9: cwdc://WM6OuTdADQD.jpg
+photo.9.author: craig_craig_craig
+photo.9.commitdate: 2026/12/5
+photo.9.link: ig://BieTmnelM41
+photo.9.tags: bridge, peek, portrait, sample, tail
+photo.10: cwdc://WOpGsCGADQE.jpg
+photo.10.author: craig_craig_craig
+photo.10.commitdate: 2018/8/21
+photo.10.link: ig://BjVvlezFDt4
+photo.10.tags: paws, sample, tail, white face
 species: 1
 studbook.id: 0572
 zoo: 59
