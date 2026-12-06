@@ -103,11 +103,11 @@ photo.18.author: hanamaru_redpanda
 photo.18.commitdate: 2018/7/30
 photo.18.link: https://www.instagram.com/p/Bhv8Cuul_3K
 photo.18.tags: portrait, profile, sample
-photo.19: ig://BjccS_Blr8y/m
+photo.19: cwdc://WO2gHCjADQA.jpg
 photo.19.author: craig_craig_craig
 photo.19.commitdate: 2018/7/30
-photo.19.link: https://www.instagram.com/craig_craig_craig/
-photo.19.tags: tree
+photo.19.link: ig://BjccS_Blr8y
+photo.19.tags: tail, tree, videolink
 photo.20: cwdc://WR0TTNEADQB.jpg
 photo.20.author: hanamaru_redpanda
 photo.20.commitdate: 2020/3/13
@@ -118,10 +118,11 @@ photo.21.author: miis_98
 photo.21.commitdate: 2018/7/30
 photo.21.link: ig://Bltoloaha9E
 photo.21.tags: portrait, sample, whiskers
-photo.22: ig://Bp_vml2lEGv/m
+photo.22: cwdc://Wb9GuQNADQB.jpg
 photo.22.author: craig_craig_craig
 photo.22.commitdate: 2018/11/11
-photo.22.link: https://www.instagram.com/craig_craig_craig/
+photo.22.link: ig://Bp_vml2lEGv
+photo.22.tags: paws, portrait, sample, smile, tail, videolink, whiskers
 photo.23: cwdc://Wewk-CpADQA.jpg
 photo.23.author: roko_mm
 photo.23.commitdate: 2018/12/15
@@ -227,11 +228,11 @@ photo.43.author: miis_98
 photo.43.commitdate: 2020/8/13
 photo.43.link: ig://CDjLH8ehBpD
 photo.43.tags: bamboo, door, home, paws, portrait, sample
-photo.44: ig://CD0r2I3hmI5/m
+photo.44: cwdc://XPm_NWPADQA.jpg
 photo.44.author: miis_98
 photo.44.commitdate: 2020/9/15
-photo.44.link: https://www.instagram.com/miis_98/
-photo.44.tags: portrait, tail
+photo.44.link: ig://CD0r2I3hmI5
+photo.44.tags: home, paws, portrait, sample, tail, whiskers
 photo.45: cwdc://XQF3TL9ADQA.jpg
 photo.45.author: pink.b22
 photo.45.commitdate: 2020/9/7
@@ -297,10 +298,10 @@ photo.57.author: sasapan34
 photo.57.commitdate: 2022/6/6
 photo.57.link: ig://CdmbrkaPWo4
 photo.57.tags: paws, sample, whiskers
-photo.58: ig://CexcpjbP-ZO/m
+photo.58: cwdc://YFgg0LWADQB.webp
 photo.58.author: miis_98
 photo.58.commitdate: 2022/6/21
-photo.58.link: https://www.instagram.com/miis_98/
+photo.58.link: ig://CexcpjbP-ZO
 photo.58.tags: close-up, paws, portrait, sample, whiskers
 photo.59: cwdc://YHbpERyADQD.jpg
 photo.59.author: bananawani_official
@@ -317,46 +318,51 @@ photo.61.author: pantasanzoo1
 photo.61.commitdate: 2026/12/5
 photo.61.link: ig://Cf6cWQKPOc_
 photo.61.tags: paws, whiskers
-photo.62: ig://ChmnR81r3rF/m
+photo.62: cwdc://YLK2E-LADQC.webp
 photo.62.author: miis_98
 photo.62.commitdate: 2022/8/26
-photo.62.link: https://www.instagram.com/miis_98/
+photo.62.link: ig://ChmnR81r3rF
 photo.62.tags: laying down, mofumofu, portrait, sample, whiskers
-photo.63: cwdc://Yd82GWXADQB.webp
-photo.63.author: leonard_redmof
+photo.63: cwdc://YLK2E-LADQA.webp
+photo.63.author: miis_98
 photo.63.commitdate: 2026/12/5
-photo.63.link: ig://Cq_nSo7hZ5B
-photo.63.tags: paws, portrait, sample, whiskers
-photo.64: cwdc://Yf16UBEADQA.webp
-photo.64.author: minatomirai215
-photo.64.commitdate: 2023/7/3
-photo.64.link: ig://Cr8JZeSPbPp
-photo.64.tags: home, laying down, portrait, sleeping, tail
-photo.65: cwdc://Y6LKAs5ADQA.jpg
-photo.65.author: fetorus_mami
-photo.65.commitdate: 2024/10/6
-photo.65.link: ig://C5GxP0Mv8Od
-photo.65.tags: bamboo, paws, sample, tongue
-photo.66: cwdc://Y6LKAs5ADQB.jpg
+photo.63.link: ig://ChmnR81r3rG
+photo.63.tags: paws, portrait, sample, tail, whiskers
+photo.64: cwdc://Yd82GWXADQB.webp
+photo.64.author: leonard_redmof
+photo.64.commitdate: 2026/12/5
+photo.64.link: ig://Cq_nSo7hZ5B
+photo.64.tags: paws, portrait, sample, whiskers
+photo.65: cwdc://Yf16UBEADQA.webp
+photo.65.author: minatomirai215
+photo.65.commitdate: 2023/7/3
+photo.65.link: ig://Cr8JZeSPbPp
+photo.65.tags: home, laying down, portrait, sleeping, tail
+photo.66: cwdc://Y6LKAs5ADQA.jpg
 photo.66.author: fetorus_mami
 photo.66.commitdate: 2024/10/6
-photo.66.link: ig://C5GxP0Mv8Oe
-photo.66.tags: bamboo, bite, paws, sample
-photo.67: cwdc://Y6LKAs5ADQC.jpg
+photo.66.link: ig://C5GxP0Mv8Od
+photo.66.tags: bamboo, paws, sample, tongue
+photo.67: cwdc://Y6LKAs5ADQB.jpg
 photo.67.author: fetorus_mami
 photo.67.commitdate: 2024/10/6
-photo.67.link: ig://C5GxP0Mv8Of
-photo.67.tags: bamboo, paws, sample
-photo.68: cwdc://Y6LKAs5ADQD.jpg
+photo.67.link: ig://C5GxP0Mv8Oe
+photo.67.tags: bamboo, bite, paws, sample
+photo.68: cwdc://Y6LKAs5ADQC.jpg
 photo.68.author: fetorus_mami
 photo.68.commitdate: 2024/10/6
-photo.68.link: ig://C5GxP0Mv8Og
-photo.68.tags: bamboo, bite, paws, peek, sample
-photo.69: cwdc://Y6LKAs5ADQE.jpg
+photo.68.link: ig://C5GxP0Mv8Of
+photo.68.tags: bamboo, paws, sample
+photo.69: cwdc://Y6LKAs5ADQD.jpg
 photo.69.author: fetorus_mami
 photo.69.commitdate: 2024/10/6
-photo.69.link: ig://C5GxP0Mv8Oh
-photo.69.tags: bamboo, paws, sample, tongue
+photo.69.link: ig://C5GxP0Mv8Og
+photo.69.tags: bamboo, bite, paws, peek, sample
+photo.70: cwdc://Y6LKAs5ADQE.jpg
+photo.70.author: fetorus_mami
+photo.70.commitdate: 2024/10/6
+photo.70.link: ig://C5GxP0Mv8Oh
+photo.70.tags: bamboo, paws, sample, tongue
 species: 1
 studbook.id: 1791
 zoo: 59
