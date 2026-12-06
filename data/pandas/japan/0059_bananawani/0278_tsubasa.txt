@@ -19,26 +19,41 @@ photo.1.author: hanamaru_redpanda
 photo.1.commitdate: 2018/12/23
 photo.1.link: ig://BdcSMqJla9T
 photo.1.tags: baby, dish, portrait
-photo.2: ig://Bdq5AVxn3HL/m
+photo.2: cwdc://WDTZhwDADQA.jpg
 photo.2.author: kotata_513
 photo.2.commitdate: 2018/7/30
-photo.2.link: https://www.instagram.com/kotata_513/
-photo.2.tags: baby, tree
-photo.3: cwdc://WER5mDsADQA.jpg
-photo.3.author: miis_98
-photo.3.commitdate: 2018/7/30
-photo.3.link: https://www.instagram.com/p/BeKJCfmBkjC
-photo.3.tags: baby, portrait, profile, tree
-photo.4: ig://Be87VufBLiZ/m
-photo.4.author: craig_craig_craig
-photo.4.commitdate: 2018/7/30
-photo.4.link: https://www.instagram.com/craig_craig_craig/
-photo.4.tags: baby, tree
-photo.5: ig://BpwyKDIAxyM/m
-photo.5.author: happy_love2.15
-photo.5.commitdate: 2020/8/13
-photo.5.link: https://www.instagram.com/happy_love2.15/
-photo.5.tags: baby, bamboo, mofumofu, paws, portrait, tail, tree
+photo.2.link: ig://Bdq5AVxn3HL
+photo.2.tags: baby, paws, portrait, sample, tree
+photo.3: cwdc://WDTZhwDADQB.jpg
+photo.3.author: kotata_513
+photo.3.commitdate: 2026/12/5
+photo.3.link: ig://Bdq5AVxn3HM
+photo.3.tags: baby, paws, portrait, sample, tree
+photo.4: cwdc://WDTZhwDADQC.jpg
+photo.4.author: kotata_513
+photo.4.commitdate: 2026/12/5
+photo.4.link: ig://Bdq5AVxn3HN
+photo.4.tags: baby, mofumofu, portrait, sample, tail
+photo.5: cwdc://WDTZhwDADQD.jpg
+photo.5.author: kotata_513
+photo.5.commitdate: 2026/12/5
+photo.5.link: ig://Bdq5AVxn3HO
+photo.5.tags: baby, laying down, mofumofu, portrait, sample, tree
+photo.6: cwdc://WDTZhwDADQE.jpg
+photo.6.author: kotata_513
+photo.6.commitdate: 2026/12/5
+photo.6.link: ig://Bdq5AVxn3HP
+photo.6.tags: baby, mofumofu, paws, portrait, sample
+photo.7: cwdc://WER5mDsADQA.jpg
+photo.7.author: miis_98
+photo.7.commitdate: 2018/7/30
+photo.7.link: https://www.instagram.com/p/BeKJCfmBkjC
+photo.7.tags: baby, portrait, profile, tree
+photo.8: cwdc://WF3eMheADQA.jpg
+photo.8.author: craig_craig_craig
+photo.8.commitdate: 2018/7/30
+photo.8.link: ig://Be87VufBLiZ
+photo.8.tags: baby, tree, videolink
 species: 1
 studbook.id: 1792
 zoo: 59
