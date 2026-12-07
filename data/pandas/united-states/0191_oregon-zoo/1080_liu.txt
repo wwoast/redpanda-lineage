@@ -15,6 +15,7 @@ language.order: en, ja
 litter: 1079
 location.1: zoo.84, 2019/6/28
 location.2: zoo.80, 2021/1/1
+location.3: zoo.191, 2026/6/14
 photo.1: ig://CYMDd-srtoh/m
 photo.1.author: worldthathesees
 photo.1.commitdate: 2022/1/4
@@ -36,5 +37,5 @@ photo.4.commitdate: 2022/10/11
 photo.4.link: https://www.instagram.com/p/CinEZU0uFI0
 photo.4.tags: portrait, profile, sample, whiskers
 species: 2
-uncertainty: location.2 exact month/year
-zoo: 80
+uncertainty: location.2 exact month/year, location.3 exact day (1-2wks before 6/24/26)
+zoo: 191

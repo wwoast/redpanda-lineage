@@ -8,7 +8,7 @@ en.name: Enoki
 en.nicknames: none
 en.oldnames: Debree
 en.othernames: none
-gender: m
+gender: f
 ja.name: えのき
 ja.nicknames: none
 ja.oldnames: デブリー
@@ -17,6 +17,7 @@ language.order: en, ja
 litter: 1419
 location.1: zoo.109, 2023/6/13
 location.2: zoo.67, 2024/7/21
+location.3: zoo.191, 2026/5/29
 photo.1: ig://CwpNlovOJzX/m
 photo.1.author: worldthathesees
 photo.1.commitdate: 2023/9/15
@@ -28,5 +29,5 @@ photo.2.commitdate: 2024/8/12
 photo.2.link: ig://Cxv7KmCOfVT
 photo.2.tags: baby
 species: 2
-uncertainty: location.2 date
-zoo: 67
+uncertainty: location.2 date, location.3 date (week before 6/4)
+zoo: 191
