@@ -13,90 +13,161 @@ ja.nicknames: none
 ja.othernames: none
 language.order: ja, en
 litter: none
-photo.1: ig://BdUlcmUgJI6/m
+photo.1: cwdc://WCmyaRJADQA.jpg
 photo.1.author: peek_a_boo00
 photo.1.commitdate: 2019/6/9
-photo.1.link: https://www.instagram.com/peek_a_boo00/
-photo.2: cwdc://WDK4ADFADQA.jpg
-photo.2.author: hanamaru_redpanda
-photo.2.commitdate: 2018/12/23
-photo.2.link: ig://BdmoPfSlVfb
-photo.2.tags: bamboo, paws, portrait, sample, tongue
-photo.3: cwdc://WLigxgpADQB.jpg
+photo.1.link: ig://BdUlcmUgJI6
+photo.1.tags: paws, portrait, sample, whiskers
+photo.2: cwdc://WCmyaRJADQB.jpg
+photo.2.author: peek_a_boo00
+photo.2.commitdate: 2026/12/7
+photo.2.link: ig://BdUlcmUgJI7
+photo.2.tags: bamboo, portrait, smile
+photo.3: cwdc://WDK4ADFADQA.jpg
 photo.3.author: hanamaru_redpanda
-photo.3.commitdate: 2018/8/23
-photo.3.link: ig://BhycoOEl7H1
-photo.3.tags: paws, portrait, sample
-photo.4: cwdc://WSN5ZZpADQC.jpg
+photo.3.commitdate: 2018/12/23
+photo.3.link: ig://BdmoPfSlVfb
+photo.3.tags: bamboo, paws, portrait, sample, tongue
+photo.4: cwdc://WLigxgpADQB.jpg
 photo.4.author: hanamaru_redpanda
 photo.4.commitdate: 2018/8/23
-photo.4.link: ig://BlII8KklzQu
-photo.4.tags: bamboo, paws, peek, portrait, sample
-photo.5: ig://Bl-fnqDlEl4/m
-photo.5.author: miis_98
+photo.4.link: ig://BhycoOEl7H1
+photo.4.tags: paws, portrait, sample
+photo.5: cwdc://WSN5ZZpADQC.jpg
+photo.5.author: hanamaru_redpanda
 photo.5.commitdate: 2018/8/23
-photo.5.link: https://www.instagram.com/miis_98/
-photo.5.tags: dish, lunch time, portrait
-photo.6: cwdc://Wsnu8mKADQA.jpg
+photo.5.link: ig://BlII8KklzQu
+photo.5.tags: bamboo, paws, peek, portrait, sample
+photo.6: cwdc://WT6mwYnADQA.jpg
 photo.6.author: miis_98
-photo.6.commitdate: 2019/6/6
-photo.6.link: ig://ByVDtw1A2wQ
-photo.6.tags: dish, portrait, profile, sample
-photo.7: ig://B3p_y_sBuY-/m
-photo.7.author: _natsu_panda_
-photo.7.commitdate: 2020/1/18
-photo.7.link: https://www.instagram.com/_natsu_panda_/
-photo.7.tags: long-tongue, portrait, tail, tongue, tree, yawn
-photo.8: ig://B96gHDFBx8v/m
-photo.8.author: _sah_ax7
-photo.8.commitdate: 2020/3/20
-photo.8.link: https://www.instagram.com/_sah_ax7/
-photo.8.tags: paws, tree
-photo.9: cwdc://XEPfh5sADQA.jpg
-photo.9.author: wumpwoast
-photo.9.commitdate: 2020/3/26
-photo.9.link: ig://B-I8AamBoSZ
-photo.9.tags: portrait, tail
-photo.10: ig://B_r7lKGhrgG/m
-photo.10.author: ayusuke56
-photo.10.commitdate: 2020/5/4
-photo.10.link: https://www.instagram.com/ayusuke56/
-photo.10.tags: laying down, portrait, tree
-photo.11: ig://CE7pKdTB3yL/m
-photo.11.author: ssc6105
-photo.11.commitdate: 2020/11/10
-photo.11.link: https://www.instagram.com/ssc6105/
-photo.11.tags: blink, dish, portrait
-photo.12: ig://CFeDlS-hjtY/m
-photo.12.author: tamazoowalking
-photo.12.commitdate: 2023/1/11
-photo.12.link: https://www.instagram.com/tamazoowalking/
-photo.12.tags: paws, portrait, sample, whiskers
-photo.13: ig://CUCs5NtMypC/m
-photo.13.author: otenba_redpanda
-photo.13.commitdate: 2021/10/1
-photo.13.link: https://www.instagram.com/otenba_redpanda/
-photo.13.tags: laying down, sleeping, tail, tree
-photo.14: ig://CdDzDUxr58E/m
-photo.14.author: mini_cochi
-photo.14.commitdate: 2022/6/6
-photo.14.link: https://www.instagram.com/mini_cochi/
-photo.14.tags: apple time, bite, keeper, portrait, sample
-photo.15: ig://Cf7qq9sPsBR/m
-photo.15.author: pantasanzoo1
-photo.15.commitdate: 2022/7/31
-photo.15.link: https://www.instagram.com/pantasanzoo1/
-photo.15.tags: paws, sample, tongue, tree
-photo.16: ig://Cmy7N7IvrrX/m
-photo.16.author: mini_cochi
-photo.16.commitdate: 2023/1/12
-photo.16.link: https://www.instagram.com/mini_cochi/
-photo.16.tags: paws, peek, portrait, sample, whiskers
-photo.17: ig://CvIw_WFhA4O/m
-photo.17.author: fetorus_mami
-photo.17.commitdate: 2023/7/31
-photo.17.link: https://www.instagram.com/fetorus_mami/
-photo.17.tags: apple time, keeper, whiskers
+photo.6.commitdate: 2018/8/23
+photo.6.link: ig://Bl-fnqDlEl4
+photo.6.tags: dish, lunch time, portrait, sample, whiskers
+photo.7: cwdc://WgIbupmADQF.jpg
+photo.7.author: craig_craig_craig
+photo.7.commitdate: 2026/12/7
+photo.7.link: ig://BsFaGyjFUun
+photo.7.tags: portrait, sample, tree, whiskers
+photo.8: cwdc://Wsnu8mKADQA.jpg
+photo.8.author: miis_98
+photo.8.commitdate: 2019/6/6
+photo.8.link: ig://ByVDtw1A2wQ
+photo.8.tags: dish, portrait, profile, sample
+photo.9: cwdc://W3RnHD4ADQA.jpg
+photo.9.author: _natsu_panda_
+photo.9.commitdate: 2020/1/18
+photo.9.link: ig://B3p_y_sBuY-
+photo.9.tags: long-tongue, portrait, sample, tail, tongue, tree, yawn
+photo.10: cwdc://XDynvKqADQA.jpg
+photo.10.author: _sah_ax7
+photo.10.commitdate: 2020/3/20
+photo.10.link: ig://B96gHDFBx8v
+photo.10.tags: paws, sample, tree
+photo.11: cwdc://XEPfh5sADQA.jpg
+photo.11.author: wumpwoast
+photo.11.commitdate: 2020/3/26
+photo.11.link: ig://B-I8AamBoSZ
+photo.11.tags: portrait, tail
+photo.12: cwdc://XHVerYtADQC.jpg
+photo.12.author: ayusuke56
+photo.12.commitdate: 2020/5/4
+photo.12.link: ig://B_r7lKGhrgG
+photo.12.tags: laying down, portrait, sample, tree
+photo.13: cwdc://XNk5zc3ADQC.jpg
+photo.13.author: tetusara.ki_
+photo.13.commitdate: 2026/12/7
+photo.13.link: ig://CCzpJMLhEUi
+photo.13.tags: dish, muzzle, portrait, sample
+photo.14: cwdc://XR051_GADQA.jpg
+photo.14.author: ssc6105
+photo.14.commitdate: 2020/11/10
+photo.14.link: ig://CE7pKdTB3yL
+photo.14.tags: blink, dish, portrait, whiskers
+photo.15: cwdc://XS5urqdADQC.jpg
+photo.15.author: tamazoowalking
+photo.15.commitdate: 2023/1/11
+photo.15.link: ig://CFeDlS-hjtY
+photo.15.tags: paws, portrait, sample, whiskers
+photo.16: cwdc://XaFwHXCADQA.jpg
+photo.16.author: fetorus_mami
+photo.16.commitdate: 2026/12/7
+photo.16.link: ig://CJEETJRBVtl
+photo.16.tags: dish, sample, whiskers
+photo.17: ig://CUCs5NtMypC/m
+photo.17.author: otenba_redpanda
+photo.17.commitdate: 2021/10/1
+photo.17.link: https://www.instagram.com/otenba_redpanda/
+photo.17.tags: laying down, sleeping, tail, tree
+photo.18: cwdc://YCFNnuDADQA.webp
+photo.18.author: mini_cochi
+photo.18.commitdate: 2022/6/6
+photo.18.link: ig://CdDzDUxr58E
+photo.18.tags: apple time, bite, keeper, portrait, sample
+photo.19: cwdc://YCFNnuDADQB.webp
+photo.19.author: mini_cochi
+photo.19.commitdate: 2026/12/7
+photo.19.link: ig://CdDzDUxr58F
+photo.19.tags: bamboo, paws, portrait, sample
+photo.20: cwdc://YCFNnuDADQC.webp
+photo.20.author: mini_cochi
+photo.20.commitdate: 2026/12/7
+photo.20.link: ig://CdDzDUxr58G
+photo.20.tags: bamboo, paws, portrait, sample, tongue
+photo.21: cwdc://YH082_4ADQA.jpg
+photo.21.author: pantasanzoo1
+photo.21.commitdate: 2022/7/31
+photo.21.link: ig://Cf7qq9sPsBR
+photo.21.tags: paws, sample, tongue, tree
+photo.22: cwdc://YH082_4ADQB.jpg
+photo.22.author: pantasanzoo1
+photo.22.commitdate: 2026/12/7
+photo.22.link: ig://Cf7qq9sPsBT
+photo.22.tags: laying down, paws, sleeping, tree
+photo.23: cwdc://YH082_4ADQC.jpg
+photo.23.author: pantasanzoo1
+photo.23.commitdate: 2026/12/7
+photo.23.link: ig://Cf7qq9sPsBV
+photo.23.tags: paws, sample, tree
+photo.24: cwdc://YPb0C5jADQB.webp
+photo.24.author: takahisakaneuchi
+photo.24.commitdate: 2026/12/7
+photo.24.link: ig://CjvGQ6hhoxd
+photo.24.tags: close-up, portrait, sample, whiskers
+photo.25: cwdc://YVjd86xADQD.webp
+photo.25.author: mini_cochi
+photo.25.commitdate: 2023/1/12
+photo.25.link: ig://Cmy7N7IvrrX
+photo.25.tags: paws, peek, portrait, sample, tree, whiskers
+photo.26: cwdc://YVjd86xADQE.webp
+photo.26.author: mini_cochi
+photo.26.commitdate: 2026/12/7
+photo.26.link: ig://Cmy7N7IvrrY
+photo.26.tags: paws, portrait, sample, tongue, tree, whiskers
+photo.27: cwdc://YmPJfwrADQB.jpg
+photo.27.author: fetorus_mami
+photo.27.commitdate: 2023/7/31
+photo.27.link: ig://CvIw_WFhA4O
+photo.27.tags: apple time, keeper, whiskers
+photo.28: cwdc://YmPJfwrADQC.webp
+photo.28.author: fetorus_mami
+photo.28.commitdate: 2026/12/7
+photo.28.link: ig://CvIw_WFhA4P
+photo.28.tags: apple time, bite, keeper, paws
+photo.29: cwdc://YmPJfwrADQD.webp
+photo.29.author: fetorus_mami
+photo.29.commitdate: 2026/12/7
+photo.29.link: ig://CvIw_WFhA4Q
+photo.29.tags: apple time, paws
+photo.30: cwdc://Ztzn7vBADQE.webp
+photo.30.author: fetorus_mami
+photo.30.commitdate: 2026/12/7
+photo.30.link: ig://DS7ANVQk3Tr
+photo.30.tags: sample, whiskers
+photo.31: cwdc://Ztzn7vBADQF.webp
+photo.31.author: fetorus_mami
+photo.31.commitdate: 2026/12/7
+photo.31.link: ig://DS7ANVQk3Ts
+photo.31.tags: peek, sample
 species: 1
 studbook.id: 0999
 zoo: 59
