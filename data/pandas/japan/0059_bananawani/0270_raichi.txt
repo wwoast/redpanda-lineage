@@ -163,92 +163,87 @@ photo.30: cwdc://XPeKsM4ADQA.jpg
 photo.30.author: wumpwoast
 photo.30.commitdate: 2020/8/11
 photo.30.link: ig://CDwRlkMBb1r
-photo.30.tags: door, portrait
-photo.31: cwdc://XPeKsM4ADQA.jpg
+photo.30.tags: door, peek, portrait, whiskers
+photo.31: cwdc://XPeKsM4ADQB.jpg
 photo.31.author: wumpwoast
 photo.31.commitdate: 2026/12/5
-photo.31.link: ig://CDwRlkMBb1s
-photo.31.tags: peek, portrait, whiskers
-photo.32: cwdc://XPeKsM4ADQB.jpg
-photo.32.author: wumpwoast
-photo.32.commitdate: 2026/12/5
-photo.32.link: ig://CDwRlkMBb1t
-photo.32.tags: peek, portrait, sample
-photo.33: cwdc://XPoahyPADQA.jpg
+photo.31.link: ig://CDwRlkMBb1t
+photo.31.tags: peek, portrait, sample
+photo.32: cwdc://XPoahyPADQA.jpg
+photo.32.author: mini_cochi
+photo.32.commitdate: 2020/8/22
+photo.32.link: ig://CD1ZgW3hNVi
+photo.32.tags: mofumofu, portrait, sample, smile, tongue
+photo.33: cwdc://XPoahyPADQB.jpg
 photo.33.author: mini_cochi
-photo.33.commitdate: 2020/8/22
-photo.33.link: ig://CD1ZgW3hNVi
-photo.33.tags: mofumofu, portrait, sample, smile, tongue
-photo.34: cwdc://XPoahyPADQB.jpg
+photo.33.commitdate: 2026/12/5
+photo.33.link: ig://CD1ZgW3hNVj
+photo.33.tags: laying down, portrait, sample
+photo.34: cwdc://XPoahyPADQC.jpg
 photo.34.author: mini_cochi
 photo.34.commitdate: 2026/12/5
-photo.34.link: ig://CD1ZgW3hNVj
-photo.34.tags: laying down, portrait, sample
-photo.35: cwdc://XPoahyPADQC.jpg
-photo.35.author: mini_cochi
-photo.35.commitdate: 2026/12/5
-photo.35.link: ig://CD1ZgW3hNVk
-photo.35.tags: portrait, sample, whiskers
-photo.36: cwdc://XP2HieKADQB.jpg
-photo.36.author: miis_98
-photo.36.commitdate: 2020/11/6
-photo.36.link: ig://CD8QAs1BvH0
-photo.36.tags: apple time, old, paws, portrait, sample, whiskers
-photo.37: cwdc://XP6upQAADQF.jpg
+photo.34.link: ig://CD1ZgW3hNVk
+photo.34.tags: portrait, sample, whiskers
+photo.35: cwdc://XP2HieKADQB.jpg
+photo.35.author: miis_98
+photo.35.commitdate: 2020/11/6
+photo.35.link: ig://CD8QAs1BvH0
+photo.35.tags: apple time, old, paws, portrait, sample, whiskers
+photo.36: cwdc://XP6upQAADQF.jpg
+photo.36.author: kotume4935
+photo.36.commitdate: 2021/2/28
+photo.36.link: ig://CD-jkFwBTFU
+photo.36.tags: laying down, old, paws, portrait, sample, smile
+photo.37: cwdc://XP6upQAADQG.jpg
 photo.37.author: kotume4935
-photo.37.commitdate: 2021/2/28
-photo.37.link: ig://CD-jkFwBTFU
-photo.37.tags: laying down, old, paws, portrait, sample, smile
-photo.38: cwdc://XP6upQAADQG.jpg
+photo.37.commitdate: 2026/12/5
+photo.37.link: ig://CD-jkFwBTFV
+photo.37.tags: eye, laying down, old, portrait, sample, tongue
+photo.38: cwdc://XP6upQAADQH.jpg
 photo.38.author: kotume4935
 photo.38.commitdate: 2026/12/5
-photo.38.link: ig://CD-jkFwBTFV
-photo.38.tags: eye, laying down, old, portrait, sample, tongue
-photo.39: cwdc://XP6upQAADQH.jpg
-photo.39.author: kotume4935
+photo.38.link: ig://CD-jkFwBTFW
+photo.38.tags: eye, laying down, portrait, sample, whiskers
+photo.39: cwdc://XR0xPiTADQD.jpg
+photo.39.author: tetusara.ki_
 photo.39.commitdate: 2026/12/5
-photo.39.link: ig://CD-jkFwBTFW
-photo.39.tags: eye, laying down, portrait, sample, whiskers
-photo.40: cwdc://XR0xPiTADQD.jpg
-photo.40.author: tetusara.ki_
-photo.40.commitdate: 2026/12/5
-photo.40.link: ig://CE7k3O5hmo6
-photo.40.tags: apple time, paws, portrait, sample, whiskers
-photo.41: cwdc://XScEtMUADQF.jpg
+photo.39.link: ig://CE7k3O5hmo6
+photo.39.tags: apple time, paws, portrait, sample, whiskers
+photo.40: cwdc://XScEtMUADQF.jpg
+photo.40.author: fetorus_mami
+photo.40.commitdate: 2020/11/6
+photo.40.link: ig://CFPOmD6BgcQ
+photo.40.tags: mofumofu, old, sample, smile, whiskers
+photo.41: cwdc://XScEtMUADQG.jpg
 photo.41.author: fetorus_mami
-photo.41.commitdate: 2020/11/6
-photo.41.link: ig://CFPOmD6BgcQ
-photo.41.tags: mofumofu, old, sample, smile, whiskers
-photo.42: cwdc://XScEtMUADQG.jpg
+photo.41.commitdate: 2026/12/5
+photo.41.link: ig://CFPOmD6BgcR
+photo.41.tags: peek, sample
+photo.42: cwdc://XScEtMUADQH.jpg
 photo.42.author: fetorus_mami
 photo.42.commitdate: 2026/12/5
-photo.42.link: ig://CFPOmD6BgcR
-photo.42.tags: peek, sample
-photo.43: cwdc://XScEtMUADQH.jpg
-photo.43.author: fetorus_mami
-photo.43.commitdate: 2026/12/5
-photo.43.link: ig://CFPOmD6BgcS
-photo.43.tags: sample, whiskers
-photo.44: cwdc://XS0MwAiADQA.jpg
+photo.42.link: ig://CFPOmD6BgcS
+photo.42.tags: sample, whiskers
+photo.43: cwdc://XS0MwAiADQA.jpg
+photo.43.author: tamazoowalking
+photo.43.commitdate: 2023/1/11
+photo.43.link: ig://CFbSneBB7D-
+photo.43.tags: laying down, portrait, sample, whiskers
+photo.44: cwdc://XS0MwAiADQB.jpg
 photo.44.author: tamazoowalking
-photo.44.commitdate: 2023/1/11
-photo.44.link: ig://CFbSneBB7D-
-photo.44.tags: laying down, portrait, sample, whiskers
-photo.45: cwdc://XS0MwAiADQB.jpg
-photo.45.author: tamazoowalking
-photo.45.commitdate: 2026/12/5
-photo.45.link: ig://CFbSneBB7D_
-photo.45.tags: close-up, eye, laying down, portrait, sample, whiskers
-photo.46: cwdc://XWjIpYMADQA.jpg
-photo.46.author: firefoxpanda88
-photo.46.commitdate: 2020/11/15
-photo.46.link: ig://CHSwkJ2BrYC
-photo.46.tags: portrait, sample, whiskers
-photo.47: cwdc://YRqFIcpADQA.jpg
-photo.47.author: wumpwoast
-photo.47.commitdate: 2022/12/20
-photo.47.link: ig://Ck2OzsEuXA2
-photo.47.tags: paws, portrait, sample
+photo.44.commitdate: 2026/12/5
+photo.44.link: ig://CFbSneBB7D_
+photo.44.tags: close-up, eye, laying down, portrait, sample, whiskers
+photo.45: cwdc://XWjIpYMADQA.jpg
+photo.45.author: firefoxpanda88
+photo.45.commitdate: 2020/11/15
+photo.45.link: ig://CHSwkJ2BrYC
+photo.45.tags: portrait, sample, whiskers
+photo.46: cwdc://YRqFIcpADQA.jpg
+photo.46.author: wumpwoast
+photo.46.commitdate: 2022/12/20
+photo.46.link: ig://Ck2OzsEuXA2
+photo.46.tags: paws, portrait, sample
 species: 1
 studbook.id: 0577
 uncertainty: death month/day
