@@ -2,31 +2,38 @@
 _id: media.59.mitsuba-yotsuba
 commitdate: 2019/10/31
 panda.tags: 275, 276
-photo.1: cwdc://WBxVx0ZADQA.jpg
-photo.1.author: fetorus_mami
-photo.1.commitdate: 2019/10/31
-photo.1.link: ig://Bc53IX8lOCY
-photo.1.tags: apple time, brothers, keeper, siblings, sisters, twins
-photo.1.tags.275.coordinates: 220, 85
-photo.1.tags.276.coordinates: 110, 240
-photo.2: cwdc://XFRgvvyADQA.jpg
-photo.2.author: craig_craig_craig
-photo.2.commitdate: 2020/8/23
-photo.2.link: ig://B-p8nVpBUjv
-photo.2.tags: laying down, portrait, siblings, sisters, tail, tree, twins
-photo.2.tags.275.coordinates: 780, 465
-photo.2.tags.276.coordinates: 255, 450
-photo.3: cwdc://XFRgvvyADQB.jpg
+photo.1: cwdc://V-R7xLFADQB.jpg
+photo.1.author: perie1027vivi
+photo.1.commitdate: 2026/12/7
+photo.1.link: ig://BbKKIDSnSb-
+photo.1.tags: home, portrait, sample, siblings, sisters, tail, twins
+photo.1.tags.275.coordinates: -1, -1
+photo.1.tags.276.coordinates: -1, -1
+photo.2: cwdc://WBxVx0ZADQA.jpg
+photo.2.author: fetorus_mami
+photo.2.commitdate: 2019/10/31
+photo.2.link: ig://Bc53IX8lOCY
+photo.2.tags: apple time, brothers, keeper, siblings, sisters, twins
+photo.2.tags.275.coordinates: 220, 85
+photo.2.tags.276.coordinates: 110, 240
+photo.3: cwdc://XFRgvvyADQA.jpg
 photo.3.author: craig_craig_craig
-photo.3.commitdate: 2026/12/7
-photo.3.link: ig://B-p8nVpBUjw
-photo.3.tags: laying down, portrait, siblings, sisters, tree, twins
-photo.3.tags.275.coordinates: -1, -1
-photo.3.tags.276.coordinates: -1, -1
-photo.4: cwdc://XHeSys6ADQA.jpg
-photo.4.author: bananawani_official
-photo.4.commitdate: 2020/8/3
-photo.4.link: ig://B_wVo0NHOBY
-photo.4.tags: bamboo, paws, siblings, sisters, twins
-photo.4.tags.275.coordinates: 875, 295
-photo.4.tags.276.coordinates: 210, 315
+photo.3.commitdate: 2020/8/23
+photo.3.link: ig://B-p8nVpBUjv
+photo.3.tags: laying down, portrait, siblings, sisters, tail, tree, twins
+photo.3.tags.275.coordinates: 780, 465
+photo.3.tags.276.coordinates: 255, 450
+photo.4: cwdc://XFRgvvyADQB.jpg
+photo.4.author: craig_craig_craig
+photo.4.commitdate: 2026/12/7
+photo.4.link: ig://B-p8nVpBUjw
+photo.4.tags: laying down, portrait, siblings, sisters, tree, twins
+photo.4.tags.275.coordinates: -1, -1
+photo.4.tags.276.coordinates: -1, -1
+photo.5: cwdc://XHeSys6ADQA.jpg
+photo.5.author: bananawani_official
+photo.5.commitdate: 2020/8/3
+photo.5.link: ig://B_wVo0NHOBY
+photo.5.tags: bamboo, paws, siblings, sisters, twins
+photo.5.tags.275.coordinates: 875, 295
+photo.5.tags.276.coordinates: 210, 315
