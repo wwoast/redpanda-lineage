@@ -14,41 +14,90 @@ ja.nicknames: none
 ja.othernames: 曙
 language.order: ja, en
 litter: 317, 319
-photo.1: ig://BrVBwKQFHlG/m
+photo.1: cwdc://WenrBZAADQB.jpg
 photo.1.author: roko_mm
 photo.1.commitdate: 2018/12/22
-photo.1.link: https://www.instagram.com/roko_mm/
-photo.1.tags: baby, bamboo
-photo.2: ig://BronAOjAPHn/m
+photo.1.link: ig://BrVBwKQFHlG
+photo.1.tags: baby, bamboo, mofumofu, portrait, sample, whiskers
+photo.2: cwdc://WfO1hhmADQB.jpg
 photo.2.author: resapanlove
 photo.2.commitdate: 2018/12/25
-photo.2.link: https://www.instagram.com/resapanlove/
-photo.2.tags: baby, tree
-photo.3: ig://BrwqL_ulsTH/m
+photo.2.link: ig://BronAOjAPHn
+photo.2.tags: baby, mofumofu, paws, portrait, sample, tree, whiskers
+photo.3: cwdc://Wfe75D9ADQA.jpg
 photo.3.author: fetorus_mami
 photo.3.commitdate: 2018/12/25
-photo.3.link: https://www.instagram.com/fetorus_mami/
-photo.3.tags: baby, wet
-photo.4: ig://BsWo1V0FF9P/m
+photo.3.link: ig://BrwqL_ulsTH
+photo.3.tags: baby, portrait, sample, wet
+photo.4: cwdc://Wfe75D9ADQB.jpg
 photo.4.author: fetorus_mami
-photo.4.commitdate: 2019/1/9
-photo.4.link: https://www.instagram.com/fetorus_mami/
-photo.4.tags: baby, bamboo, paws
-photo.5: ig://BshxC3jFz3L/m
-photo.5.author: fetorus_mami
-photo.5.commitdate: 2019/1/18
-photo.5.link: https://www.instagram.com/fetorus_mami/
-photo.5.tags: baby, tree
-photo.6: ig://BtGA0WMFdgl/m
-photo.6.author: fetorus_mami
-photo.6.commitdate: 2019/1/27
-photo.6.link: https://www.instagram.com/fetorus_mami/
-photo.6.tags: tree, white face
-photo.7: cwdc://WtB8QPzADQA.jpg
-photo.7.author: miis_98
-photo.7.commitdate: 2019/6/10
-photo.7.link: https://www.instagram.com/p/ByiKXlphOKj
-photo.7.tags: portrait, profile, sample, smile
+photo.4.commitdate: 2026/12/8
+photo.4.link: ig://BrwqL_ulsTI
+photo.4.tags: baby, mofumofu, peek, portrait, tail
+photo.5: cwdc://WgIdMc8ADQA.jpg
+photo.5.author: craig_craig_craig
+photo.5.commitdate: 2026/12/8
+photo.5.link: ig://BsFa1sOFoBQ
+photo.5.tags: baby, mofumofu, portrait, sample, smile, tail
+photo.6: cwdc://Wgov08sADQB.jpg
+photo.6.author: perie1027vivi
+photo.6.commitdate: 2026/12/8
+photo.6.link: ig://BsVkJ8GFVNM
+photo.6.tags: bamboo, bite, paws, portrait, sample, tree
+photo.7: cwdc://Wgq5LwIADQF.jpg
+photo.7.author: fetorus_mami
+photo.7.commitdate: 2019/1/9
+photo.7.link: ig://BsWo1V0FF9P
+photo.7.tags: baby, bamboo, paws, portrait
+photo.8: cwdc://WhBJmzmADQC.jpg
+photo.8.author: fetorus_mami
+photo.8.commitdate: 2019/1/18
+photo.8.link: ig://BshxC3jFz3L
+photo.8.tags: baby, portrait, sample, tail, tree
+photo.9: cwdc://WhBJmzmADQD.jpg
+photo.9.author: fetorus_mami
+photo.9.commitdate: 2026/12/8
+photo.9.link: ig://BshxC3jFz3M
+photo.9.tags: baby, bite, paws, portrait, sample, tree, whiskers
+photo.10: cwdc://WhBJmzmADQE.jpg
+photo.10.author: fetorus_mami
+photo.10.commitdate: 2026/12/8
+photo.10.link: ig://BshxC3jFz3N
+photo.10.tags: baby, bite, portrait, smile, tree
+photo.11: cwdc://WiJpJw4ADQG.jpg
+photo.11.author: fetorus_mami
+photo.11.commitdate: 2019/1/27
+photo.11.link: ig://BtGA0WMFdgl
+photo.11.tags: mofumofu, portrait, tree, whiskers, white face
+photo.12: cwdc://WiJpJw4ADQH.jpg
+photo.12.author: fetorus_mami
+photo.12.commitdate: 2026/12/8
+photo.12.link: ig://BtGA0WMFdgm
+photo.12.tags: mofumofu, paws, portrait, whiskers
+photo.13: cwdc://WiJpJw4ADQI.jpg
+photo.13.author: fetorus_mami
+photo.13.commitdate: 2026/12/8
+photo.13.link: ig://BtGA0WMFdgn
+photo.13.tags: mofumofu, paws, portrait, tongue, whiskers
+photo.14: cwdc://WiJpJw4ADQJ.jpg
+photo.14.author: fetorus_mami
+photo.14.commitdate: 2026/12/8
+photo.14.link: ig://BtGA0WMFdgo
+photo.14.tags: mofumofu, portrait, sample, whiskers
+photo.15: cwdc://WiJpJw4ADQK.jpg
+photo.15.author: fetorus_mami
+photo.15.commitdate: 2026/12/8
+photo.15.link: ig://BtGA0WMFdgp
+photo.15.tags: mofumofu, portrait, sample, smile
+photo.16: cwdc://WtB8QPzADQA.jpg
+photo.16.author: miis_98
+photo.16.commitdate: 2019/6/10
+photo.16.link: https://www.instagram.com/p/ByiKXlphOKj
+photo.16.tags: portrait, profile, sample, smile
+photo.17: cwdc://WtB8QPzADQA.jpg
+photo.17.author: miis_98
+photo.17.commitdate: 2026/12/8
+photo.17.link: ig://ByiKXlphOKk
+photo.17.tags: keeper, peek, portrait
 species: 1
-studbook.id: unknown
 zoo: 59
