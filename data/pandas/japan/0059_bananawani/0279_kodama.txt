@@ -218,11 +218,11 @@ photo.41.author: wumpwoast
 photo.41.commitdate: 2020/8/13
 photo.41.link: ig://CDzAyxqhRY8
 photo.41.tags: bamboo, mofumofu, portrait
-photo.42: ig://CD1Ym6XBzZC/m
+photo.42: cwdc://XPoYu5OADQF.jpg
 photo.42.author: mini_cochi
 photo.42.commitdate: 2020/8/21
-photo.42.link: https://www.instagram.com/mini_cochi/
-photo.42.tags: bamboo, bite, mofumofu, portrait, whiskers
+photo.42.link: ig://CD1Ym6XBzZC
+photo.42.tags: bamboo, bite, mofumofu, portrait, sample, whiskers
 photo.43: cwdc://XPoYu5OADQD.jpg
 photo.43.author: mini_cochi
 photo.43.commitdate: 2026/12/8
@@ -423,10 +423,10 @@ photo.82.author: mini_cochi
 photo.82.commitdate: 2026/12/8
 photo.82.link: ig://CiNSolPLDlN
 photo.82.tags: grooming, laying down, paws, portrait, whiskers
-photo.83: ig://CnE4xFoP2KY/m
+photo.83: cwdc://YWHZDPwADQA.webp
 photo.83.author: mini_cochi
 photo.83.commitdate: 2023/3/23
-photo.83.link: https://www.instagram.com/mini_cochi/
+photo.83.link: ig://CnE4xFoP2KY
 photo.83.tags: laying down, mofumofu, portrait, sample, tail, whiskers
 photo.84: cwdc://YWgqPVvADQL.webp
 photo.84.author: fetorus_mami
