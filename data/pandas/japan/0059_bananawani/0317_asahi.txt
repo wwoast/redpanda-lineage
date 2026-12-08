@@ -173,85 +173,80 @@ photo.32.author: miis_98
 photo.32.commitdate: 2022/8/26
 photo.32.link: ig://ChkQqZ9pmXF
 photo.32.tags: bamboo, portrait, sample, smile
-photo.33: ig://CjmynsZBU4i/m
+photo.33: cwdc://YPLMwdSADQC.jpg
 photo.33.author: kotume4935
-photo.33.commitdate: 2022/11/10
-photo.33.link: https://www.instagram.com/kotume4935/
-photo.33.tags: apple time, dish, whiskers
-photo.34: cwdc://YPLMwdSADQC.jpg
-photo.34.author: kotume4935
-photo.34.commitdate: 2026/12/8
-photo.34.link: ig://CjmynsZBU4k
-photo.34.tags: laying down, paws, peek, sample, smile, whiskers
-photo.35: cwdc://YVoIVFKADQC.webp
+photo.33.commitdate: 2026/12/8
+photo.33.link: ig://CjmynsZBU4k
+photo.33.tags: laying down, paws, peek, sample, smile, whiskers
+photo.34: cwdc://YVoIVFKADQC.webp
+photo.34.author: mini_cochi
+photo.34.commitdate: 2023/1/11
+photo.34.link: ig://Cm1QaAVPwGt
+photo.34.tags: air tasting, portrait, sample, tongue, whiskers
+photo.35: cwdc://YVoIVFKADQD.webp
 photo.35.author: mini_cochi
-photo.35.commitdate: 2023/1/11
-photo.35.link: ig://Cm1QaAVPwGt
-photo.35.tags: air tasting, portrait, sample, tongue, whiskers
-photo.36: cwdc://YVoIVFKADQD.webp
-photo.36.author: mini_cochi
-photo.36.commitdate: 2026/12/8
-photo.36.link: ig://Cm1QaAVPwGu
-photo.36.tags: portrait, sample, whiskers
-photo.37: cwdc://YWgsXnYADQB.webp
+photo.35.commitdate: 2026/12/8
+photo.35.link: ig://Cm1QaAVPwGu
+photo.35.tags: portrait, sample, whiskers
+photo.36: cwdc://YWgsXnYADQB.webp
+photo.36.author: fetorus_mami
+photo.36.commitdate: 2023/3/23
+photo.36.link: ig://CnRibRcP7rn
+photo.36.tags: laying down, sample, whiskers
+photo.37: cwdc://YWgsXnYADQC.webp
 photo.37.author: fetorus_mami
-photo.37.commitdate: 2023/3/23
-photo.37.link: ig://CnRibRcP7rn
+photo.37.commitdate: 2026/12/8
+photo.37.link: ig://CnRibRcP7ro
 photo.37.tags: laying down, sample, whiskers
-photo.38: cwdc://YWgsXnYADQC.webp
+photo.38: cwdc://YWgsXnYADQD.webp
 photo.38.author: fetorus_mami
 photo.38.commitdate: 2026/12/8
-photo.38.link: ig://CnRibRcP7ro
-photo.38.tags: laying down, sample, whiskers
-photo.39: cwdc://YWgsXnYADQD.webp
-photo.39.author: fetorus_mami
+photo.38.link: ig://CnRibRcP7rp
+photo.38.tags: blink, laying down, sample, whiskers
+photo.39: cwdc://Yd82GWXADQE.webp
+photo.39.author: leonard_redmof
 photo.39.commitdate: 2026/12/8
-photo.39.link: ig://CnRibRcP7rp
-photo.39.tags: blink, laying down, sample, whiskers
-photo.40: cwdc://Yd82GWXADQE.webp
-photo.40.author: leonard_redmof
+photo.39.link: ig://Cq_nSo7hZ5D
+photo.39.tags: portrait, sample, smile
+photo.40: cwdc://YlxrC25ADQG.jpg
+photo.40.author: fetorus_mami
 photo.40.commitdate: 2026/12/8
-photo.40.link: ig://Cq_nSo7hZ5D
-photo.40.tags: portrait, sample, smile
-photo.41: cwdc://YlxrC25ADQG.jpg
+photo.40.link: ig://Cu6Bw5MvCde
+photo.40.tags: laying down, paws, sample, whiskers
+photo.41: cwdc://Y6LONE3ADQD.jpg
 photo.41.author: fetorus_mami
-photo.41.commitdate: 2026/12/8
-photo.41.link: ig://Cu6Bw5MvCde
-photo.41.tags: laying down, paws, sample, whiskers
-photo.42: cwdc://Y6LONE3ADQD.jpg
+photo.41.commitdate: 2024/10/6
+photo.41.link: ig://C5GzWALvX2B
+photo.41.tags: apple time, close-up, keeper, portrait, sample, whiskers
+photo.42: cwdc://Y6LONE3ADQE.jpg
 photo.42.author: fetorus_mami
 photo.42.commitdate: 2024/10/6
-photo.42.link: ig://C5GzWALvX2B
-photo.42.tags: apple time, close-up, keeper, portrait, sample, whiskers
-photo.43: cwdc://Y6LONE3ADQE.jpg
+photo.42.link: ig://C5GzWALvX2D
+photo.42.tags: apple time, bite, keeper, portrait, sample, whiskers
+photo.43: cwdc://Y6LONE3ADQF.jpg
 photo.43.author: fetorus_mami
 photo.43.commitdate: 2024/10/6
-photo.43.link: ig://C5GzWALvX2D
-photo.43.tags: apple time, bite, keeper, portrait, sample, whiskers
-photo.44: cwdc://Y6LONE3ADQF.jpg
+photo.43.link: ig://C5GzWALvX2F
+photo.43.tags: apple time, keeper, paws, portrait, sample, tail, whiskers
+photo.44: cwdc://Y6LONE3ADQG.jpg
 photo.44.author: fetorus_mami
 photo.44.commitdate: 2024/10/6
-photo.44.link: ig://C5GzWALvX2F
+photo.44.link: ig://C5GzWALvX2G
 photo.44.tags: apple time, keeper, paws, portrait, sample, tail, whiskers
-photo.45: cwdc://Y6LONE3ADQG.jpg
+photo.45: cwdc://Y6LQspxADQA.jpg
 photo.45.author: fetorus_mami
 photo.45.commitdate: 2024/10/6
-photo.45.link: ig://C5GzWALvX2G
-photo.45.tags: apple time, keeper, paws, portrait, sample, tail, whiskers
-photo.46: cwdc://Y6LQspxADQA.jpg
+photo.45.link: ig://C5G0lyovC8h
+photo.45.tags: paws, sample, smile, whiskers
+photo.46: cwdc://Y6LQspxADQB.jpg
 photo.46.author: fetorus_mami
 photo.46.commitdate: 2024/10/6
-photo.46.link: ig://C5G0lyovC8h
+photo.46.link: ig://C5G0lyovC8i
 photo.46.tags: paws, sample, smile, whiskers
-photo.47: cwdc://Y6LQspxADQB.jpg
+photo.47: cwdc://Y6LQspxADQC.jpg
 photo.47.author: fetorus_mami
 photo.47.commitdate: 2024/10/6
-photo.47.link: ig://C5G0lyovC8i
-photo.47.tags: paws, sample, smile, whiskers
-photo.48: cwdc://Y6LQspxADQC.jpg
-photo.48.author: fetorus_mami
-photo.48.commitdate: 2024/10/6
-photo.48.link: ig://C5G0lyovC8j
-photo.48.tags: apple time, paws, sample, smile, whiskers
+photo.47.link: ig://C5G0lyovC8j
+photo.47.tags: apple time, paws, sample, smile, whiskers
 species: 1
 zoo: 59
