@@ -2,19 +2,35 @@
 _id: media.59.akatsuki-akebono-asahi
 commitdate: 2019/8/29
 panda.tags: 317, 318, 319
-photo.1: ig://BqGVxasFk_o/l
+photo.1: cwdc://WcKTD54ADQA.jpg
 photo.1.author: bananawani_official
 photo.1.commitdate: 2020/4/10
-photo.1.link: https://www.instagram.com/bananawani_official/
-photo.1.tags: brothers, siblings, triplets
+photo.1.link: ig://BqGVxasFk_o
+photo.1.tags: baby, brothers, siblings, triplets
 photo.1.tags.317.coordinates: 520, 295
 photo.1.tags.318.coordinates: 305, 545
 photo.1.tags.319.coordinates: 520, 765
-photo.2: ig://BsE_UQklTc6/l
+photo.2: cwdc://WcKTD54ADQB.jpg
 photo.2.author: bananawani_official
-photo.2.commitdate: 2019/8/29
-photo.2.link: https://www.instagram.com/bananawani_official/
-photo.2.tags: brothers, siblings, triplets
-photo.2.tags.317.coordinates: 110, 525
-photo.2.tags.318.coordinates: 835, 480
-photo.2.tags.319.coordinates: 505, 335
+photo.2.commitdate: 2026/12/8
+photo.2.link: ig://BqGVxasFk_p
+photo.2.tags: baby, brothers, close-up, siblings, triplets
+photo.2.tags.317.coordinates: -1, -1
+photo.2.tags.318.coordinates: -1, -1
+photo.2.tags.319.coordinates: -1, -1
+photo.3: cwdc://WenrBZAADQA.jpg
+photo.3.author: roko_mm
+photo.3.commitdate: 2026/12/8
+photo.3.link: ig://BrVBwKQFHlI
+photo.3.tags: brothers, siblings, triplets
+photo.3.tags.317.coordinates: -1, -1
+photo.3.tags.318.coordinates: -1, -1
+photo.3.tags.319.coordinates: -1, -1
+photo.4: cwdc://WgHmJlpADQC.jpg
+photo.4.author: bananawani_official
+photo.4.commitdate: 2019/8/29
+photo.4.link: ig://BsE_UQklTc6
+photo.4.tags: brothers, laying down, siblings, tree, triplets
+photo.4.tags.317.coordinates: 110, 525
+photo.4.tags.318.coordinates: 835, 480
+photo.4.tags.319.coordinates: 505, 335
