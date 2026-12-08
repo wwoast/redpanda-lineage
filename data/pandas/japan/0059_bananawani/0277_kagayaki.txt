@@ -233,136 +233,161 @@ photo.44.author: miis_98
 photo.44.commitdate: 2020/9/15
 photo.44.link: ig://CD0r2I3hmI5
 photo.44.tags: home, paws, portrait, sample, tail, whiskers
-photo.45: cwdc://XQF3TL9ADQA.jpg
-photo.45.author: pink.b22
-photo.45.commitdate: 2020/9/7
-photo.45.link: ig://CEEH5DuhJVa
-photo.45.tags: home, laying down, paws, portrait, sample, whiskers
-photo.46: cwdc://XQx-nHzADQA.jpg
-photo.46.author: kotume4935
-photo.46.commitdate: 2021/2/28
-photo.46.link: ig://CEaLjBphbXa
-photo.46.tags: close-up, portrait, sample, smile, tongue, whiskers
-photo.47: cwdc://XQx-nHzADQB.jpg
-photo.47.author: kotume4935
-photo.47.commitdate: 2026/12/5
-photo.47.link: ig://CEaLjBphbXb
-photo.47.tags: paws, portrait, sample, smile, tongue, whiskers
-photo.48: cwdc://XR6CYMkADQA.jpg
-photo.48.author: tetusara.ki_
-photo.48.commitdate: 2020/9/15
-photo.48.link: ig://CE-NbkCBVED
-photo.48.tags: close-up, laying down, mofumofu, portrait, sample, whiskers
-photo.49: cwdc://XScEtMUADQA.jpg
-photo.49.author: fetorus_mami
-photo.49.commitdate: 2026/12/5
-photo.49.link: ig://CFPOmD6BgcU
-photo.49.tags: sample, whiskers
-photo.50: cwdc://XScEtMUADQB.jpg
-photo.50.author: fetorus_mami
+photo.45: cwdc://XPoYu5OADQA.jpg
+photo.45.author: mini_cochi
+photo.45.commitdate: 2026/12/8
+photo.45.link: ig://CD1Ym6XBzZF
+photo.45.tags: paws, portrait, sample, smile, whiskers
+photo.46: cwdc://XPoYu5OADQB.jpg
+photo.46.author: mini_cochi
+photo.46.commitdate: 2026/12/8
+photo.46.link: ig://CD1Ym6XBzZG
+photo.46.tags: laying down, paws, portrait, sample, smile, tongue, whiskers
+photo.47: cwdc://XPoYu5OADQC.jpg
+photo.47.author: mini_cochi
+photo.47.commitdate: 2026/12/8
+photo.47.link: ig://CD1Ym6XBzZH
+photo.47.tags: laying down, paws, portrait, sample, tongue
+photo.48: cwdc://XQF3TL9ADQA.jpg
+photo.48.author: pink.b22
+photo.48.commitdate: 2020/9/7
+photo.48.link: ig://CEEH5DuhJVa
+photo.48.tags: home, laying down, paws, portrait, sample, whiskers
+photo.49: cwdc://XQx-nHzADQA.jpg
+photo.49.author: kotume4935
+photo.49.commitdate: 2021/2/28
+photo.49.link: ig://CEaLjBphbXa
+photo.49.tags: close-up, portrait, sample, smile, tongue, whiskers
+photo.50: cwdc://XQx-nHzADQB.jpg
+photo.50.author: kotume4935
 photo.50.commitdate: 2026/12/5
-photo.50.link: ig://CFPOmD6BgcV
-photo.50.tags: laying down, sample, whiskers
-photo.51: cwdc://XS0FPt2ADQA.jpg
-photo.51.author: tamazoowalking
-photo.51.commitdate: 2023/1/11
-photo.51.link: ig://CFbO3UrB4-E
-photo.51.tags: portrait, sample, whiskers
-photo.52: cwdc://XS0FPt2ADQB.jpg
-photo.52.author: tamazoowalking
+photo.50.link: ig://CEaLjBphbXb
+photo.50.tags: paws, portrait, sample, smile, tongue, whiskers
+photo.51: cwdc://XR6CYMkADQA.jpg
+photo.51.author: tetusara.ki_
+photo.51.commitdate: 2020/9/15
+photo.51.link: ig://CE-NbkCBVED
+photo.51.tags: close-up, laying down, mofumofu, portrait, sample, whiskers
+photo.52: cwdc://XScEtMUADQA.jpg
+photo.52.author: fetorus_mami
 photo.52.commitdate: 2026/12/5
-photo.52.link: ig://CFbO3UrB4-F
-photo.52.tags: portrait, sample, whiskers
-photo.53: cwdc://XS0FPt2ADQC.jpg
-photo.53.author: tamazoowalking
+photo.52.link: ig://CFPOmD6BgcU
+photo.52.tags: sample, whiskers
+photo.53: cwdc://XScEtMUADQB.jpg
+photo.53.author: fetorus_mami
 photo.53.commitdate: 2026/12/5
-photo.53.link: ig://CFbO3UrB4-H
-photo.53.tags: laying down, paws, peek, portrait
-photo.54: cwdc://XaFwHXCADQC.jpg
-photo.54.author: fetorus_mami
-photo.54.commitdate: 2026/12/5
-photo.54.link: ig://CJEETJRBVte
-photo.54.tags: sample, whiskers
-photo.55: cwdc://X8ubxJTADQB.jpg
-photo.55.author: bananawani_official
-photo.55.commitdate: 2023/8/27
-photo.55.link: ig://CaYaICZpgh3
-photo.55.tags: apple time, mofumofu, paws, portrait, sample, tail, whiskers
-photo.56: cwdc://X8ubxJTADQC.jpg
-photo.56.author: bananawani_official
+photo.53.link: ig://CFPOmD6BgcV
+photo.53.tags: laying down, sample, whiskers
+photo.54: cwdc://XS0FPt2ADQA.jpg
+photo.54.author: tamazoowalking
+photo.54.commitdate: 2023/1/11
+photo.54.link: ig://CFbO3UrB4-E
+photo.54.tags: portrait, sample, whiskers
+photo.55: cwdc://XS0FPt2ADQB.jpg
+photo.55.author: tamazoowalking
+photo.55.commitdate: 2026/12/5
+photo.55.link: ig://CFbO3UrB4-F
+photo.55.tags: portrait, sample, whiskers
+photo.56: cwdc://XS0FPt2ADQC.jpg
+photo.56.author: tamazoowalking
 photo.56.commitdate: 2026/12/5
-photo.56.link: ig://CaYaICZpgh4
-photo.56.tags: laying down, mofumofu, portrait, sample, tail, whiskers
-photo.57: cwdc://YDKe4NUADQA.jpg
-photo.57.author: sasapan34
-photo.57.commitdate: 2022/6/6
-photo.57.link: ig://CdmbrkaPWo4
-photo.57.tags: paws, sample, whiskers
-photo.58: cwdc://YFgg0LWADQB.webp
-photo.58.author: miis_98
-photo.58.commitdate: 2022/6/21
-photo.58.link: ig://CexcpjbP-ZO
-photo.58.tags: close-up, paws, portrait, sample, whiskers
-photo.59: cwdc://YHbpERyADQD.jpg
-photo.59.author: bananawani_official
-photo.59.commitdate: 2023/8/27
-photo.59.link: ig://CfvAxmpLBwr
-photo.59.tags: close-up, portrait, sample, whiskers
-photo.60: cwdc://YHygNk0ADQA.jpg
-photo.60.author: pantasanzoo1
-photo.60.commitdate: 2022/7/31
-photo.60.link: ig://Cf6cWQKPOc-
-photo.60.tags: bamboo, peek
-photo.61: cwdc://YHygNk0ADQB.jpg
-photo.61.author: pantasanzoo1
+photo.56.link: ig://CFbO3UrB4-H
+photo.56.tags: laying down, paws, peek, portrait
+photo.57: cwdc://XaFwHXCADQC.jpg
+photo.57.author: fetorus_mami
+photo.57.commitdate: 2026/12/5
+photo.57.link: ig://CJEETJRBVte
+photo.57.tags: sample, whiskers
+photo.58: cwdc://XqEJjC4ADQA.jpg
+photo.58.author: bananawani_official
+photo.58.commitdate: 2026/12/8
+photo.58.link: ig://CRDRA_MBoSU
+photo.58.tags: mofumofu, portrait, sample, tail, whiskers
+photo.59: cwdc://X3x6H9VADQA.jpg
+photo.59.author: fetorus_mami
+photo.59.commitdate: 2026/12/8
+photo.59.link: ig://CX6JTcalDAw
+photo.59.tags: portrait, sample, whiskers
+photo.60: cwdc://X8ubxJTADQB.jpg
+photo.60.author: bananawani_official
+photo.60.commitdate: 2023/8/27
+photo.60.link: ig://CaYaICZpgh3
+photo.60.tags: apple time, mofumofu, paws, portrait, sample, tail, whiskers
+photo.61: cwdc://X8ubxJTADQC.jpg
+photo.61.author: bananawani_official
 photo.61.commitdate: 2026/12/5
-photo.61.link: ig://Cf6cWQKPOc_
-photo.61.tags: paws, whiskers
-photo.62: cwdc://YLK2E-LADQC.webp
-photo.62.author: miis_98
-photo.62.commitdate: 2022/8/26
-photo.62.link: ig://ChmnR81r3rF
-photo.62.tags: laying down, mofumofu, portrait, sample, whiskers
-photo.63: cwdc://YLK2E-LADQA.webp
+photo.61.link: ig://CaYaICZpgh4
+photo.61.tags: laying down, mofumofu, portrait, sample, tail, whiskers
+photo.62: cwdc://YDKe4NUADQA.jpg
+photo.62.author: sasapan34
+photo.62.commitdate: 2022/6/6
+photo.62.link: ig://CdmbrkaPWo4
+photo.62.tags: paws, sample, whiskers
+photo.63: cwdc://YFgg0LWADQB.webp
 photo.63.author: miis_98
-photo.63.commitdate: 2026/12/5
-photo.63.link: ig://ChmnR81r3rG
-photo.63.tags: paws, portrait, sample, tail, whiskers
-photo.64: cwdc://Yd82GWXADQB.webp
-photo.64.author: leonard_redmof
-photo.64.commitdate: 2026/12/5
-photo.64.link: ig://Cq_nSo7hZ5B
-photo.64.tags: paws, portrait, sample, whiskers
-photo.65: cwdc://Yf16UBEADQA.webp
-photo.65.author: minatomirai215
-photo.65.commitdate: 2023/7/3
-photo.65.link: ig://Cr8JZeSPbPp
-photo.65.tags: home, laying down, portrait, sleeping, tail
-photo.66: cwdc://Y6LKAs5ADQA.jpg
-photo.66.author: fetorus_mami
-photo.66.commitdate: 2024/10/6
-photo.66.link: ig://C5GxP0Mv8Od
-photo.66.tags: bamboo, paws, sample, tongue
-photo.67: cwdc://Y6LKAs5ADQB.jpg
-photo.67.author: fetorus_mami
-photo.67.commitdate: 2024/10/6
-photo.67.link: ig://C5GxP0Mv8Oe
-photo.67.tags: bamboo, bite, paws, sample
-photo.68: cwdc://Y6LKAs5ADQC.jpg
-photo.68.author: fetorus_mami
-photo.68.commitdate: 2024/10/6
-photo.68.link: ig://C5GxP0Mv8Of
-photo.68.tags: bamboo, paws, sample
-photo.69: cwdc://Y6LKAs5ADQD.jpg
-photo.69.author: fetorus_mami
-photo.69.commitdate: 2024/10/6
-photo.69.link: ig://C5GxP0Mv8Og
-photo.69.tags: bamboo, bite, paws, peek, sample
-photo.70: cwdc://Y6LKAs5ADQE.jpg
-photo.70.author: fetorus_mami
-photo.70.commitdate: 2024/10/6
-photo.70.link: ig://C5GxP0Mv8Oh
-photo.70.tags: bamboo, paws, sample, tongue
+photo.63.commitdate: 2022/6/21
+photo.63.link: ig://CexcpjbP-ZO
+photo.63.tags: close-up, paws, portrait, sample, whiskers
+photo.64: cwdc://YHbpERyADQD.jpg
+photo.64.author: bananawani_official
+photo.64.commitdate: 2023/8/27
+photo.64.link: ig://CfvAxmpLBwr
+photo.64.tags: close-up, portrait, sample, whiskers
+photo.65: cwdc://YHygNk0ADQA.jpg
+photo.65.author: pantasanzoo1
+photo.65.commitdate: 2022/7/31
+photo.65.link: ig://Cf6cWQKPOc-
+photo.65.tags: bamboo, peek
+photo.66: cwdc://YHygNk0ADQB.jpg
+photo.66.author: pantasanzoo1
+photo.66.commitdate: 2026/12/5
+photo.66.link: ig://Cf6cWQKPOc_
+photo.66.tags: paws, whiskers
+photo.67: cwdc://YLK2E-LADQC.webp
+photo.67.author: miis_98
+photo.67.commitdate: 2022/8/26
+photo.67.link: ig://ChmnR81r3rF
+photo.67.tags: laying down, mofumofu, portrait, sample, whiskers
+photo.68: cwdc://YLK2E-LADQA.webp
+photo.68.author: miis_98
+photo.68.commitdate: 2026/12/5
+photo.68.link: ig://ChmnR81r3rG
+photo.68.tags: paws, portrait, sample, tail, whiskers
+photo.69: cwdc://Yd82GWXADQB.webp
+photo.69.author: leonard_redmof
+photo.69.commitdate: 2026/12/5
+photo.69.link: ig://Cq_nSo7hZ5B
+photo.69.tags: paws, portrait, sample, whiskers
+photo.70: cwdc://Yf16UBEADQA.webp
+photo.70.author: minatomirai215
+photo.70.commitdate: 2023/7/3
+photo.70.link: ig://Cr8JZeSPbPp
+photo.70.tags: home, laying down, portrait, sleeping, tail
+photo.71: cwdc://Y6LKAs5ADQA.jpg
+photo.71.author: fetorus_mami
+photo.71.commitdate: 2024/10/6
+photo.71.link: ig://C5GxP0Mv8Od
+photo.71.tags: bamboo, paws, sample, tongue
+photo.72: cwdc://Y6LKAs5ADQB.jpg
+photo.72.author: fetorus_mami
+photo.72.commitdate: 2024/10/6
+photo.72.link: ig://C5GxP0Mv8Oe
+photo.72.tags: bamboo, bite, paws, sample
+photo.73: cwdc://Y6LKAs5ADQC.jpg
+photo.73.author: fetorus_mami
+photo.73.commitdate: 2024/10/6
+photo.73.link: ig://C5GxP0Mv8Of
+photo.73.tags: bamboo, paws, sample
+photo.74: cwdc://Y6LKAs5ADQD.jpg
+photo.74.author: fetorus_mami
+photo.74.commitdate: 2024/10/6
+photo.74.link: ig://C5GxP0Mv8Og
+photo.74.tags: bamboo, bite, paws, peek, sample
+photo.75: cwdc://Y6LKAs5ADQE.jpg
+photo.75.author: fetorus_mami
+photo.75.commitdate: 2024/10/6
+photo.75.link: ig://C5GxP0Mv8Oh
+photo.75.tags: bamboo, paws, sample, tongue
 species: 1
 studbook.id: 1791
 zoo: 59

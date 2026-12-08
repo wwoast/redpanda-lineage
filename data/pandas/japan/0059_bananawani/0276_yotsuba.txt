@@ -273,51 +273,66 @@ photo.52.author: fetorus_mami
 photo.52.commitdate: 2026/12/7
 photo.52.link: ig://CazSbzaPUwa
 photo.52.tags: apple time, bite, keeper, portrait, whiskers
-photo.53: cwdc://YB7A-HjADQA.webp
-photo.53.author: mini_cochi
-photo.53.commitdate: 2022/6/6
-photo.53.link: ig://Cc-suhhrVAF
-photo.53.tags: portrait, sample, smile, tree, white face
-photo.54: cwdc://YE8fKgcADQE.webp
-photo.54.author: miis_98
-photo.54.commitdate: 2022/8/1
-photo.54.link: ig://Cefb0t-P_xD
-photo.54.tags: apple time, bite, keeper, paws, portrait, sample, whiskers, white face
-photo.55: cwdc://YGZCqERADQB.jpg
-photo.55.author: bananawani_official
-photo.55.commitdate: 2023/8/27
-photo.55.link: ig://CfNtkf4h-iU
-photo.55.tags: paws, peek, portrait, sample
-photo.56: cwdc://YLyH1p8ADQF.webp
-photo.56.author: miis_98
-photo.56.commitdate: 2022/9/4
-photo.56.link: ig://Ch6QKSuJ9vv
-photo.56.tags: bamboo, mofumofu, portrait, sample, white face
-photo.57: cwdc://YLyH1p8ADQG.webp
+photo.53: cwdc://X9uM7KtADQA.webp
+photo.53.author: fetorus_mami
+photo.53.commitdate: 2026/12/8
+photo.53.link: ig://Ca4StDGvO6F
+photo.53.tags: paws, sample, white face
+photo.54: cwdc://X9uM7KtADQB.webp
+photo.54.author: fetorus_mami
+photo.54.commitdate: 2026/12/8
+photo.54.link: ig://Ca4StDGvO6G
+photo.54.tags: paws, peek, sample, white face
+photo.55: cwdc://X9uM7KtADQC.webp
+photo.55.author: fetorus_mami
+photo.55.commitdate: 2026/12/8
+photo.55.link: ig://Ca4StDGvO6H
+photo.55.tags: apple time, paws, sample, whiskers, white face
+photo.56: cwdc://YB7A-HjADQA.webp
+photo.56.author: mini_cochi
+photo.56.commitdate: 2022/6/6
+photo.56.link: ig://Cc-suhhrVAF
+photo.56.tags: portrait, sample, smile, tree, white face
+photo.57: cwdc://YE8fKgcADQE.webp
 photo.57.author: miis_98
-photo.57.commitdate: 2026/12/7
-photo.57.link: ig://Ch6QKSuJ9vw
-photo.57.tags: grooming, paws, portrait, tree
-photo.58: cwdc://YPb0C5jADQC.webp
-photo.58.author: takahisakaneuchi
-photo.58.commitdate: 2026/12/7
-photo.58.link: ig://CjvGQ6hhoxc
-photo.58.tags: portrait, sample, white face
-photo.59: cwdc://YWMeylvADQM.webp
-photo.59.author: fetorus_mami
-photo.59.commitdate: 2026/12/7
-photo.59.link: ig://CnHbownv8wz
-photo.59.tags: peek, tail, tree
-photo.60: cwdc://Yfm7tyDADQD.webp
-photo.60.author: minatomirai215
-photo.60.commitdate: 2023/6/30
-photo.60.link: ig://Cr0qGWxvM1X
-photo.60.tags: paws, portrait, sample, white face
-photo.61: cwdc://Yfm7tyDADQE.webp
-photo.61.author: minatomirai215
+photo.57.commitdate: 2022/8/1
+photo.57.link: ig://Cefb0t-P_xD
+photo.57.tags: apple time, bite, keeper, paws, portrait, sample, whiskers, white face
+photo.58: cwdc://YGZCqERADQB.jpg
+photo.58.author: bananawani_official
+photo.58.commitdate: 2023/8/27
+photo.58.link: ig://CfNtkf4h-iU
+photo.58.tags: paws, peek, portrait, sample
+photo.59: cwdc://YLyH1p8ADQF.webp
+photo.59.author: miis_98
+photo.59.commitdate: 2022/9/4
+photo.59.link: ig://Ch6QKSuJ9vv
+photo.59.tags: bamboo, mofumofu, portrait, sample, white face
+photo.60: cwdc://YLyH1p8ADQG.webp
+photo.60.author: miis_98
+photo.60.commitdate: 2026/12/7
+photo.60.link: ig://Ch6QKSuJ9vw
+photo.60.tags: grooming, paws, portrait, tree
+photo.61: cwdc://YPb0C5jADQC.webp
+photo.61.author: takahisakaneuchi
 photo.61.commitdate: 2026/12/7
-photo.61.link: ig://Cr0qGWxvM1Y
-photo.61.tags: air tasting, paws, portrait, sample, tongue, white face
+photo.61.link: ig://CjvGQ6hhoxc
+photo.61.tags: portrait, sample, white face
+photo.62: cwdc://YWMeylvADQM.webp
+photo.62.author: fetorus_mami
+photo.62.commitdate: 2026/12/7
+photo.62.link: ig://CnHbownv8wz
+photo.62.tags: peek, tail, tree
+photo.63: cwdc://Yfm7tyDADQD.webp
+photo.63.author: minatomirai215
+photo.63.commitdate: 2023/6/30
+photo.63.link: ig://Cr0qGWxvM1X
+photo.63.tags: paws, portrait, sample, white face
+photo.64: cwdc://Yfm7tyDADQE.webp
+photo.64.author: minatomirai215
+photo.64.commitdate: 2026/12/7
+photo.64.link: ig://Cr0qGWxvM1Y
+photo.64.tags: air tasting, paws, portrait, sample, tongue, white face
 species: 1
 studbook.id: 16100
 zoo: 59

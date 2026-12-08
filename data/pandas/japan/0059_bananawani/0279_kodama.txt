@@ -13,200 +13,446 @@ ja.nicknames: none
 ja.othernames: none
 language.order: ja, en
 litter: 277, 278
-photo.1: ig://Bd06iOCHCmA/m
+photo.1: cwdc://WDnclgkADQA.jpg
 photo.1.author: bananawani_official
 photo.1.commitdate: 2018/12/15
-photo.1.link: https://www.instagram.com/bananawani_official/
-photo.1.tags: baby, bamboo
-photo.2: ig://Bfa9nMAH1h3/m
+photo.1.link: ig://Bd06iOCHCmA
+photo.1.tags: baby, bamboo, portrait, white face
+photo.2: cwdc://WGzivcgADQB.jpg
 photo.2.author: bananawani_official
 photo.2.commitdate: 2020/3/29
-photo.2.link: https://www.instagram.com/bananawani_official/
-photo.2.tags: baby, mofumofu, portrait
-photo.3: ig://BiYngz7l7U_/m
+photo.2.link: ig://Bfa9nMAH1h3
+photo.2.tags: baby, mofumofu, portrait, sample
+photo.3: cwdc://WMu2isXADQA.jpg
 photo.3.author: craig_craig_craig
 photo.3.commitdate: 2019/11/2
-photo.3.link: https://www.instagram.com/craig_craig_craig/
-photo.3.tags: baby, mofumofu
-photo.4: ig://Bmwvrxwlu4X/m
-photo.4.author: bananawani_official
-photo.4.commitdate: 2018/12/15
-photo.4.link: https://www.instagram.com/bananawani_official/
-photo.5: ig://BqDnGo-FbnS/m
-photo.5.author: craig_craig_craig
-photo.5.commitdate: 2018/11/12
-photo.5.link: https://www.instagram.com/craig_craig_craig/
-photo.5.tags: bamboo, sleeping
-photo.6: ig://BrZe3JvF1PW/m
-photo.6.author: roko_mm
-photo.6.commitdate: 2018/12/15
-photo.6.link: https://www.instagram.com/roko_mm/
-photo.6.tags: bamboo
-photo.7: ig://BrtrFjVlzIM/m
-photo.7.author: fetorus_mami
-photo.7.commitdate: 2018/12/23
-photo.7.link: https://www.instagram.com/fetorus_mami/
-photo.7.tags: laying down, tongue
-photo.8: ig://BsP6V4eF_Ip/m
-photo.8.author: minatomirai215
-photo.8.commitdate: 2019/1/7
-photo.8.link: https://www.instagram.com/minatomirai215/
-photo.8.tags: bamboo, laying down
-photo.9: ig://BsR2OC3Fd2R/m
-photo.9.author: minatomirai215
-photo.9.commitdate: 2019/1/7
-photo.9.link: https://www.instagram.com/minatomirai215/
-photo.9.tags: tail
-photo.10: cwdc://WhBKW58ADQA.jpg
+photo.3.link: ig://BiYngz7l7U_
+photo.3.tags: baby, mofumofu, tail
+photo.4: cwdc://WMu2isXADQB.jpg
+photo.4.author: craig_craig_craig
+photo.4.commitdate: 2026/12/8
+photo.4.link: ig://BiYngz7l7VA
+photo.4.tags: baby, mofumofu, tail
+photo.5: cwdc://WVfG4oBADQC.jpg
+photo.5.author: bananawani_official
+photo.5.commitdate: 2018/12/15
+photo.5.link: ig://Bmwvrxwlu4X
+photo.5.tags: sample, whiskers
+photo.6: cwdc://WcE1uWcADQC.jpg
+photo.6.author: craig_craig_craig
+photo.6.commitdate: 2018/11/12
+photo.6.link: ig://BqDnGo-FbnS
+photo.6.tags: bamboo, laying down, portrait, sample, sleeping
+photo.7: cwdc://WewlPX-ADQA.jpg
+photo.7.author: roko_mm
+photo.7.commitdate: 2018/12/15
+photo.7.link: ig://BrZe3JvF1PW
+photo.7.tags: bamboo, portrait, sample
+photo.8: cwdc://WewlPX-ADQB.jpg
+photo.8.author: roko_mm
+photo.8.commitdate: 2026/12/8
+photo.8.link: ig://BrZe3JvF1PX
+photo.8.tags: laying down, paws, playing, portrait, sample, tail, upside-down
+photo.9: cwdc://WewlPX-ADQC.jpg
+photo.9.author: roko_mm
+photo.9.commitdate: 2026/12/8
+photo.9.link: ig://BrZe3JvF1PY
+photo.9.tags: laying down, paws, portrait, tail, upside-down
+photo.10: cwdc://WfY9sLLADQA.jpg
 photo.10.author: fetorus_mami
-photo.10.commitdate: 2019/1/18
-photo.10.link: ig://Bshxa6uFPUX
-photo.10.tags: laying down, mofumofu, portrait, profile, sample
-photo.11: ig://BxFkO3Bl4rb/m
+photo.10.commitdate: 2018/12/23
+photo.10.link: ig://BrtrFjVlzIM
+photo.10.tags: blink, laying down, sample, tongue
+photo.11: cwdc://WfY9sLLADQB.jpg
 photo.11.author: fetorus_mami
-photo.11.commitdate: 2019/10/8
-photo.11.link: https://www.instagram.com/fetorus_mami/
-photo.11.tags: portrait, smile
-photo.12: ig://ByQAnZkBDZ3/m
-photo.12.author: miis_98
-photo.12.commitdate: 2019/6/3
-photo.12.link: https://www.instagram.com/miis_98/
-photo.12.tags: bamboo, smile
-photo.13: ig://ByVGvqMgGKY/m
-photo.13.author: kanna136136
-photo.13.commitdate: 2019/6/9
-photo.13.link: https://www.instagram.com/kanna136136/
-photo.13.tags: bamboo
-photo.14: ig://BycN-8dBluc/m
-photo.14.author: _sah_ax7
-photo.14.commitdate: 2019/6/9
-photo.14.link: https://www.instagram.com/_sah_ax7/
-photo.14.tags: laying down
-photo.15: ig://B4XYiBNBklm/m
-photo.15.author: kotume4935
-photo.15.commitdate: 2021/2/28
-photo.15.link: https://www.instagram.com/kotume4935/
-photo.15.tags: laying down, portrait, sleeping
-photo.16: cwdc://W8z80dhADQA.jpg
-photo.16.author: wumpwoast
-photo.16.commitdate: 2020/1/11
-photo.16.link: ig://B6bKpsghrjL
-photo.16.tags: home, laying down, tail
-photo.17: ig://B8biKPFgt8q/m
-photo.17.author: mini_cochi
-photo.17.commitdate: 2020/2/22
-photo.17.link: https://www.instagram.com/mini_cochi/
-photo.17.tags: bamboo, paws, portrait
-photo.18: cwdc://XDPVJTLADQA.jpg
-photo.18.author: wumpwoast
-photo.18.commitdate: 2020/3/26
-photo.18.link: ig://B9o20HVhx2Z
-photo.18.tags: paws, portrait, whiskers
-photo.19: cwdc://XESjyG9ADQA.jpg
-photo.19.author: wumpwoast
-photo.19.commitdate: 2020/3/26
-photo.19.link: ig://B-KeIhOhc4Z
-photo.19.tags: portrait, whiskers
-photo.20: ig://CDpv98_BF8Y/m
-photo.20.author: miis_98
-photo.20.commitdate: 2020/8/22
-photo.20.link: https://www.instagram.com/miis_98/
-photo.20.tags: air tasting, mofumofu, portrait, tongue, whiskers
-photo.21: cwdc://XPjpGn1ADQA.jpg
-photo.21.author: wumpwoast
-photo.21.commitdate: 2020/8/13
-photo.21.link: ig://CDzAyxqhRY8
-photo.21.tags: bamboo, mofumofu, portrait
-photo.22: ig://CD1Ym6XBzZC/m
-photo.22.author: mini_cochi
-photo.22.commitdate: 2020/8/21
-photo.22.link: https://www.instagram.com/mini_cochi/
-photo.22.tags: bamboo, bite, mofumofu, portrait, whiskers
-photo.23: ig://CD8ggO3hWp8/m
-photo.23.author: pink.b22
-photo.23.commitdate: 2020/8/22
-photo.23.link: https://www.instagram.com/pink.b22/
-photo.23.tags: laying down, paws, portrait
-photo.24: ig://CEDCZA4hLLx/m
-photo.24.author: kotume4935
-photo.24.commitdate: 2021/2/28
-photo.24.link: https://www.instagram.com/kotume4935/
-photo.24.tags: mofumofu, paws, portrait
-photo.25: ig://CExOc2rBGc0/m
-photo.25.author: ssc6105
-photo.25.commitdate: 2020/9/14
-photo.25.link: https://www.instagram.com/ssc6105/
-photo.25.tags: close-up, mofumofu, paws, smile, whiskers
-photo.26: ig://CFEkTSbBwWd/m
-photo.26.author: pink.b22
-photo.26.commitdate: 2020/9/15
-photo.26.link: https://www.instagram.com/pink.b22/
-photo.26.tags: laying down, paws, smile
-photo.27: ig://CFdUBJihsuY/m
-photo.27.author: tamazoowalking
-photo.27.commitdate: 2023/4/3
-photo.27.link: https://www.instagram.com/tamazoowalking/
-photo.27.tags: bamboo, peek, portrait, sample, whiskers
-photo.28: ig://CPCEn31BG6Q/m
-photo.28.author: miis_98
-photo.28.commitdate: 2021/6/16
-photo.28.link: https://www.instagram.com/miis_98/
-photo.28.tags: bamboo, paws, portrait, smile
-photo.29: ig://CRDRA_MBoST/m
-photo.29.author: bananawani_official
-photo.29.commitdate: 2021/10/24
-photo.29.link: https://www.instagram.com/bananawani_official/
-photo.29.tags: apple time, bamboo, mofumofu, portrait, whiskers
-photo.30: ig://CTXNJ4ul7tm/m
-photo.30.author: mini_cochi
-photo.30.commitdate: 2021/9/10
-photo.30.link: https://www.instagram.com/mini_cochi/
-photo.30.tags: smile, whiskers
-photo.31: ig://CX6JTcalDAq/m
-photo.31.author: fetorus_mami
-photo.31.commitdate: 2022/1/8
-photo.31.link: https://www.instagram.com/fetorus_mami/
-photo.31.tags: apple time, paws, whiskers
-photo.32: ig://Ca4StDGvO6A/m
-photo.32.author: fetorus_mami
-photo.32.commitdate: 2022/4/5
-photo.32.link: https://www.instagram.com/fetorus_mami/
-photo.32.tags: grooming, home, laying down, paws, tail, upside-down
-photo.33: ig://CdD4rfbL1s2/m
-photo.33.author: mini_cochi
-photo.33.commitdate: 2022/6/6
-photo.33.link: https://www.instagram.com/mini_cochi/
-photo.33.tags: close-up, sample, whiskers
-photo.34: ig://Cf6VF4MPjti/m
-photo.34.author: pantasanzoo1
-photo.34.commitdate: 2022/7/31
-photo.34.link: https://www.instagram.com/pantasanzoo1/
-photo.34.tags: paws, sample, smile, whiskers, wink
-photo.35: ig://CgeRpU9rhtj/m
-photo.35.author: _sah_ax7
-photo.35.commitdate: 2022/8/8
-photo.35.link: https://www.instagram.com/_sah_ax7/
-photo.35.tags: laying down, paws, sleeping, whiskers
-photo.36: ig://Ch3GmCyBKII/m
-photo.36.author: miis_98
-photo.36.commitdate: 2022/9/4
-photo.36.link: https://www.instagram.com/miis_98/
-photo.36.tags: apple time, keeper, portrait, sample, whiskers
-photo.37: ig://CiNSolPLDlK/m
-photo.37.author: mini_cochi
-photo.37.commitdate: 2022/9/11
-photo.37.link: https://www.instagram.com/mini_cochi/
-photo.37.tags: grooming, laying down, paws, sample, tongue, whiskers
-photo.38: ig://CnE4xFoP2KY/m
-photo.38.author: mini_cochi
-photo.38.commitdate: 2023/3/23
-photo.38.link: https://www.instagram.com/mini_cochi/
-photo.38.tags: laying down, mofumofu, portrait, sample, tail, whiskers
-photo.39: ig://CnRhXInv7Y9/m
-photo.39.author: fetorus_mami
-photo.39.commitdate: 2023/3/23
-photo.39.link: https://www.instagram.com/fetorus_mami/
-photo.39.tags: paws
+photo.11.commitdate: 2026/12/8
+photo.11.link: ig://BrtrFjVlzIN
+photo.11.tags: laying down, mofumofu, sample, sleeping
+photo.12: cwdc://WfY9sLLADQC.jpg
+photo.12.author: fetorus_mami
+photo.12.commitdate: 2026/12/8
+photo.12.link: ig://BrtrFjVlzIO
+photo.12.tags: distance, home, laying down
+photo.13: cwdc://WgIbupmADQI.jpg
+photo.13.author: craig_craig_craig
+photo.13.commitdate: 2026/12/8
+photo.13.link: ig://BsFaGyjFUut
+photo.13.tags: bamboo, portrait, sample, whiskers
+photo.14: cwdc://WgdcM1cADQA.jpg
+photo.14.author: minatomirai215
+photo.14.commitdate: 2019/1/7
+photo.14.link: ig://BsP6V4eF_Ip
+photo.14.tags: bamboo, laying down, paws, portrait, sample
+photo.15: cwdc://WgdcM1cADQB.jpg
+photo.15.author: minatomirai215
+photo.15.commitdate: 2026/12/8
+photo.15.link: ig://BsP6V4eF_Iq
+photo.15.tags: bamboo, laying down, paws, portrait, sample
+photo.16: cwdc://WgdcM1cADQC.jpg
+photo.16.author: minatomirai215
+photo.16.commitdate: 2026/12/8
+photo.16.link: ig://BsP6V4eF_Ir
+photo.16.tags: bamboo, laying down, paws, portrait, sample
+photo.17: cwdc://WgdcM1cADQD.jpg
+photo.17.author: minatomirai215
+photo.17.commitdate: 2026/12/8
+photo.17.link: ig://BsP6V4eF_Is
+photo.17.tags: bamboo, laying down, paws, portrait, sample
+photo.18: cwdc://WghT9KOADQE.jpg
+photo.18.author: minatomirai215
+photo.18.commitdate: 2019/1/7
+photo.18.link: ig://BsR2OC3Fd2R
+photo.18.tags: bamboo, home, tail
+photo.19: cwdc://WghT9KOADQF.jpg
+photo.19.author: minatomirai215
+photo.19.commitdate: 2026/12/8
+photo.19.link: ig://BsR2OC3Fd2S
+photo.19.tags: home
+photo.20: cwdc://WhBKW58ADQA.jpg
+photo.20.author: fetorus_mami
+photo.20.commitdate: 2019/1/18
+photo.20.link: ig://Bshxa6uFPUX
+photo.20.tags: laying down, mofumofu, portrait, profile, sample
+photo.21: cwdc://WhBKW58ADQD.jpg
+photo.21.author: fetorus_mami
+photo.21.commitdate: 2026/12/8
+photo.21.link: ig://Bshxa6uFPUY
+photo.21.tags: laying down, portriat, sample
+photo.22: cwdc://WqIv-yjADQE.jpg
+photo.22.author: fetorus_mami
+photo.22.commitdate: 2019/10/8
+photo.22.link: ig://BxFkO3Bl4rb
+photo.22.tags: portrait, sample, smile, whiskers
+photo.23: cwdc://Wsdov3oADQA.jpg
+photo.23.author: miis_98
+photo.23.commitdate: 2019/6/3
+photo.23.link: ig://ByQAnZkBDZ3
+photo.23.tags: bamboo, portrait, sample, smile, whiskers
+photo.24: cwdc://Wsdov3oADQB.jpg
+photo.24.author: miis_98
+photo.24.commitdate: 2026/12/8
+photo.24.link: ig://ByQAnZkBDZ4
+photo.24.tags: home, laying down, paws, portrait, sample, tongue, whiskers
+photo.25: cwdc://Wsn1AY5ADQE.jpg
+photo.25.author: kanna136136
+photo.25.commitdate: 2019/6/9
+photo.25.link: ig://ByVGvqMgGKY
+photo.25.tags: bamboo, mofumofu, paws, portrait, sample
+photo.26: cwdc://Wsn1AY5ADQA.jpg
+photo.26.author: kanna136136
+photo.26.commitdate: 2026/12/8
+photo.26.link: ig://ByVGvqMgGKa
+photo.26.tags: bamboo, mofumofu, paws, portrait, sample, whiskers
+photo.27: cwdc://Wsn1AY5ADQB.jpg
+photo.27.author: kanna136136
+photo.27.commitdate: 2026/12/8
+photo.27.link: ig://ByVGvqMgGKc
+photo.27.tags: bamboo, portrait, sample, wink
+photo.28: cwdc://Wsn1AY5ADQC.jpg
+photo.28.author: kanna136136
+photo.28.commitdate: 2026/12/8
+photo.28.link: ig://ByVGvqMgGKd
+photo.28.tags: bamboo, peek, portrait, tongue
+photo.29: cwdc://Wsn1AY5ADQD.jpg
+photo.29.author: kanna136136
+photo.29.commitdate: 2026/12/8
+photo.29.link: ig://ByVGvqMgGKh
+photo.29.tags: bamboo, peek, portrait, sample
+photo.30: cwdc://Ws2De9aADQA.jpg
+photo.30.author: _sah_ax7
+photo.30.commitdate: 2019/6/9
+photo.30.link: ig://BycN-8dBluc
+photo.30.tags: close-up, laying down, sample
+photo.31: cwdc://WvRiGaXADQB.jpg
+photo.31.author: leonard_redmof
+photo.31.commitdate: 2026/12/8
+photo.31.link: ig://Bzp9Sq7hDzh
+photo.31.tags: bamboo, portrait, sample, whiskers
+photo.32: cwdc://W4sYlG6ADQA.jpg
+photo.32.author: kotume4935
+photo.32.commitdate: 2021/2/28
+photo.32.link: ig://B4XYiBNBklm
+photo.32.tags: blink, laying down, portrait, sample, sleeping
+photo.33: cwdc://W4sYlG6ADQB.jpg
+photo.33.author: kotume4935
+photo.33.commitdate: 2026/12/8
+photo.33.link: ig://B4XYiBNBkln
+photo.33.tags: bamboo, home, laying down, paws, portrait, sleeping
+photo.34: cwdc://W8z80dhADQA.jpg
+photo.34.author: wumpwoast
+photo.34.commitdate: 2020/1/11
+photo.34.link: ig://B6bKpsghrjL
+photo.34.tags: home, laying down, tail
+photo.35: cwdc://XA0r1irADQA.jpg
+photo.35.author: mini_cochi
+photo.35.commitdate: 2020/2/22
+photo.35.link: ig://B8biKPFgt8q
+photo.35.tags: bamboo, home, paws, portrait, sample
+photo.36: cwdc://XA0r1irADQB.jpg
+photo.36.author: mini_cochi
+photo.36.commitdate: 2026/12/8
+photo.36.link: ig://B8biKPFgt8r
+photo.36.tags: bridge, mofumofu, paws, portrait, sample, wink
+photo.37: cwdc://XDPVJTLADQA.jpg
+photo.37.author: wumpwoast
+photo.37.commitdate: 2020/3/26
+photo.37.link: ig://B9o20HVhx2Z
+photo.37.tags: paws, portrait, whiskers
+photo.38: cwdc://XESjyG9ADQA.jpg
+photo.38.author: wumpwoast
+photo.38.commitdate: 2020/3/26
+photo.38.link: ig://B-KeIhOhc4Z
+photo.38.tags: portrait, whiskers
+photo.39: cwdc://XNk5zc3ADQD.jpg
+photo.39.author: tetusara.ki_
+photo.39.commitdate: 2026/12/8
+photo.39.link: ig://CCzpJMLhEUj
+photo.39.tags: bamboo, home, laying down, mofumofu, paws, portrait, sample
+photo.40: cwdc://XPRHc-eADQC.jpg
+photo.40.author: miis_98
+photo.40.commitdate: 2020/8/22
+photo.40.link: ig://CDpv98_BF8Y
+photo.40.tags: air tasting, mofumofu, portrait, sample, tongue, whiskers
+photo.41: cwdc://XPjpGn1ADQA.jpg
+photo.41.author: wumpwoast
+photo.41.commitdate: 2020/8/13
+photo.41.link: ig://CDzAyxqhRY8
+photo.41.tags: bamboo, mofumofu, portrait
+photo.42: ig://CD1Ym6XBzZC/m
+photo.42.author: mini_cochi
+photo.42.commitdate: 2020/8/21
+photo.42.link: https://www.instagram.com/mini_cochi/
+photo.42.tags: bamboo, bite, mofumofu, portrait, whiskers
+photo.43: cwdc://XPoYu5OADQD.jpg
+photo.43.author: mini_cochi
+photo.43.commitdate: 2026/12/8
+photo.43.link: ig://CD1Ym6XBzZD
+photo.43.tags: bamboo, close-up, portrait, sample
+photo.44: cwdc://XPoYu5OADQE.jpg
+photo.44.author: mini_cochi
+photo.44.commitdate: 2026/12/8
+photo.44.link: ig://CD1Ym6XBzZE
+photo.44.tags: bamboo, bite, close-up, mofumofu, portrait, sample, whiskers
+photo.45: cwdc://XP2ohiPADQA.jpg
+photo.45.author: pink.b22
+photo.45.commitdate: 2020/8/22
+photo.45.link: ig://CD8ggO3hWp8
+photo.45.tags: laying down, paws, portrait, sample, whiskers
+photo.46: cwdc://XP2ohiPADQB.jpg
+photo.46.author: pink.b22
+photo.46.commitdate: 2026/12/8
+photo.46.link: ig://CD8ggO3hWp9
+photo.46.tags: laying down, paws, portrait, sample, smile, whiskers
+photo.47: cwdc://XP2ohiPADQC.jpg
+photo.47.author: pink.b22
+photo.47.commitdate: 2026/12/8
+photo.47.link: ig://CD8ggO3hWp-
+photo.47.tags: laying down, portrait, sample, smile, tongue, whiskers
+photo.48: cwdc://XQDsTGRADQC.jpg
+photo.48.author: kotume4935
+photo.48.commitdate: 2021/2/28
+photo.48.link: ig://CEDCZA4hLLx
+photo.48.tags: mofumofu, paws, portrait, sample, whiskers
+photo.49: cwdc://XRgEax2ADQA.jpg
+photo.49.author: ssc6105
+photo.49.commitdate: 2020/9/14
+photo.49.link: ig://CExOc2rBGc0
+photo.49.tags: close-up, mofumofu, paws, sample, smile, whiskers
+photo.50: cwdc://XRgEax2ADQB.jpg
+photo.50.author: ssc6105
+photo.50.commitdate: 2026/12/8
+photo.50.link: ig://CExOc2rBGc1
+photo.50.tags: paws, sample, smile, whiskers
+photo.51: cwdc://XSGwHpWADQD.jpg
+photo.51.author: pink.b22
+photo.51.commitdate: 2020/9/15
+photo.51.link: ig://CFEkTSbBwWd
+photo.51.tags: laying down, paws, sample, smile
+photo.52: cwdc://XSGwHpWADQE.jpg
+photo.52.author: pink.b22
+photo.52.commitdate: 2026/12/8
+photo.52.link: ig://CFEkTSbBwWe
+photo.52.tags: laying down, paws, sample, sleeping
+photo.53: cwdc://XScFXdEADQJ.jpg
+photo.53.author: fetorus_mami
+photo.53.commitdate: 2026/12/8
+photo.53.link: ig://CFPO7MSBbGp
+photo.53.tags: laying down, paws, sample, whiskers
+photo.54: cwdc://XS4PjXlADQC.jpg
+photo.54.author: tamazoowalking
+photo.54.commitdate: 2023/4/3
+photo.54.link: ig://CFdUBJihsuY
+photo.54.tags: bamboo, peek, portrait, sample, whiskers
+photo.55: cwdc://XS4PjXlADQA.jpg
+photo.55.author: tamazoowalking
+photo.55.commitdate: 2026/12/8
+photo.55.link: ig://CFdUBJihsua
+photo.55.tags: bamboo, mofumofu, peek, portrait, sample, whiskers
+photo.56: cwdc://XS4PjXlADQB.jpg
+photo.56.author: tamazoowalking
+photo.56.commitdate: 2026/12/8
+photo.56.link: ig://CFdUBJihsub
+photo.56.tags: close-up, portrait, sample, whiskers
+photo.57: cwdc://XS4PjXlADQD.jpg
+photo.57.author: tamazoowalking
+photo.57.commitdate: 2026/12/8
+photo.57.link: ig://CFdUBJihsuZ
+photo.57.tags: portrait, sample, whiskers
+photo.58: cwdc://XaFwHXCADQK.jpg
+photo.58.author: fetorus_mami
+photo.58.commitdate: 2026/12/8
+photo.58.link: ig://CJEETJRBVtf
+photo.58.tags: paws, peek, sample, tongue, whiskers
+photo.59: cwdc://XmBww0KADQE.jpg
+photo.59.author: miis_98
+photo.59.commitdate: 2021/6/16
+photo.59.link: ig://CPCEn31BG6Q
+photo.59.tags: bamboo, paws, portrait, sample, smile
+photo.60: cwdc://XqEJjC4ADQE.jpg
+photo.60.author: bananawani_official
+photo.60.commitdate: 2021/10/24
+photo.60.link: ig://CRDRA_MBoST
+photo.60.tags: apple time, bamboo, mofumofu, portrait, sample, whiskers
+photo.61: cwdc://Xq7MvrAADQP.jpg
+photo.61.author: fetorus_mami
+photo.61.commitdate: 2026/12/8
+photo.61.link: ig://CReynTQBG0h
+photo.61.tags: sample, whiskers
+photo.62: cwdc://Xq7MvrAADQQ.jpg
+photo.62.author: fetorus_mami
+photo.62.commitdate: 2026/12/8
+photo.62.link: ig://CReynTQBG0i
+photo.62.tags: peek, sample, tongue
+photo.63: cwdc://XusB019ADQL.jpg
+photo.63.author: mini_cochi
+photo.63.commitdate: 2021/9/10
+photo.63.link: ig://CTXNJ4ul7tm
+photo.63.tags: sample, smile, whiskers
+photo.64: cwdc://XusB019ADQM.jpg
+photo.64.author: mini_cochi
+photo.64.commitdate: 2026/12/8
+photo.64.link: ig://CTXNJ4ul7tn
+photo.64.tags: bamboo, bite, sample, whiskers
+photo.65: cwdc://XusB019ADQN.jpg
+photo.65.author: mini_cochi
+photo.65.commitdate: 2026/12/8
+photo.65.link: ig://CTXNJ4ul7to
+photo.65.tags: bamboo, sample, whiskers, wink
+photo.66: cwdc://X3x6H9VADQR.jpg
+photo.66.author: fetorus_mami
+photo.66.commitdate: 2022/1/8
+photo.66.link: ig://CX6JTcalDAq
+photo.66.tags: apple time, paws, sample, whiskers
+photo.67: cwdc://X9uM7KtADQF.webp
+photo.67.author: fetorus_mami
+photo.67.commitdate: 2022/4/5
+photo.67.link: ig://Ca4StDGvO6A
+photo.67.tags: grooming, home, laying down, paws, sample, tail, upside-down
+photo.68: cwdc://X9uM7KtADQG.webp
+photo.68.author: fetorus_mami
+photo.68.commitdate: 2026/12/8
+photo.68.link: ig://Ca4StDGvO6C
+photo.68.tags: grooming, home, paws, sample, tail
+photo.69: cwdc://X9uM7KtADQH.webp
+photo.69.author: fetorus_mami
+photo.69.commitdate: 2026/12/8
+photo.69.link: ig://Ca4StDGvO6D
+photo.69.tags: keeper, sample, whiskers
+photo.70: cwdc://X9uM7KtADQI.webp
+photo.70.author: fetorus_mami
+photo.70.commitdate: 2026/12/8
+photo.70.link: ig://Ca4StDGvO6E
+photo.70.tags: apple time, keeper, paws, sample, standing
+photo.71: cwdc://YCFY4DWADQF.webp
+photo.71.author: mini_cochi
+photo.71.commitdate: 2022/6/6
+photo.71.link: ig://CdD4rfbL1s2
+photo.71.tags: close-up, mofumofu, sample, whiskers
+photo.72: cwdc://YCFY4DWADQG.webp
+photo.72.author: mini_cochi
+photo.72.commitdate: 2026/12/8
+photo.72.link: ig://CdD4rfbL1s3
+photo.72.tags: close-up, mofumofu, sample, whiskers
+photo.73: cwdc://YHbpERyADQE.jpg
+photo.73.author: bananawani_official
+photo.73.commitdate: 2026/12/8
+photo.73.link: ig://CfvAxmpLBws
+photo.73.tags: mofumofu, portrait, sample, whiskers
+photo.74: cwdc://YHyRs04ADQA.jpg
+photo.74.author: pantasanzoo1
+photo.74.commitdate: 2022/7/31
+photo.74.link: ig://Cf6VF4MPjti
+photo.74.tags: paws, sample, smile, whiskers, wink
+photo.75: cwdc://YHyRs04ADQB.jpg
+photo.75.author: pantasanzoo1
+photo.75.commitdate: 2026/12/8
+photo.75.link: ig://Cf6VF4MPjtk
+photo.75.tags: blink, keeper, playing
+photo.76: cwdc://YHyRs04ADQC.jpg
+photo.76.author: pantasanzoo1
+photo.76.commitdate: 2026/12/8
+photo.76.link: ig://Cf6VF4MPjtl
+photo.76.tags: apple time, dish, lunch time, sample, smile, whiskers
+photo.77: cwdc://YI6KzubADQB.jpg
+photo.77.author: _sah_ax7
+photo.77.commitdate: 2022/8/8
+photo.77.link: ig://CgeRpU9rhtj
+photo.77.tags: laying down, paws, sample, sleeping, whiskers
+photo.78: cwdc://YLr0tKEADQD.webp
+photo.78.author: miis_98
+photo.78.commitdate: 2022/9/4
+photo.78.link: ig://Ch3GmCyBKII
+photo.78.tags: apple time, keeper, portrait, sample, whiskers
+photo.79: cwdc://YMYMyO-ADQH.webp
+photo.79.author: mini_cochi
+photo.79.commitdate: 2022/9/11
+photo.79.link: ig://CiNSolPLDlK
+photo.79.tags: grooming, laying down, paws, portrait, sample, tongue, whiskers
+photo.80: cwdc://YMYMyO-ADQI.webp
+photo.80.author: mini_cochi
+photo.80.commitdate: 2026/12/8
+photo.80.link: ig://CiNSolPLDlL
+photo.80.tags: grooming, laying down, mofumofu, paws, portrait, sample, tongue, whiskers
+photo.81: cwdc://YMYMyO-ADQJ.webp
+photo.81.author: mini_cochi
+photo.81.commitdate: 2026/12/8
+photo.81.link: ig://CiNSolPLDlM
+photo.81.tags: grooming, laying down, paws, portrait
+photo.82: cwdc://YMYMyO-ADQK.webp
+photo.82.author: mini_cochi
+photo.82.commitdate: 2026/12/8
+photo.82.link: ig://CiNSolPLDlN
+photo.82.tags: grooming, laying down, paws, portrait, whiskers
+photo.83: ig://CnE4xFoP2KY/m
+photo.83.author: mini_cochi
+photo.83.commitdate: 2023/3/23
+photo.83.link: https://www.instagram.com/mini_cochi/
+photo.83.tags: laying down, mofumofu, portrait, sample, tail, whiskers
+photo.84: cwdc://YWgqPVvADQL.webp
+photo.84.author: fetorus_mami
+photo.84.commitdate: 2023/3/23
+photo.84.link: ig://CnRhXInv7Y9
+photo.84.tags: paws
+photo.85: cwdc://YWgqPVvADQM.webp
+photo.85.author: fetorus_mami
+photo.85.commitdate: 2026/12/8
+photo.85.link: ig://CnRhXInv7Y-
+photo.85.tags: paws, peek, whiskers
+photo.86: cwdc://YWgqPVvADQN.webp
+photo.86.author: fetorus_mami
+photo.86.commitdate: 2026/12/8
+photo.86.link: ig://CnRhXInv7Y_
+photo.86.tags: peek, tail
+photo.87: cwdc://YWgqPVvADQO.webp
+photo.87.author: fetorus_mami
+photo.87.commitdate: 2026/12/8
+photo.87.link: ig://CnRhXInv7ZA
+photo.87.tags: peek, sample, whiskers
+photo.88: cwdc://Yd82GWXADQD.webp
+photo.88.author: leonard_redmof
+photo.88.commitdate: 2026/12/8
+photo.88.link: ig://Cq_nSo7hZ5E
+photo.88.tags: apple time, dish, paws, portrait, sample
 species: 1
 studbook.id: 1793
 zoo: 59
