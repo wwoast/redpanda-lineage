@@ -459,7 +459,7 @@ class HomePage {
       //   Gallery.memorialPhotoCreditsGroup("media.7.gin-kin", ["panda.22", "panda.17"], 3)
       // new_content.appendChild(kingin)
       // Current memorials
-      const memorial_ids = ["panda.330", "panda.461"]
+      const memorial_ids = ["panda.1415", "panda.330"]
       if (!Options.Data.hideDeadPandas) {
         const departed = Gallery.memorialPhotoCredits(memorial_ids, 3, Message.memorial)
         new_content.appendChild(departed)

@@ -383,8 +383,8 @@ export const footer = new FooterComponent();
       // new_content.appendChild(kingin)
       // Current memorials
       const memorial_ids = [
-        "panda.330",
-        "panda.461"
+        "panda.1415",
+        "panda.330"
       ];
       if (!Options.Data.hideDeadPandas) {
         const departed = Gallery.memorialPhotoCredits(memorial_ids, 3, Message.memorial);
