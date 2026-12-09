@@ -213,15 +213,10 @@ photo.40.author: fetorus_mami
 photo.40.commitdate: 2026/12/8
 photo.40.link: ig://CvFd4qxvzaZ
 photo.40.tags: peek, sample
-photo.41: https://www.codaworry.com/images/rpf/akatsuki-bananawani-official.jpg
-photo.41.author: bananawani_official
-photo.41.commitdate: 2023/8/27
-photo.41.link: https://www.instagram.com/bananawani_official/
-photo.41.tags: apple time, bite, close-up, keeper, paws, portrait, sample, whiskers
-photo.42: cwdc://ZtzpmWnADQN.webp
-photo.42.author: fetorus_mami
-photo.42.commitdate: 2026/12/8
-photo.42.link: ig://DS7BCpDkzWK
-photo.42.tags: peek, sample
+photo.41: cwdc://ZtzpmWnADQN.webp
+photo.41.author: fetorus_mami
+photo.41.commitdate: 2026/12/8
+photo.41.link: ig://DS7BCpDkzWK
+photo.41.tags: peek, sample
 species: 1
 zoo: 59
