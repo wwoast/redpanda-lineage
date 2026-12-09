@@ -1,0 +1,19 @@
+[panda]
+_id: panda.1494
+birthday: 2024/6/23
+birthplace: zoo.39
+children: none
+commitdate: 2026/12/8
+en.name: Tian-Tian
+en.nicknames: none
+en.othernames: Tiantian
+gender: f
+language.order: zh, en
+litter: unknown
+location.1: zoo.39, 2024/6/23 
+location.2: zoo.55, 2026/6/6
+species: 2
+zh.name: Tian-Tian
+zh.nicknames: none
+zh.othernames: none
+zoo: 55

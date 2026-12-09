@@ -1,0 +1,22 @@
+[panda]
+_id: panda.1493
+birthday: 2023/5/2
+birthplace: zoo.39
+children: none
+commitdate: 2026/12/8
+en.name: Le-Le
+en.nicknames: none
+en.othernames: Lele, Fanfan, Fan-fan
+gender: m
+ja.name: ファンファン
+ja.nicknames: none
+ja.othernames: none
+language.order: zh, en
+litter: unknown
+location.1: zoo.39, 2023/5/2
+location.2: zoo.55, 2026/6/6
+species: 2
+zh.name: 繁繁
+zh.nicknames: none
+zh.othernames: none
+zoo: 55
