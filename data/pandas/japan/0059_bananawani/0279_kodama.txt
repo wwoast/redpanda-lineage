@@ -423,36 +423,41 @@ photo.82.author: mini_cochi
 photo.82.commitdate: 2026/12/8
 photo.82.link: ig://CiNSolPLDlN
 photo.82.tags: grooming, laying down, paws, portrait, whiskers
-photo.83: cwdc://YWHZDPwADQA.webp
-photo.83.author: mini_cochi
-photo.83.commitdate: 2023/3/23
-photo.83.link: ig://CnE4xFoP2KY
-photo.83.tags: laying down, mofumofu, portrait, sample, tail, whiskers
-photo.84: cwdc://YWgqPVvADQL.webp
-photo.84.author: fetorus_mami
+photo.83: cwdc://YPLMwdSADQB.jpg
+photo.83.author: kotume4935
+photo.83.commitdate: 2026/12/11
+photo.83.link: ig://CjmynsZBU4l
+photo.83.tags: sample, smile, tongue
+photo.84: cwdc://YWHZDPwADQA.webp
+photo.84.author: mini_cochi
 photo.84.commitdate: 2023/3/23
-photo.84.link: ig://CnRhXInv7Y9
-photo.84.tags: paws
-photo.85: cwdc://YWgqPVvADQM.webp
+photo.84.link: ig://CnE4xFoP2KY
+photo.84.tags: laying down, mofumofu, portrait, sample, tail, whiskers
+photo.85: cwdc://YWgqPVvADQL.webp
 photo.85.author: fetorus_mami
-photo.85.commitdate: 2026/12/8
-photo.85.link: ig://CnRhXInv7Y-
-photo.85.tags: paws, peek, whiskers
-photo.86: cwdc://YWgqPVvADQN.webp
+photo.85.commitdate: 2023/3/23
+photo.85.link: ig://CnRhXInv7Y9
+photo.85.tags: paws
+photo.86: cwdc://YWgqPVvADQM.webp
 photo.86.author: fetorus_mami
 photo.86.commitdate: 2026/12/8
-photo.86.link: ig://CnRhXInv7Y_
-photo.86.tags: peek, tail
-photo.87: cwdc://YWgqPVvADQO.webp
+photo.86.link: ig://CnRhXInv7Y-
+photo.86.tags: paws, peek, whiskers
+photo.87: cwdc://YWgqPVvADQN.webp
 photo.87.author: fetorus_mami
 photo.87.commitdate: 2026/12/8
-photo.87.link: ig://CnRhXInv7ZA
-photo.87.tags: peek, sample, whiskers
-photo.88: cwdc://Yd82GWXADQD.webp
-photo.88.author: leonard_redmof
+photo.87.link: ig://CnRhXInv7Y_
+photo.87.tags: peek, tail
+photo.88: cwdc://YWgqPVvADQO.webp
+photo.88.author: fetorus_mami
 photo.88.commitdate: 2026/12/8
-photo.88.link: ig://Cq_nSo7hZ5E
-photo.88.tags: apple time, dish, paws, portrait, sample
+photo.88.link: ig://CnRhXInv7ZA
+photo.88.tags: peek, sample, whiskers
+photo.89: cwdc://Yd82GWXADQD.webp
+photo.89.author: leonard_redmof
+photo.89.commitdate: 2026/12/8
+photo.89.link: ig://Cq_nSo7hZ5E
+photo.89.tags: apple time, dish, paws, portrait, sample
 species: 1
 studbook.id: 1793
 zoo: 59
