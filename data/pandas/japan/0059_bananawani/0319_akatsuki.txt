@@ -218,5 +218,20 @@ photo.41.author: fetorus_mami
 photo.41.commitdate: 2026/12/8
 photo.41.link: ig://DS7BCpDkzWK
 photo.41.tags: peek, sample
+photo.42: cwdc://aJZYxsoADQA.jpg
+photo.42.author: wumpwoast
+photo.42.commitdate: 2026/12/11
+photo.42.link: ig://Dgt4oUEES2l
+photo.42.tags: bamboo, portrait, sample, whiskers
+photo.43: cwdc://aJZYxsoADQB.jpg
+photo.43.author: wumpwoast
+photo.43.commitdate: 2026/12/11
+photo.43.link: ig://Dgt4oUEES2m
+photo.43.tags: bamboo, mofumofu, peek, portrait, sample
+photo.44: cwdc://aJZYxsoADQC.jpg
+photo.44.author: wumpwoast
+photo.44.commitdate: 2026/12/11
+photo.44.link: ig://Dgt4oUEES2n
+photo.44.tags: peek, portrait, sample, whiskers
 species: 1
 zoo: 59
