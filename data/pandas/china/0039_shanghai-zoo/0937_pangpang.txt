@@ -1,6 +1,5 @@
 [panda]
 _id: panda.937
-birthday: unknown
 birthplace: unknown
 children: unknown
 commitdate: 2019/7/15
@@ -13,16 +12,21 @@ ja.nicknames: none
 ja.othernames: none
 language.order: zh, en, ja
 litter: unknown
-photo.1: ig://BmXm_mMlS4X/m
+photo.1: cwdc://WUs1gQ5ADQA.jpg
 photo.1.author: c_yulu_x
 photo.1.commitdate: 2019/7/15
-photo.1.link: https://www.instagram.com/c_yulu_x/
+photo.1.link: ig://BmXm_mMlS4X
 photo.1.tags: laying down, paws, sleeping, tail
-photo.2: cwdc://WkKNuiGADQA.jpg
+photo.2: cwdc://WUs1gQ5ADQB.jpg
 photo.2.author: c_yulu_x
-photo.2.commitdate: 2019/7/15
-photo.2.link: https://www.instagram.com/p/BuGTGuzFr63
-photo.2.tags: portrait, profile, smile, tongue
+photo.2.commitdate: 2026/12/11
+photo.2.link: ig://BmXm_mMlS4Z
+photo.2.tags: laying down, mofumofu, tail
+photo.3: cwdc://WkKNuiGADQA.jpg
+photo.3.author: c_yulu_x
+photo.3.commitdate: 2019/7/15
+photo.3.link: https://www.instagram.com/p/BuGTGuzFr63
+photo.3.tags: portrait, profile, smile, tongue
 species: 2
 zh.name: 胖胖
 zh.nicknames: none

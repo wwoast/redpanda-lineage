@@ -18,6 +18,41 @@ photo.1.author: c_yulu_x
 photo.1.commitdate: 2019/7/15
 photo.1.link: ig://BhJFJqnheQo
 photo.1.tags: air tasting, portrait, profile, tongue
+photo.2: cwdc://WKPx0ZvADQA.jpg
+photo.2.author: c_yulu_x
+photo.2.commitdate: 2026/12/11
+photo.2.link: ig://BhJFJqnheQp
+photo.2.tags: portrait, tail, whiskers
+photo.3: cwdc://WKPx0ZvADQB.jpg
+photo.3.author: c_yulu_x
+photo.3.commitdate: 2026/12/11
+photo.3.link: ig://BhJFJqnheQq
+photo.3.tags: peek, portrait, tail, whiskers
+photo.4: cwdc://WKPx0ZvADQC.jpg
+photo.4.author: c_yulu_x
+photo.4.commitdate: 2026/12/11
+photo.4.link: ig://BhJFJqnheQr
+photo.4.tags: lunch time, portrait, smile, tail
+photo.5: cwdc://WKPx0ZvADQD.jpg
+photo.5.author: c_yulu_x
+photo.5.commitdate: 2026/12/11
+photo.5.link: ig://BhJFJqnheQs
+photo.5.tags: lunch time, paws, portrait, tail, whiskers
+photo.6: cwdc://WKPx0ZvADQE.jpg
+photo.6.author: c_yulu_x
+photo.6.commitdate: 2026/12/11
+photo.6.link: ig://BhJFJqnheQt
+photo.6.tags: bite, lunch time, paws, peek, portrait, tail
+photo.7: cwdc://WKPx0ZvADQF.jpg
+photo.7.author: c_yulu_x
+photo.7.commitdate: 2026/12/11
+photo.7.link: ig://BhJFJqnheQu
+photo.7.tags: paws, peek, portrait
+photo.8: cwdc://WKPx0ZvADQG.jpg
+photo.8.author: c_yulu_x
+photo.8.commitdate: 2026/12/11
+photo.8.link: ig://BhJFJqnheQw
+photo.8.tags: laying down, portrait, sleeping
 species: 2
 zh.name: 灿灿
 zh.nicknames: none
