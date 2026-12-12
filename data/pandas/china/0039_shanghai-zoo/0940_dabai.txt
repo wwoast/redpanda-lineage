@@ -1,5 +1,6 @@
 [panda]
 _id: panda.940
+birthday: unknown
 birthplace: unknown
 children: unknown
 commitdate: 2019/7/15
