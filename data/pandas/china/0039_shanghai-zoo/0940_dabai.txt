@@ -1,6 +1,5 @@
 [panda]
 _id: panda.940
-birthday: unknown
 birthplace: unknown
 children: unknown
 commitdate: 2019/7/15
@@ -28,6 +27,11 @@ photo.3.author: c_yulu_x
 photo.3.commitdate: 2019/7/15
 photo.3.link: ig://BjGXYmFF5F0
 photo.3.tags: paws, tree, whiskers
+photo.4: cwdc://WOKWSQqADQA.jpg
+photo.4.author: c_yulu_x
+photo.4.commitdate: 2019/7/15
+photo.4.link: ig://BjGXYmFF5F0
+photo.4.tags: paws, tree, whiskers
 species: 2
 zh.name: 大白
 zh.nicknames: none
