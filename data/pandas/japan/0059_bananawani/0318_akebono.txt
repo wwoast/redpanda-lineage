@@ -93,11 +93,6 @@ photo.16: cwdc://WtB8QPzADQA.jpg
 photo.16.author: miis_98
 photo.16.commitdate: 2019/6/10
 photo.16.link: ig://ByiKXlphOKj
-photo.16.tags: portrait, profile, sample, smile
-photo.17: cwdc://WtB8QPzADQA.jpg
-photo.17.author: miis_98
-photo.17.commitdate: 2026/12/8
-photo.17.link: ig://ByiKXlphOKk
-photo.17.tags: keeper, peek, portrait
+photo.16.tags: keeper, peek, portrait, profile, sample, smile
 species: 1
 zoo: 59
