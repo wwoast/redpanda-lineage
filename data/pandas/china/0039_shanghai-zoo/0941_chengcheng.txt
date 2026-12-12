@@ -1,6 +1,5 @@
 [panda]
 _id: panda.941
-birthday: unknown
 birthplace: unknown
 children: unknown
 commitdate: 2019/7/15
@@ -18,61 +17,121 @@ photo.1.author: c_yulu_x
 photo.1.commitdate: 2019/7/15
 photo.1.link: ig://Bhq1sXFlHU7
 photo.1.tags: ear, laying down, smile, tree
-photo.2: cwdc://WLTTRb-ADQC.jpg
+photo.2: cwdc://WLTS5yrADQA.jpg
 photo.2.author: c_yulu_x
 photo.2.commitdate: 2019/7/15
-photo.2.link: ig://Bhq14LvFcHm
-photo.2.tags: ear, laying down, sleeping, tree
-photo.3: cwdc://WLTTpulADQB.jpg
+photo.2.link: ig://Bhq1sXFlHU7
+photo.2.tags: ear, laying down, smile, tree
+photo.3: cwdc://WLTTRb-ADQC.jpg
 photo.3.author: c_yulu_x
 photo.3.commitdate: 2019/7/15
-photo.3.link: ig://Bhq2EVClnJ6
-photo.3.tags: ear, laying down, smile, tree
-photo.4: cwdc://WLlgIYbADQD.jpg
+photo.3.link: ig://Bhq14LvFcHm
+photo.3.tags: ear, laying down, sleeping, tree
+photo.4: cwdc://WLTTRb-ADQC.jpg
 photo.4.author: c_yulu_x
 photo.4.commitdate: 2019/7/15
-photo.4.link: ig://Bhz8Tp9lAvO
-photo.4.tags: ear, lunch time, tongue
-photo.5: cwdc://WLlgIYbADQE.jpg
+photo.4.link: ig://Bhq14LvFcHm
+photo.4.tags: ear, laying down, sleeping, tree
+photo.5: cwdc://WLTTpulADQB.jpg
 photo.5.author: c_yulu_x
-photo.5.commitdate: 2026/12/11
-photo.5.link: ig://Bhz8Tp9lAvP
-photo.5.tags: ear, lunch time, paws, tongue
-photo.6: cwdc://WLlgIYbADQF.jpg
+photo.5.commitdate: 2019/7/15
+photo.5.link: ig://Bhq2EVClnJ6
+photo.5.tags: ear, laying down, smile, tree
+photo.6: cwdc://WLTTpulADQB.jpg
 photo.6.author: c_yulu_x
-photo.6.commitdate: 2026/12/11
-photo.6.link: ig://Bhz8Tp9lAvQ
-photo.6.tags: ear, lunch time, paws, tongue
-photo.7: cwdc://WLlgIYbADQG.jpg
+photo.6.commitdate: 2019/7/15
+photo.6.link: ig://Bhq2EVClnJ6
+photo.6.tags: ear, laying down, smile, tree
+photo.7: cwdc://WLlgIYbADQD.jpg
 photo.7.author: c_yulu_x
-photo.7.commitdate: 2026/12/11
-photo.7.link: ig://Bhz8Tp9lAvR
-photo.7.tags: ear, lunch time, paws
-photo.8: cwdc://WMkX_7kADQH.jpg
+photo.7.commitdate: 2019/7/15
+photo.7.link: ig://Bhz8Tp9lAvO
+photo.7.tags: ear, lunch time, tongue
+photo.8: cwdc://WLlgIYbADQE.jpg
 photo.8.author: c_yulu_x
-photo.8.commitdate: 2019/7/15
-photo.8.link: ig://BiTYPbiF9c2
-photo.8.tags: ear, nose, peek
-photo.9: cwdc://WMkX_7kADQI.jpg
+photo.8.commitdate: 2026/12/11
+photo.8.link: ig://Bhz8Tp9lAvP
+photo.8.tags: ear, lunch time, paws, tongue
+photo.9: cwdc://WLlgIYbADQF.jpg
 photo.9.author: c_yulu_x
 photo.9.commitdate: 2026/12/11
-photo.9.link: ig://BiTYPbiF9c3
-photo.9.tags: ear, paws, tail
-photo.10: cwdc://WPSsG4fADQJ.jpg
+photo.9.link: ig://Bhz8Tp9lAvQ
+photo.9.tags: ear, lunch time, paws, tongue
+photo.10: cwdc://WLlgIYbADQG.jpg
 photo.10.author: c_yulu_x
-photo.10.commitdate: 2019/7/15
-photo.10.link: ig://BjqiS5_lght
-photo.10.tags: apple time, ear, lunch time
-photo.11: cwdc://WlHCHW1ADQK.jpg
+photo.10.commitdate: 2026/12/11
+photo.10.link: ig://Bhz8Tp9lAvR
+photo.10.tags: ear, lunch time, paws
+photo.11: cwdc://WLlgIYbADQD.jpg
 photo.11.author: c_yulu_x
 photo.11.commitdate: 2019/7/15
-photo.11.link: ig://BuktTJKlTQs
-photo.11.tags: tree, yawn
-photo.12: cwdc://WugNSsBADQL.jpg
+photo.11.link: ig://Bhz8Tp9lAvO
+photo.11.tags: ear, lunch time, tongue
+photo.12: cwdc://WLlgIYbADQE.jpg
 photo.12.author: c_yulu_x
-photo.12.commitdate: 2019/7/15
-photo.12.link: ig://BzRS4zwhQ9L
-photo.12.tags: paws, portrait
+photo.12.commitdate: 2026/12/11
+photo.12.link: ig://Bhz8Tp9lAvP
+photo.12.tags: ear, lunch time, paws, tongue
+photo.13: cwdc://WLlgIYbADQF.jpg
+photo.13.author: c_yulu_x
+photo.13.commitdate: 2026/12/11
+photo.13.link: ig://Bhz8Tp9lAvQ
+photo.13.tags: ear, lunch time, paws, tongue
+photo.14: cwdc://WLlgIYbADQG.jpg
+photo.14.author: c_yulu_x
+photo.14.commitdate: 2026/12/11
+photo.14.link: ig://Bhz8Tp9lAvR
+photo.14.tags: ear, lunch time, paws
+photo.15: cwdc://WMkX_7kADQH.jpg
+photo.15.author: c_yulu_x
+photo.15.commitdate: 2019/7/15
+photo.15.link: ig://BiTYPbiF9c2
+photo.15.tags: ear, nose, peek
+photo.16: cwdc://WMkX_7kADQI.jpg
+photo.16.author: c_yulu_x
+photo.16.commitdate: 2026/12/11
+photo.16.link: ig://BiTYPbiF9c3
+photo.16.tags: ear, paws, tail
+photo.17: cwdc://WMkX_7kADQH.jpg
+photo.17.author: c_yulu_x
+photo.17.commitdate: 2019/7/15
+photo.17.link: ig://BiTYPbiF9c2
+photo.17.tags: ear, nose, peek
+photo.18: cwdc://WMkX_7kADQI.jpg
+photo.18.author: c_yulu_x
+photo.18.commitdate: 2026/12/11
+photo.18.link: ig://BiTYPbiF9c3
+photo.18.tags: ear, paws, tail
+photo.19: cwdc://WPSsG4fADQJ.jpg
+photo.19.author: c_yulu_x
+photo.19.commitdate: 2019/7/15
+photo.19.link: ig://BjqiS5_lght
+photo.19.tags: apple time, ear, lunch time
+photo.20: cwdc://WPSsG4fADQJ.jpg
+photo.20.author: c_yulu_x
+photo.20.commitdate: 2019/7/15
+photo.20.link: ig://BjqiS5_lght
+photo.20.tags: apple time, ear, lunch time
+photo.21: cwdc://WlHCHW1ADQK.jpg
+photo.21.author: c_yulu_x
+photo.21.commitdate: 2019/7/15
+photo.21.link: ig://BuktTJKlTQs
+photo.21.tags: tree, yawn
+photo.22: cwdc://WlHCHW1ADQK.jpg
+photo.22.author: c_yulu_x
+photo.22.commitdate: 2019/7/15
+photo.22.link: ig://BuktTJKlTQs
+photo.22.tags: tree, yawn
+photo.23: cwdc://WugNSsBADQL.jpg
+photo.23.author: c_yulu_x
+photo.23.commitdate: 2019/7/15
+photo.23.link: ig://BzRS4zwhQ9L
+photo.23.tags: paws, portrait
+photo.24: cwdc://WugNSsBADQL.jpg
+photo.24.author: c_yulu_x
+photo.24.commitdate: 2019/7/15
+photo.24.link: ig://BzRS4zwhQ9L
+photo.24.tags: paws, portrait
 species: 2
 zh.name: 成成
 zh.nicknames: none

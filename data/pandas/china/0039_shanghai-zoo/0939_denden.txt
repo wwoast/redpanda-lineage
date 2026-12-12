@@ -1,6 +1,5 @@
 [panda]
 _id: panda.939
-birthday: unknown
 birthplace: unknown
 children: unknown
 commitdate: 2019/7/15
@@ -18,6 +17,11 @@ photo.1.author: c_yulu_x
 photo.1.commitdate: 2019/7/15
 photo.1.link: ig://BxPOVISF56C
 photo.1.tags: portrait, profile, tail
+photo.2: cwdc://WqcELVEADQA.jpg
+photo.2.author: c_yulu_x
+photo.2.commitdate: 2019/7/15
+photo.2.link: ig://BxPOVISF56C
+photo.2.tags: portrait, profile, tail
 species: 2
 zh.name: 点点
 zh.nicknames: none

@@ -1,6 +1,5 @@
 [panda]
 _id: panda.938
-birthday: unknown
 birthplace: unknown
 children: unknown
 commitdate: 2019/7/15
@@ -23,151 +22,301 @@ photo.2.author: c_yulu_x
 photo.2.commitdate: 2026/12/11
 photo.2.link: ig://BgkeObXhUDd
 photo.2.tags: apple time, paws, peek, portrait
-photo.3: cwdc://WKI1Zo2ADQF.jpg
+photo.3: cwdc://WJGj97PADQA.jpg
 photo.3.author: c_yulu_x
 photo.3.commitdate: 2019/7/15
-photo.3.link: ig://BhFm8SLBdaQ
-photo.3.tags: climb, paws, portrait, tail
-photo.4: cwdc://WKI1Zo2ADQG.jpg
+photo.3.link: ig://BgkeObXhUDc
+photo.3.tags: apple time, portrait, whiskers
+photo.4: cwdc://WJGj97PADQB.jpg
 photo.4.author: c_yulu_x
 photo.4.commitdate: 2026/12/11
-photo.4.link: ig://BhFm8SLBdaR
-photo.4.tags: climb, paws, portrait, standing, tail, whiskers
-photo.5: cwdc://WKI1Zo2ADQH.jpg
+photo.4.link: ig://BgkeObXhUDd
+photo.4.tags: apple time, paws, peek, portrait
+photo.5: cwdc://WKI1Zo2ADQF.jpg
 photo.5.author: c_yulu_x
-photo.5.commitdate: 2026/12/11
-photo.5.link: ig://BhFm8SLBdaS
-photo.5.tags: climb, paws, portrait, standing, tail
-photo.6: cwdc://WKI1Zo2ADQI.jpg
+photo.5.commitdate: 2019/7/15
+photo.5.link: ig://BhFm8SLBdaQ
+photo.5.tags: climb, paws, portrait, tail
+photo.6: cwdc://WKI1Zo2ADQG.jpg
 photo.6.author: c_yulu_x
 photo.6.commitdate: 2026/12/11
-photo.6.link: ig://BhFm8SLBdaT
-photo.6.tags: climb, paws, portrait, standing, tail
-photo.7: cwdc://WKI1Zo2ADQJ.jpg
+photo.6.link: ig://BhFm8SLBdaR
+photo.6.tags: climb, paws, portrait, standing, tail, whiskers
+photo.7: cwdc://WKI1Zo2ADQH.jpg
 photo.7.author: c_yulu_x
 photo.7.commitdate: 2026/12/11
-photo.7.link: ig://BhFm8SLBdaU
-photo.7.tags: climb, paws, portrait, standing, tail, whiskers
-photo.8: cwdc://WKLs8RrADQK.jpg
+photo.7.link: ig://BhFm8SLBdaS
+photo.7.tags: climb, paws, portrait, standing, tail
+photo.8: cwdc://WKI1Zo2ADQI.jpg
 photo.8.author: c_yulu_x
-photo.8.commitdate: 2019/7/15
-photo.8.link: ig://BhHCtmlhTE8
-photo.8.tags: lunch time, peek, portrait
-photo.9: cwdc://WKLs8RrADQL.jpg
+photo.8.commitdate: 2026/12/11
+photo.8.link: ig://BhFm8SLBdaT
+photo.8.tags: climb, paws, portrait, standing, tail
+photo.9: cwdc://WKI1Zo2ADQJ.jpg
 photo.9.author: c_yulu_x
 photo.9.commitdate: 2026/12/11
-photo.9.link: ig://BhHCtmlhTE9
-photo.9.tags: lunch time, paws, portrait, sample, whiskers
-photo.10: cwdc://WKLs8RrADQM.jpg
+photo.9.link: ig://BhFm8SLBdaU
+photo.9.tags: climb, paws, portrait, standing, tail, whiskers
+photo.10: cwdc://WKI1Zo2ADQF.jpg
 photo.10.author: c_yulu_x
-photo.10.commitdate: 2026/12/11
-photo.10.link: ig://BhHCtmlhTE-
-photo.10.tags: lunch time, paws, portrait, sample, whiskers
-photo.11: cwdc://WK3HJdgADQC.jpg
+photo.10.commitdate: 2019/7/15
+photo.10.link: ig://BhFm8SLBdaQ
+photo.10.tags: climb, paws, portrait, tail
+photo.11: cwdc://WKI1Zo2ADQG.jpg
 photo.11.author: c_yulu_x
-photo.11.commitdate: 2019/7/15
-photo.11.link: ig://Bhcv0MgFwxx
-photo.11.tags: bridge, portrait, yawn
-photo.12: cwdc://WK3HJdgADQD.jpg
+photo.11.commitdate: 2026/12/11
+photo.11.link: ig://BhFm8SLBdaR
+photo.11.tags: climb, paws, portrait, standing, tail, whiskers
+photo.12: cwdc://WKI1Zo2ADQH.jpg
 photo.12.author: c_yulu_x
 photo.12.commitdate: 2026/12/11
-photo.12.link: ig://Bhcv0MgFwxy
-photo.12.tags: bridge, grooming, portrait, tail
-photo.13: cwdc://WK3HJdgADQE.jpg
+photo.12.link: ig://BhFm8SLBdaS
+photo.12.tags: climb, paws, portrait, standing, tail
+photo.13: cwdc://WKI1Zo2ADQI.jpg
 photo.13.author: c_yulu_x
 photo.13.commitdate: 2026/12/11
-photo.13.link: ig://Bhcv0MgFwxz
-photo.13.tags: bridge, grooming, portrait, tail
-photo.14: cwdc://WMkaBu4ADQR.jpg
+photo.13.link: ig://BhFm8SLBdaT
+photo.13.tags: climb, paws, portrait, standing, tail
+photo.14: cwdc://WKI1Zo2ADQJ.jpg
 photo.14.author: c_yulu_x
-photo.14.commitdate: 2019/7/15
-photo.14.link: ig://BiTZQVMFE5c
-photo.14.tags: blink, bridge
-photo.15: cwdc://WMkaBu4ADQS.jpg
+photo.14.commitdate: 2026/12/11
+photo.14.link: ig://BhFm8SLBdaU
+photo.14.tags: climb, paws, portrait, standing, tail, whiskers
+photo.15: cwdc://WKLs8RrADQK.jpg
 photo.15.author: c_yulu_x
-photo.15.commitdate: 2026/12/11
-photo.15.link: ig://BiTZQVMFE5d
-photo.15.tags: bridge, paws
-photo.16: cwdc://WNsQDTtADQN.jpg
+photo.15.commitdate: 2019/7/15
+photo.15.link: ig://BhHCtmlhTE8
+photo.15.tags: lunch time, peek, portrait
+photo.16: cwdc://WKLs8RrADQL.jpg
 photo.16.author: c_yulu_x
-photo.16.commitdate: 2019/7/15
-photo.16.link: ig://Bi3URHmlD2v
-photo.16.tags: paws, smile, whiskers
-photo.17: cwdc://WNsQDTtADQO.jpg
+photo.16.commitdate: 2026/12/11
+photo.16.link: ig://BhHCtmlhTE9
+photo.16.tags: lunch time, paws, portrait, sample, whiskers
+photo.17: cwdc://WKLs8RrADQM.jpg
 photo.17.author: c_yulu_x
 photo.17.commitdate: 2026/12/11
-photo.17.link: ig://Bi3URHmlD2w
-photo.17.tags: paws, smile, whiskers
-photo.18: cwdc://WNsQDTtADQP.jpg
+photo.17.link: ig://BhHCtmlhTE-
+photo.17.tags: lunch time, paws, portrait, sample, whiskers
+photo.18: cwdc://WKLs8RrADQK.jpg
 photo.18.author: c_yulu_x
-photo.18.commitdate: 2026/12/11
-photo.18.link: ig://Bi3URHmlD2x
-photo.18.tags: smile
-photo.19: cwdc://WNsQDTtADQQ.jpg
+photo.18.commitdate: 2019/7/15
+photo.18.link: ig://BhHCtmlhTE8
+photo.18.tags: lunch time, peek, portrait
+photo.19: cwdc://WKLs8RrADQL.jpg
 photo.19.author: c_yulu_x
 photo.19.commitdate: 2026/12/11
-photo.19.link: ig://Bi3URHmlD2y
-photo.19.tags: paws, smile, whiskers
-photo.20: cwdc://WOl7POBADQT.jpg
+photo.19.link: ig://BhHCtmlhTE9
+photo.19.tags: lunch time, paws, portrait, sample, whiskers
+photo.20: cwdc://WKLs8RrADQM.jpg
 photo.20.author: c_yulu_x
-photo.20.commitdate: 2019/7/15
-photo.20.link: ig://BjUJ3Ewl1ax
-photo.20.tags: grooming, laying down, surprise, tail
-photo.21: cwdc://WOl7POBADQU.jpg
+photo.20.commitdate: 2026/12/11
+photo.20.link: ig://BhHCtmlhTE-
+photo.20.tags: lunch time, paws, portrait, sample, whiskers
+photo.21: cwdc://WK3HJdgADQC.jpg
 photo.21.author: c_yulu_x
-photo.21.commitdate: 2026/12/11
-photo.21.link: ig://BjUJ3Ewl1ay
-photo.21.tags: climb, head-first, paws, portrait, surprise, tail, tree
-photo.22: cwdc://WOub2cpADQV.jpg
+photo.21.commitdate: 2019/7/15
+photo.21.link: ig://Bhcv0MgFwxx
+photo.21.tags: bridge, portrait, yawn
+photo.22: cwdc://WK3HJdgADQD.jpg
 photo.22.author: c_yulu_x
-photo.22.commitdate: 2019/7/15
-photo.22.link: ig://BjYaKsEl4bt
-photo.22.tags: bamboo, smile
-photo.23: cwdc://WOub2cpADQW.jpg
+photo.22.commitdate: 2026/12/11
+photo.22.link: ig://Bhcv0MgFwxy
+photo.22.tags: bridge, grooming, portrait, tail
+photo.23: cwdc://WK3HJdgADQE.jpg
 photo.23.author: c_yulu_x
 photo.23.commitdate: 2026/12/11
-photo.23.link: ig://BjYaKsEl4bv
-photo.23.tags: bamboo, smile, whiskers
-photo.24: cwdc://Wi9OZlrADQX.jpg
+photo.23.link: ig://Bhcv0MgFwxz
+photo.23.tags: bridge, grooming, portrait, tail
+photo.24: cwdc://WK3HJdgADQC.jpg
 photo.24.author: c_yulu_x
 photo.24.commitdate: 2019/7/15
-photo.24.link: ig://BtfzcQllwVb
-photo.24.tags: apple time, bridge, keeper
-photo.25: cwdc://Wi9OZlrADQY.jpg
+photo.24.link: ig://Bhcv0MgFwxx
+photo.24.tags: bridge, portrait, yawn
+photo.25: cwdc://WK3HJdgADQD.jpg
 photo.25.author: c_yulu_x
 photo.25.commitdate: 2026/12/11
-photo.25.link: ig://BtfzcQllwVc
-photo.25.tags: apple time, bridge, keeper
-photo.26: cwdc://WkoF55QADQA.jpg
+photo.25.link: ig://Bhcv0MgFwxy
+photo.25.tags: bridge, grooming, portrait, tail
+photo.26: cwdc://WK3HJdgADQE.jpg
 photo.26.author: c_yulu_x
-photo.26.commitdate: 2019/7/15
-photo.26.link: https://www.instagram.com/p/BuVPMaYFC3W
-photo.26.tags: apple time, bamboo, portrait, profile, smile
-photo.27: cwdc://WmTM3mEADQZ.jpg
+photo.26.commitdate: 2026/12/11
+photo.26.link: ig://Bhcv0MgFwxz
+photo.26.tags: bridge, grooming, portrait, tail
+photo.27: cwdc://WMkaBu4ADQR.jpg
 photo.27.author: c_yulu_x
 photo.27.commitdate: 2019/7/15
-photo.27.link: ig://BvKyrQyFZnx
-photo.27.tags: apple time, bamboo, bite, bridge
-photo.28: cwdc://WmTM3mEADQa.jpg
+photo.27.link: ig://BiTZQVMFE5c
+photo.27.tags: blink, bridge
+photo.28: cwdc://WMkaBu4ADQS.jpg
 photo.28.author: c_yulu_x
 photo.28.commitdate: 2026/12/11
-photo.28.link: ig://BvKyrQyFZny
-photo.28.tags: apple time, bamboo, bite, bridge, paws
-photo.29: cwdc://WugPjYCADQb.jpg
+photo.28.link: ig://BiTZQVMFE5d
+photo.28.tags: bridge, paws
+photo.29: cwdc://WMkaBu4ADQR.jpg
 photo.29.author: c_yulu_x
 photo.29.commitdate: 2019/7/15
-photo.29.link: ig://BzRUBJxBpVO
-photo.29.tags: apple time, paws, smile, whiskers
-photo.30: cwdc://WugPjYCADQc.jpg
+photo.29.link: ig://BiTZQVMFE5c
+photo.29.tags: blink, bridge
+photo.30: cwdc://WMkaBu4ADQS.jpg
 photo.30.author: c_yulu_x
 photo.30.commitdate: 2026/12/11
-photo.30.link: ig://BzRUBJxBpVP
-photo.30.tags: apple time, paws, whiskers
-photo.31: cwdc://WugPjYCADQd.jpg
+photo.30.link: ig://BiTZQVMFE5d
+photo.30.tags: bridge, paws
+photo.31: cwdc://WNsQDTtADQN.jpg
 photo.31.author: c_yulu_x
-photo.31.commitdate: 2026/12/11
-photo.31.link: ig://BzRUBJxBpVQ
-photo.31.tags: apple time, paws
+photo.31.commitdate: 2019/7/15
+photo.31.link: ig://Bi3URHmlD2v
+photo.31.tags: paws, smile, whiskers
+photo.32: cwdc://WNsQDTtADQO.jpg
+photo.32.author: c_yulu_x
+photo.32.commitdate: 2026/12/11
+photo.32.link: ig://Bi3URHmlD2w
+photo.32.tags: paws, smile, whiskers
+photo.33: cwdc://WNsQDTtADQP.jpg
+photo.33.author: c_yulu_x
+photo.33.commitdate: 2026/12/11
+photo.33.link: ig://Bi3URHmlD2x
+photo.33.tags: smile
+photo.34: cwdc://WNsQDTtADQQ.jpg
+photo.34.author: c_yulu_x
+photo.34.commitdate: 2026/12/11
+photo.34.link: ig://Bi3URHmlD2y
+photo.34.tags: paws, smile, whiskers
+photo.35: cwdc://WNsQDTtADQN.jpg
+photo.35.author: c_yulu_x
+photo.35.commitdate: 2019/7/15
+photo.35.link: ig://Bi3URHmlD2v
+photo.35.tags: paws, smile, whiskers
+photo.36: cwdc://WNsQDTtADQO.jpg
+photo.36.author: c_yulu_x
+photo.36.commitdate: 2026/12/11
+photo.36.link: ig://Bi3URHmlD2w
+photo.36.tags: paws, smile, whiskers
+photo.37: cwdc://WNsQDTtADQP.jpg
+photo.37.author: c_yulu_x
+photo.37.commitdate: 2026/12/11
+photo.37.link: ig://Bi3URHmlD2x
+photo.37.tags: smile
+photo.38: cwdc://WNsQDTtADQQ.jpg
+photo.38.author: c_yulu_x
+photo.38.commitdate: 2026/12/11
+photo.38.link: ig://Bi3URHmlD2y
+photo.38.tags: paws, smile, whiskers
+photo.39: cwdc://WOl7POBADQT.jpg
+photo.39.author: c_yulu_x
+photo.39.commitdate: 2019/7/15
+photo.39.link: ig://BjUJ3Ewl1ax
+photo.39.tags: grooming, laying down, surprise, tail
+photo.40: cwdc://WOl7POBADQU.jpg
+photo.40.author: c_yulu_x
+photo.40.commitdate: 2026/12/11
+photo.40.link: ig://BjUJ3Ewl1ay
+photo.40.tags: climb, head-first, paws, portrait, surprise, tail, tree
+photo.41: cwdc://WOl7POBADQT.jpg
+photo.41.author: c_yulu_x
+photo.41.commitdate: 2019/7/15
+photo.41.link: ig://BjUJ3Ewl1ax
+photo.41.tags: grooming, laying down, surprise, tail
+photo.42: cwdc://WOl7POBADQU.jpg
+photo.42.author: c_yulu_x
+photo.42.commitdate: 2026/12/11
+photo.42.link: ig://BjUJ3Ewl1ay
+photo.42.tags: climb, head-first, paws, portrait, surprise, tail, tree
+photo.43: cwdc://WOub2cpADQV.jpg
+photo.43.author: c_yulu_x
+photo.43.commitdate: 2019/7/15
+photo.43.link: ig://BjYaKsEl4bt
+photo.43.tags: bamboo, smile
+photo.44: cwdc://WOub2cpADQW.jpg
+photo.44.author: c_yulu_x
+photo.44.commitdate: 2026/12/11
+photo.44.link: ig://BjYaKsEl4bv
+photo.44.tags: bamboo, smile, whiskers
+photo.45: cwdc://WOub2cpADQV.jpg
+photo.45.author: c_yulu_x
+photo.45.commitdate: 2019/7/15
+photo.45.link: ig://BjYaKsEl4bt
+photo.45.tags: bamboo, smile
+photo.46: cwdc://WOub2cpADQW.jpg
+photo.46.author: c_yulu_x
+photo.46.commitdate: 2026/12/11
+photo.46.link: ig://BjYaKsEl4bv
+photo.46.tags: bamboo, smile, whiskers
+photo.47: cwdc://Wi9OZlrADQX.jpg
+photo.47.author: c_yulu_x
+photo.47.commitdate: 2019/7/15
+photo.47.link: ig://BtfzcQllwVb
+photo.47.tags: apple time, bridge, keeper
+photo.48: cwdc://Wi9OZlrADQY.jpg
+photo.48.author: c_yulu_x
+photo.48.commitdate: 2026/12/11
+photo.48.link: ig://BtfzcQllwVc
+photo.48.tags: apple time, bridge, keeper
+photo.49: cwdc://Wi9OZlrADQX.jpg
+photo.49.author: c_yulu_x
+photo.49.commitdate: 2019/7/15
+photo.49.link: ig://BtfzcQllwVb
+photo.49.tags: apple time, bridge, keeper
+photo.50: cwdc://Wi9OZlrADQY.jpg
+photo.50.author: c_yulu_x
+photo.50.commitdate: 2026/12/11
+photo.50.link: ig://BtfzcQllwVc
+photo.50.tags: apple time, bridge, keeper
+photo.51: cwdc://WkoF55QADQA.jpg
+photo.51.author: c_yulu_x
+photo.51.commitdate: 2019/7/15
+photo.51.link: https://www.instagram.com/p/BuVPMaYFC3W
+photo.51.tags: apple time, bamboo, portrait, profile, smile
+photo.52: cwdc://WmTM3mEADQZ.jpg
+photo.52.author: c_yulu_x
+photo.52.commitdate: 2019/7/15
+photo.52.link: ig://BvKyrQyFZnx
+photo.52.tags: apple time, bamboo, bite, bridge
+photo.53: cwdc://WmTM3mEADQa.jpg
+photo.53.author: c_yulu_x
+photo.53.commitdate: 2026/12/11
+photo.53.link: ig://BvKyrQyFZny
+photo.53.tags: apple time, bamboo, bite, bridge, paws
+photo.54: cwdc://WmTM3mEADQZ.jpg
+photo.54.author: c_yulu_x
+photo.54.commitdate: 2019/7/15
+photo.54.link: ig://BvKyrQyFZnx
+photo.54.tags: apple time, bamboo, bite, bridge
+photo.55: cwdc://WmTM3mEADQa.jpg
+photo.55.author: c_yulu_x
+photo.55.commitdate: 2026/12/11
+photo.55.link: ig://BvKyrQyFZny
+photo.55.tags: apple time, bamboo, bite, bridge, paws
+photo.56: cwdc://WugPjYCADQb.jpg
+photo.56.author: c_yulu_x
+photo.56.commitdate: 2019/7/15
+photo.56.link: ig://BzRUBJxBpVO
+photo.56.tags: apple time, paws, smile, whiskers
+photo.57: cwdc://WugPjYCADQc.jpg
+photo.57.author: c_yulu_x
+photo.57.commitdate: 2026/12/11
+photo.57.link: ig://BzRUBJxBpVP
+photo.57.tags: apple time, paws, whiskers
+photo.58: cwdc://WugPjYCADQd.jpg
+photo.58.author: c_yulu_x
+photo.58.commitdate: 2026/12/11
+photo.58.link: ig://BzRUBJxBpVQ
+photo.58.tags: apple time, paws
+photo.59: cwdc://WugPjYCADQb.jpg
+photo.59.author: c_yulu_x
+photo.59.commitdate: 2019/7/15
+photo.59.link: ig://BzRUBJxBpVO
+photo.59.tags: apple time, paws, smile, whiskers
+photo.60: cwdc://WugPjYCADQc.jpg
+photo.60.author: c_yulu_x
+photo.60.commitdate: 2026/12/11
+photo.60.link: ig://BzRUBJxBpVP
+photo.60.tags: apple time, paws, whiskers
+photo.61: cwdc://WugPjYCADQd.jpg
+photo.61.author: c_yulu_x
+photo.61.commitdate: 2026/12/11
+photo.61.link: ig://BzRUBJxBpVQ
+photo.61.tags: apple time, paws
 species: 2
 zh.name: 佑佑
 zh.nicknames: none
