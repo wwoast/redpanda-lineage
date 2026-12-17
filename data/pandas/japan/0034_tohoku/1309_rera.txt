@@ -195,30 +195,35 @@ photo.36.author: minatomirai215
 photo.36.commitdate: 2024/3/10
 photo.36.link: ig://CwKkSfePOSP
 photo.36.tags: mofumofu, peek, portrait, sample
-photo.37: cwdc://YrPTVjPADQA.jpg
-photo.37.author: kushirozoo
-photo.37.commitdate: 2023/11/5
-photo.37.link: ig://Cxo16PXr1G5
-photo.37.tags: apple time, paws, portrait, sample, whiskers
-photo.38: cwdc://Ywiqo7oADQA.jpg
-photo.38.author: komabazoophoto
-photo.38.commitdate: 2024/3/10
-photo.38.link: ig://C0Shj7kSpJf
-photo.38.tags: paws, portrait, sample, whiskers
-photo.39: cwdc://YyMPe2dADQB.jpg
+photo.37: cwdc://YpvKaWRADQD.jpg
+photo.37.author: mari_neko3
+photo.37.commitdate: 2026/12/16
+photo.37.link: ig://Cw4xco4v8xr
+photo.37.tags: bridge, laying down, portrait, sample
+photo.38: cwdc://YrPTVjPADQA.jpg
+photo.38.author: kushirozoo
+photo.38.commitdate: 2023/11/5
+photo.38.link: ig://Cxo16PXr1G5
+photo.38.tags: apple time, paws, portrait, sample, whiskers
+photo.39: cwdc://Ywiqo7oADQA.jpg
 photo.39.author: komabazoophoto
 photo.39.commitdate: 2024/3/10
-photo.39.link: ig://C1HT-4-yoGI
-photo.39.tags: sample, tail
-photo.40: cwdc://ZEE_kfiADQA.jpg
-photo.40.author: minatomirai215
-photo.40.commitdate: 2024/10/18
-photo.40.link: ig://C-DsBthSrSD
-photo.40.tags: portrait, sample, whiskers
-photo.41: cwdc://ZheNXr9ADQA.jpg
-photo.41.author: kushirozoo
-photo.41.commitdate: 2025/12/4
-photo.41.link: ig://DMwS7TuzFBY
-photo.41.tags: door, paws, portrait, sample, smile, whiskers
+photo.39.link: ig://C0Shj7kSpJf
+photo.39.tags: paws, portrait, sample, whiskers
+photo.40: cwdc://YyMPe2dADQB.jpg
+photo.40.author: komabazoophoto
+photo.40.commitdate: 2024/3/10
+photo.40.link: ig://C1HT-4-yoGI
+photo.40.tags: sample, tail
+photo.41: cwdc://ZEE_kfiADQA.jpg
+photo.41.author: minatomirai215
+photo.41.commitdate: 2024/10/18
+photo.41.link: ig://C-DsBthSrSD
+photo.41.tags: portrait, sample, whiskers
+photo.42: cwdc://ZheNXr9ADQA.jpg
+photo.42.author: kushirozoo
+photo.42.commitdate: 2025/12/4
+photo.42.link: ig://DMwS7TuzFBY
+photo.42.tags: door, paws, portrait, sample, smile, whiskers
 species: 2
 zoo: 34
