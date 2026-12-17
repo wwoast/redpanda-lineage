@@ -2,73 +2,178 @@
 _id: media.11.asunaro-shingen
 commitdate: 2019/9/26
 panda.tags: 24, 294
-photo.1: ig://B2y306jBn-x/m
+photo.1: cwdc://W1jXK5mADQA.jpg
 photo.1.author: leonard_redmof
 photo.1.commitdate: 2019/9/26
-photo.1.link: https://www.instagram.com/leonard_redmof/
-photo.1.tags: couple, paws, standing
+photo.1.link: ig://B2y306jBn-x
+photo.1.tags: bridge, couple, paws, standing
 photo.1.tags.24.coordinates: 200, 40
 photo.1.tags.294.coordinates: 70, 130
-photo.2: ig://B23Xeb_Byxy/m
+photo.2: cwdc://W1sWd8eADQA.jpg
 photo.2.author: zoowfreedom299
 photo.2.commitdate: 2019/10/8
-photo.2.link: https://www.instagram.com/zoowfreedom299/
-photo.2.tags: apple time, couple, home
+photo.2.link: ig://B23Xeb_Byxy
+photo.2.tags: apple time, couple, home, standing, whiskers
 photo.2.tags.24.coordinates: 255, 205
 photo.2.tags.294.coordinates: 150, 130
-photo.3: cwdc://W4CyH7lADQA.jpg
-photo.3.author: cattail.sapporo
-photo.3.commitdate: 2019/10/25
-photo.3.link: https://www.instagram.com/p/B4ClTbig3Ga
-photo.3.tags: autumn, couple, tree
-photo.3.tags.24.coordinates: 140, 185
-photo.3.tags.294.coordinates: 250, 135
-photo.4: ig://B4M0RndBQT1/m
-photo.4.author: framereim
-photo.4.commitdate: 2019/10/31
-photo.4.link: https://www.instagram.com/framereim/
-photo.4.tags: autumn, bridge, couple, tree
-photo.4.tags.24.coordinates: 190, 175
-photo.4.tags.294.coordinates: 245, 215
-photo.5: ig://B6m0wGJhmYo/m
-photo.5.author: an920000
-photo.5.commitdate: 2020/1/20
-photo.5.link: https://www.instagram.com/an920000/
-photo.5.tags: apple time, couple, paws
-photo.5.tags.24.coordinates: 230, 100
-photo.5.tags.294.coordinates: 85, 130
-photo.6: ig://B65xbDAhQux/m
-photo.6.author: an920000
-photo.6.commitdate: 2020/1/11
-photo.6.link: https://www.instagram.com/an920000/
-photo.6.tags: couple, whiskers
-photo.6.tags.24.coordinates: 170, 105
-photo.6.tags.294.coordinates: 135, 195
-photo.7: ig://CDy8FzjBYig/l
-photo.7.author: craig_craig_craig
-photo.7.commitdate: 2020/8/14
-photo.7.link: https://www.instagram.com/craig_craig_craig/
-photo.7.tags: couple, home
-photo.7.tags.24.coordinates: 610, 340
-photo.7.tags.294.coordinates: 200, 500
-photo.8: ig://CDz7LgTBQ5l/l
-photo.8.author: mari_neko3
-photo.8.commitdate: 2020/8/14
-photo.8.link: https://www.instagram.com/mari_neko3/
-photo.8.tags: couple, laying down, smile, tail, tree
-photo.8.tags.24.coordinates: 200, 610
-photo.8.tags.294.coordinates: 935, 335
-photo.9: ig://CG_lDhbBwuq/m
-photo.9.author: an920000
-photo.9.commitdate: 2020/11/10
-photo.9.link: https://www.instagram.com/an920000/
-photo.9.tags: autumn, bamboo, couple, home, portrait
-photo.9.tags.24.coordinates: 105, 145
-photo.9.tags.294.coordinates: 200, 140
-photo.10: ig://CxC3IHKL_VG/l
-photo.10.author: kushirozoo
-photo.10.commitdate: 2023/11/18
-photo.10.link: https://www.instagram.com/kushirozoo/
-photo.10.tags: bamboo, couple, home, portrait
-photo.10.tags.24.coordinates: 150, 405
-photo.10.tags.294.coordinates: 410, 350
+photo.3: cwdc://W1sWd8eADQB.jpg
+photo.3.author: zoowfreedom299
+photo.3.commitdate: 2026/12/16
+photo.3.link: ig://B23Xeb_Byxz
+photo.3.tags: couple, paws, standing
+photo.3.tags.24.coordinates: -1, -1
+photo.3.tags.294.coordinates: -1, -1
+photo.4: cwdc://W4CyH7lADQA.jpg
+photo.4.author: cattail.sapporo
+photo.4.commitdate: 2019/10/25
+photo.4.link: https://www.instagram.com/p/B4ClTbig3Ga
+photo.4.tags: autumn, couple, tree
+photo.4.tags.24.coordinates: 140, 185
+photo.4.tags.294.coordinates: 250, 135
+photo.5: cwdc://W4XQETaADQA.jpg
+photo.5.author: framereim
+photo.5.commitdate: 2019/10/31
+photo.5.link: ig://B4M0RndBQT1
+photo.5.tags: autumn, bridge, couple, portrait, sample, tongue, tree
+photo.5.tags.24.coordinates: 190, 175
+photo.5.tags.294.coordinates: 245, 215
+photo.6: cwdc://W4XQETaADQB.jpg
+photo.6.author: framereim
+photo.6.commitdate: 2026/12/16
+photo.6.link: ig://B4M0RndBQT2
+photo.6.tags: autumn, bridge, couple, portrait, sample, tree, whiskers
+photo.6.tags.24.coordinates: -1, -1
+photo.6.tags.294.coordinates: -1, -1
+photo.7: cwdc://W9LRBQzADQA.jpg
+photo.7.author: an92000
+photo.7.commitdate: 2020/1/20
+photo.7.link: ig://B6m0wGJhmYo
+photo.7.tags: apple time, couple, paws, portrait
+photo.7.tags.24.coordinates: 230, 100
+photo.7.tags.294.coordinates: 85, 130
+photo.8: cwdc://W9LRBQzADQB.jpg
+photo.8.author: an92000
+photo.8.commitdate: 2026/12/16
+photo.8.link: ig://B6m0wGJhmYp
+photo.8.tags: apple time, couple, paws, portrait
+photo.8.tags.24.coordinates: -1, -1
+photo.8.tags.294.coordinates: -1, -1
+photo.9: cwdc://W9LRBQzADQC.jpg
+photo.9.author: an92000
+photo.9.commitdate: 2026/12/16
+photo.9.link: ig://B6m0wGJhmYq
+photo.9.tags: apple time, couple, portrait
+photo.9.tags.24.coordinates: -1, -1
+photo.9.tags.294.coordinates: -1, -1
+photo.10: cwdc://W9xKXKhADQE.jpg
+photo.10.author: an92000
+photo.10.commitdate: 2020/1/11
+photo.10.link: ig://B65xbDAhQux
+photo.10.tags: couple, portrait, sample, whiskers
+photo.10.tags.24.coordinates: 170, 105
+photo.10.tags.294.coordinates: 135, 195
+photo.11: cwdc://W9xKXKhADQD.jpg
+photo.11.author: an92000
+photo.11.commitdate: 2026/12/16
+photo.11.link: ig://B65xbDAhQu-
+photo.11.tags: home, paws, portrait, sample, standing, techitechi, whiskers
+photo.11.tags.24.coordinates: -1, -1
+photo.11.tags.294.coordinates: -1, -1
+photo.12: cwdc://W9xKXKhADQF.jpg
+photo.12.author: an92000
+photo.12.commitdate: 2026/12/16
+photo.12.link: ig://B65xbDAhQuy
+photo.12.tags: couple, portrait, sample, whiskers
+photo.12.tags.24.coordinates: -1, -1
+photo.12.tags.294.coordinates: -1, -1
+photo.13: cwdc://W9xKXKhADQG.jpg
+photo.13.author: an92000
+photo.13.commitdate: 2026/12/16
+photo.13.link: ig://B65xbDAhQuz
+photo.13.tags: bamboo, couple, paws, portrait, sample, whiskers
+photo.13.tags.24.coordinates: -1, -1
+photo.13.tags.294.coordinates: -1, -1
+photo.14: cwdc://XPjfsrmADQA.jpg
+photo.14.author: craig_craig_craig
+photo.14.commitdate: 2020/8/14
+photo.14.link: ig://CDy8FzjBYig
+photo.14.tags: couple, home, paws, sample, whiskers
+photo.14.tags.24.coordinates: 610, 340
+photo.14.tags.294.coordinates: 200, 500
+photo.15: cwdc://XPld4FGADQA.jpg
+photo.15.author: mari_neko3
+photo.15.commitdate: 2020/8/14
+photo.15.link: ig://CDz7LgTBQ5l
+photo.15.tags: bridge, couple, laying down, portrait, sample, smile, tail, tree
+photo.15.tags.24.coordinates: 200, 610
+photo.15.tags.294.coordinates: 935, 335
+photo.16: cwdc://XV8xoHWADQH.jpg
+photo.16.author: an92000
+photo.16.commitdate: 2020/11/10
+photo.16.link: ig://CG_lDhbBwuq
+photo.16.tags: autumn, bamboo, couple, home, portrait
+photo.16.tags.24.coordinates: 105, 145
+photo.16.tags.294.coordinates: 200, 140
+photo.17: cwdc://YQlBcJKADQG.webp
+photo.17.author: minatomirai215
+photo.17.commitdate: 2026/12/16
+photo.17.link: ig://CkTs9iVBdi6
+photo.17.tags: autumn, bridge, laying down, tail
+photo.17.tags.24.coordinates: -1, -1
+photo.17.tags.294.coordinates: -1, -1
+photo.18: cwdc://YSfcTp3ADQH.webp
+photo.18.author: minatomirai215
+photo.18.commitdate: 2026/12/16
+photo.18.link: ig://ClQ6ZSrvYwj
+photo.18.tags: autumn, couple, paws, portrait
+photo.18.tags.24.coordinates: -1, -1
+photo.18.tags.294.coordinates: -1, -1
+photo.19: cwdc://YqDVxS0ADQA.jpg
+photo.19.author: kushirozoo
+photo.19.commitdate: 2023/11/18
+photo.19.link: ig://CxC3IHKL_VG
+photo.19.tags: bamboo, couple, home, portrait, tail
+photo.19.tags.24.coordinates: 150, 405
+photo.19.tags.294.coordinates: 410, 350
+photo.20: cwdc://ZAUZL2XADQA.jpg
+photo.20.author: minatomirai215
+photo.20.commitdate: 2026/12/16
+photo.20.link: ig://C8LY1Y7yUyI
+photo.20.tags: cople, home, paws, portrait, sample, whiskers
+photo.20.tags.24.coordinates: -1, -1
+photo.20.tags.294.coordinates: -1, -1
+photo.21: cwdc://ZAUZL2XADQB.jpg
+photo.21.author: minatomirai215
+photo.21.commitdate: 2026/12/16
+photo.21.link: ig://C8LY1Y7yUyM
+photo.21.tags: couple, home, paws, portrait, sample
+photo.21.tags.24.coordinates: -1, -1
+photo.21.tags.294.coordinates: -1, -1
+photo.22: cwdc://ZAUZL2XADQC.jpg
+photo.22.author: minatomirai215
+photo.22.commitdate: 2026/12/16
+photo.22.link: ig://C8LY1Y7yUyN
+photo.22.tags: couple, home, paws, portrait, sample, standing
+photo.22.tags.24.coordinates: -1, -1
+photo.22.tags.294.coordinates: -1, -1
+photo.23: cwdc://ZAUZL2XADQD.jpg
+photo.23.author: minatomirai215
+photo.23.commitdate: 2026/12/16
+photo.23.link: ig://C8LY1Y7yUyO
+photo.23.tags: close-up, couple, home, paws, portrait, standing
+photo.23.tags.24.coordinates: -1, -1
+photo.23.tags.294.coordinates: -1, -1
+photo.24: cwdc://ZAUZL2XADQE.jpg
+photo.24.author: minatomirai215
+photo.24.commitdate: 2026/12/16
+photo.24.link: ig://C8LY1Y7yUyP
+photo.24.tags: couple, paws, portrait, standing
+photo.24.tags.24.coordinates: -1, -1
+photo.24.tags.294.coordinates: -1, -1
+photo.25: cwdc://ZAUZL2XADQF.jpg
+photo.25.author: minatomirai215
+photo.25.commitdate: 2026/12/16
+photo.25.link: ig://C8LY1Y7yUyQ
+photo.25.tags: apple time, couple, paws, portrait
+photo.25.tags.24.coordinates: -1, -1
+photo.25.tags.294.coordinates: -1, -1
