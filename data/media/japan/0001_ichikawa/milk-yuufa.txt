@@ -2,108 +2,129 @@
 _id: media.1.milk-yuufa
 commitdate: 2019/10/24
 panda.tags: 6, 247
-photo.1: ig://B36B7EABNss/m
+photo.1: cwdc://W3xrXMgADQE.jpg
 photo.1.author: ssc6105
 photo.1.commitdate: 2019/10/23
-photo.1.link: https://www.instagram.com/ssc6105/
+photo.1.link: ig://B36B7EABNss
 photo.1.tags: mother's day, paws, tree
 photo.1.tags.6.coordinates: 145, 225
 photo.1.tags.247.coordinates: 140, 55
-photo.2: ig://B4N4EAmhwgO/m
+photo.2: cwdc://W4ZXpFtADQB.jpg
 photo.2.author: ssc6105
 photo.2.commitdate: 2019/10/31
-photo.2.link: https://www.instagram.com/ssc6105/
-photo.2.tags: mother's day, paws, tree
+photo.2.link: ig://B4N4EAmhwgO
+photo.2.tags: mother's day, paws, portrait, sample, tail, tree
 photo.2.tags.6.coordinates: 225, 65
 photo.2.tags.247.coordinates: 95, 145
-photo.3: ig://B4hWQzThh0H/m
+photo.3: cwdc://W5AUCrHADQA.jpg
 photo.3.author: ssc6105
 photo.3.commitdate: 2019/12/5
-photo.3.link: https://www.instagram.com/ssc6105/
+photo.3.link: ig://B4hWQzThh0H
 photo.3.tags: kiss, laying down, mother's day, tree
 photo.3.tags.6.coordinates: 150, 110
 photo.3.tags.247.coordinates: 175, 165
-photo.4: ig://B5SJ5xwhpWu/m
+photo.4: cwdc://W6h7UoBADQA.jpg
 photo.4.author: pink.b22
 photo.4.commitdate: 2019/11/26
-photo.4.link: https://www.instagram.com/pink.b22/
-photo.4.tags: door, mother's day
+photo.4.link: ig://B5SJ5xwhpWu
+photo.4.tags: door, mother's day, paws, peek, portrait
 photo.4.tags.6.coordinates: 120, 90
 photo.4.tags.247.coordinates: 190, 85
-photo.5: ig://B52ZQeghfrj/m
+photo.5: cwdc://W7qaCBhADQA.jpg
 photo.5.author: komabazoophoto
 photo.5.commitdate: 2020/2/13
-photo.5.link: https://www.instagram.com/komabazoophoto/
+photo.5.link: ig://B52ZQeghfrj
 photo.5.tags: keeper, mother's day, standing, tail
 photo.5.tags.6.coordinates: 135, 55
 photo.5.tags.247.coordinates: 185, 215
-photo.6: ig://B54_Gq6hj92/m
+photo.6: cwdc://W7vluaVADQA.jpg
 photo.6.author: alto0908
 photo.6.commitdate: 2020/2/13
-photo.6.link: https://www.instagram.com/alto0908/
+photo.6.link: ig://B54_Gq6hj92
 photo.6.tags: apple time, keeper, mother's day
 photo.6.tags.6.coordinates: 165, 155
 photo.6.tags.247.coordinates: 230, 135
-photo.7: ig://B6FoST8BGAU/m
+photo.7: cwdc://W8I4FsYADQB.jpg
 photo.7.author: pink.b22
 photo.7.commitdate: 2020/2/13
-photo.7.link: https://www.instagram.com/pink.b22/
-photo.7.tags: bamboo, door, kiss, mother's day
+photo.7.link: ig://B6FoST8BGAU
+photo.7.tags: bamboo, door, kiss, mother's day, portrait, sample
 photo.7.tags.6.coordinates: 190, 85
 photo.7.tags.247.coordinates: 105, 130
-photo.8: ig://B6N5nDQBI9a/m
+photo.8: cwdc://W8ZavLAADQA.jpg
 photo.8.author: ifumoto88
 photo.8.commitdate: 2020/2/13
-photo.8.link: https://www.instagram.com/ifumoto88/
+photo.8.link: ig://B6N5nDQBI9a
 photo.8.tags: grooming, mother's day
 photo.8.tags.6.coordinates: 215, 215
 photo.8.tags.247.coordinates: 155, 80
-photo.9: ig://B7gJU9ShIWR/m
+photo.9: cwdc://W-96K_FADQC.jpg
 photo.9.author: ifumoto88
 photo.9.commitdate: 2020/2/13
-photo.9.link: https://www.instagram.com/ifumoto88/
-photo.9.tags: mother's day, playing, smile
+photo.9.link: ig://B7gJU9ShIWR
+photo.9.tags: mother's day, paws, playing, portrait, sample, smile
 photo.9.tags.6.coordinates: 105, 75
 photo.9.tags.247.coordinates: 250, 235
-photo.10: ig://B7t4b2XBohP/m
-photo.10.author: run.swim.shingo
+photo.10: cwdc://W_ZYYxOADQA.jpg
+photo.10.author: run_swim_shingo
 photo.10.commitdate: 2020/1/27
-photo.10.link: https://www.instagram.com/run.swim.shingo/
-photo.10.tags: mother's day, paws, playing, tail
+photo.10.link: ig://B7t4b2XBohP
+photo.10.tags: blink, mother's day, paws, playing, tail
 photo.10.tags.6.coordinates: 205, 95
 photo.10.tags.247.coordinates: 100, 90
-photo.11: ig://B7-4NQZhgm1/m
+photo.11: cwdc://W_7X7lTADQB.jpg
 photo.11.author: ifumoto88
 photo.11.commitdate: 2020/2/13
-photo.11.link: https://www.instagram.com/ifumoto88/
-photo.11.tags: laying down, mother's day, playing, upside-down
+photo.11.link: ig://B7-4NQZhgm1
+photo.11.tags: laying, laying down, mother's day, paws, playing, upside-down
 photo.11.tags.6.coordinates: 130, 250
 photo.11.tags.247.coordinates: 235, 170
-photo.12: ig://B8JJ0m_BNkA/m
+photo.12: cwdc://XAH6vIEADQA.jpg
 photo.12.author: grskus_tk
-photo.12.commitdate: 2020/2/13
-photo.12.link: https://www.instagram.com/grskus_tk/
+photo.12.commitdate: 2026/12/18
+photo.12.link: ig://B8FJnByBr01
 photo.12.tags: laying down, mother's day, playing
-photo.12.tags.6.coordinates: 205, 95
-photo.12.tags.247.coordinates: 80, 230
-photo.13: ig://B8dh1hRhRLT/m
-photo.13.author: ssc6105
-photo.13.commitdate: 2020/3/19
-photo.13.link: https://www.instagram.com/ssc6105/
-photo.13.tags: mother's day, paws, playing
+photo.12.tags.6.coordinates: -1, -1
+photo.12.tags.247.coordinates: -1, -1
+photo.13: cwdc://XAP7KSeADQB.jpg
+photo.13.author: grskus_tk
+photo.13.commitdate: 2020/2/13
+photo.13.link: ig://B8JJ0m_BNkA
+photo.13.tags: laying down, mother's day, paws, playing
 photo.13.tags.6.coordinates: 205, 95
-photo.13.tags.247.coordinates: 210, 310
-photo.14: ig://B-WsE6ABAl0/m
+photo.13.tags.247.coordinates: 80, 230
+photo.14: cwdc://XA4rMHDADQC.jpg
 photo.14.author: ssc6105
-photo.14.commitdate: 2020/6/18
-photo.14.link: https://www.instagram.com/ssc6105/
-photo.14.tags: mother's day
-photo.14.tags.6.coordinates: 110, 115
-photo.14.tags.247.coordinates: 235, 165
-photo.15: ig://B_bA6h-no_N/m
-photo.15.author: alto0908
-photo.15.commitdate: 2020/6/10
-photo.15.link: https://www.instagram.com/alto0908/
-photo.15.tags: mother's day
-photo.15.tags.6.coordinates: 230, 125
-photo.15.tags.247.coordinates: 180, 75
+photo.14.commitdate: 2020/3/19
+photo.14.link: ig://B8dh1hRhRLT
+photo.14.tags: mother's day, paws, playing, smile
+photo.14.tags.6.coordinates: 205, 95
+photo.14.tags.247.coordinates: 210, 310
+photo.15: cwdc://XBh9xYUADQD.jpg
+photo.15.author: ssc6105
+photo.15.commitdate: 2026/12/18
+photo.15.link: ig://B8yLIJ6BJxk
+photo.15.tags: laying down, mother's day, paws, playing, tail
+photo.15.tags.6.coordinates: -1, -1
+photo.15.tags.247.coordinates: -1, -1
+photo.16: cwdc://XEq_q4gADQG.jpg
+photo.16.author: ssc6105
+photo.16.commitdate: 2020/6/18
+photo.16.link: ig://B-WsE6ABAl0
+photo.16.tags: mother's day, portrait, sample, whiskers
+photo.16.tags.6.coordinates: 110, 115
+photo.16.tags.247.coordinates: 235, 165
+photo.17: cwdc://XFo0dM6ADQF.jpg
+photo.17.author: ssc6105
+photo.17.commitdate: 2026/12/18
+photo.17.link: ig://B-1meENBHwC
+photo.17.tags: mother's day, paws, playing, whiskers
+photo.17.tags.6.coordinates: -1, -1
+photo.17.tags.247.coordinates: -1, -1
+photo.18: cwdc://XGzpWIdADQB.jpg
+photo.18.author: alto0908
+photo.18.commitdate: 2020/6/10
+photo.18.link: ig://B_bA6h-no_N
+photo.18.tags: mother's day, peek
+photo.18.tags.6.coordinates: 230, 125
+photo.18.tags.247.coordinates: 180, 75
