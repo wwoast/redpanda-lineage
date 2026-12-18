@@ -45,49 +45,49 @@ photo.6.tags: autumn, bridge, couple, portrait, sample, tree, whiskers
 photo.6.tags.24.coordinates: 265, 505
 photo.6.tags.294.coordinates: 470, 315
 photo.7: cwdc://W9LRBQzADQA.jpg
-photo.7.author: an92000
+photo.7.author: an920000
 photo.7.commitdate: 2020/1/20
 photo.7.link: ig://B6m0wGJhmYo
 photo.7.tags: apple time, couple, paws, portrait
 photo.7.tags.24.coordinates: 230, 100
 photo.7.tags.294.coordinates: 85, 130
 photo.8: cwdc://W9LRBQzADQB.jpg
-photo.8.author: an92000
+photo.8.author: an920000
 photo.8.commitdate: 2026/12/16
 photo.8.link: ig://B6m0wGJhmYp
 photo.8.tags: apple time, couple, paws, portrait
 photo.8.tags.24.coordinates: 400, 170
 photo.8.tags.294.coordinates: 200, 375
 photo.9: cwdc://W9LRBQzADQC.jpg
-photo.9.author: an92000
+photo.9.author: an920000
 photo.9.commitdate: 2026/12/16
 photo.9.link: ig://B6m0wGJhmYq
 photo.9.tags: apple time, couple, portrait
 photo.9.tags.24.coordinates: 545, 300
 photo.9.tags.294.coordinates: 340, 580
 photo.10: cwdc://W9xKXKhADQE.jpg
-photo.10.author: an92000
+photo.10.author: an920000
 photo.10.commitdate: 2020/1/11
 photo.10.link: ig://B65xbDAhQux
 photo.10.tags: couple, portrait, sample, whiskers
 photo.10.tags.24.coordinates: 170, 105
 photo.10.tags.294.coordinates: 135, 195
 photo.11: cwdc://W9xKXKhADQD.jpg
-photo.11.author: an92000
+photo.11.author: an920000
 photo.11.commitdate: 2026/12/16
 photo.11.link: ig://B65xbDAhQu-
 photo.11.tags: home, paws, portrait, sample, standing, techitechi, whiskers
 photo.11.tags.24.coordinates: 530, 355
 photo.11.tags.294.coordinates: 250, 300
 photo.12: cwdc://W9xKXKhADQF.jpg
-photo.12.author: an92000
+photo.12.author: an920000
 photo.12.commitdate: 2026/12/16
 photo.12.link: ig://B65xbDAhQuy
 photo.12.tags: couple, portrait, sample, whiskers
 photo.12.tags.24.coordinates: 605, 420
 photo.12.tags.294.coordinates: 220, 475
 photo.13: cwdc://W9xKXKhADQG.jpg
-photo.13.author: an92000
+photo.13.author: an920000
 photo.13.commitdate: 2026/12/16
 photo.13.link: ig://B65xbDAhQuz
 photo.13.tags: bamboo, couple, paws, portrait, sample, whiskers
@@ -108,7 +108,7 @@ photo.15.tags: bridge, couple, laying down, portrait, sample, smile, tail, tree
 photo.15.tags.24.coordinates: 200, 610
 photo.15.tags.294.coordinates: 935, 335
 photo.16: cwdc://XV8xoHWADQH.jpg
-photo.16.author: an92000
+photo.16.author: an920000
 photo.16.commitdate: 2020/11/10
 photo.16.link: ig://CG_lDhbBwuq
 photo.16.tags: autumn, bamboo, couple, home, portrait

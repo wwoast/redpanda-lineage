@@ -42,7 +42,7 @@ photo.5.commitdate: 2019/5/10
 photo.5.link: ig://Bw6B4GdlCEJ
 photo.5.tags: bamboo, portrait
 photo.6: cwdc://WuV182OADQK.jpg
-photo.6.author: an92000
+photo.6.author: an920000
 photo.6.commitdate: 2019/7/7
 photo.6.link: ig://BzMHN43Hfpu
 photo.6.tags: bamboo, home, sample, whiskers
@@ -227,7 +227,7 @@ photo.42.commitdate: 2019/10/8
 photo.42.link: ig://B3J_jtFhcdH
 photo.42.tags: bridge, mofumofu, portrait, sample, tail, whiskers
 photo.43: cwdc://W2gnOpdADQA.jpg
-photo.43.author: an92000
+photo.43.author: an920000
 photo.43.commitdate: 2019/10/15
 photo.43.link: ig://B3Rf2yeh_8E
 photo.43.tags: peek, portrait, tree
@@ -387,7 +387,7 @@ photo.74.commitdate: 2019/11/4
 photo.74.link: ig://B4cWKofBjiE
 photo.74.tags: autumn, portrait, sample, smile
 photo.75: cwdc://W5F6wDMADQB.jpg
-photo.75.author: an92000
+photo.75.author: an920000
 photo.75.commitdate: 2019/11/8
 photo.75.link: ig://B4kJnfWBeqg
 photo.75.tags: laying down, portrait, sleeping, tree
@@ -397,42 +397,42 @@ photo.76.commitdate: 2019/11/24
 photo.76.link: ig://B5K0cZAB-ya
 photo.76.tags: portrait, sample, smile, whiskers
 photo.77: cwdc://W7I4ElOADQC.jpg
-photo.77.author: an92000
+photo.77.author: an920000
 photo.77.commitdate: 2019/12/10
 photo.77.link: ig://B5loRwXBykE
 photo.77.tags: dig, peek, portrait, sample, whiskers
 photo.78: cwdc://W8TlIbqADQD.jpg
-photo.78.author: an92000
+photo.78.author: an920000
 photo.78.commitdate: 2019/12/29
 photo.78.link: ig://B6K-zrlBKpB
 photo.78.tags: bamboo, home, peek, portrait, sample
 photo.79: cwdc://W8UBwPaADQE.jpg
-photo.79.author: an92000
+photo.79.author: an920000
 photo.79.commitdate: 2019/12/29
 photo.79.link: ig://B6LNHldBQyC
 photo.79.tags: mofumofu, peek, portrait, sample, whiskers
 photo.80: cwdc://W8UBwPaADQF.jpg
-photo.80.author: an92000
+photo.80.author: an920000
 photo.80.commitdate: 2026/12/15
 photo.80.link: ig://B6LNHldBQyE
 photo.80.tags: bridge, paws, portrait
 photo.81: cwdc://W9LOffSADQG.jpg
-photo.81.author: an92000
+photo.81.author: an920000
 photo.81.commitdate: 2019/12/29
 photo.81.link: ig://B6mzfNZBIrQ
 photo.81.tags: mofumofu, peek, portrait, snow
 photo.82: cwdc://W-OvskVADQH.jpg
-photo.82.author: an92000
+photo.82.author: an920000
 photo.82.commitdate: 2020/1/14
 photo.82.link: ig://B7IkFv6hXhb
 photo.82.tags: peek, portrait, tree, whiskers
 photo.83: cwdc://W-PyglvADQI.jpg
-photo.83.author: an92000
+photo.83.author: an920000
 photo.83.commitdate: 2020/1/14
 photo.83.link: ig://B7JFfwnh554
 photo.83.tags: home, ice treat, portrait, sample, snow, techitechi
 photo.84: cwdc://W_pGzLaADQJ.jpg
-photo.84.author: an92000
+photo.84.author: an920000
 photo.84.commitdate: 2020/1/28
 photo.84.link: ig://B71vpDdBD5y
 photo.84.tags: bamboo, nose, paws, portrait, sample
@@ -562,17 +562,17 @@ photo.109.commitdate: 2026/12/15
 photo.109.link: ig://CFl2O2YBQiM
 photo.109.tags: itchy, portrait, sample, tree
 photo.110: cwdc://XTP9mDAADQL.jpg
-photo.110.author: an92000
+photo.110.author: an920000
 photo.110.commitdate: 2020/9/27
 photo.110.link: ig://CFpLCfQB0_X
 photo.110.tags: close-up, ear, mofumofu, portrait, sample, whiskers
 photo.111: cwdc://XTP9mDAADQM.jpg
-photo.111.author: an92000
+photo.111.author: an920000
 photo.111.commitdate: 2026/12/15
 photo.111.link: ig://CFpLCfQB0_Y
 photo.111.tags: ear, mofumofu, portrait, sample, whiskers
 photo.112: cwdc://XTiM49gADQN.jpg
-photo.112.author: an92000
+photo.112.author: an920000
 photo.112.commitdate: 2020/10/1
 photo.112.link: ig://CFySr8gB-Ga
 photo.112.tags: bridge, distance, paws, portrait, sample
@@ -587,7 +587,7 @@ photo.114.commitdate: 2026/12/15
 photo.114.link: ig://CGws4XXhLLC
 photo.114.tags: autumn, peek, portrait, sample, whiskers
 photo.115: cwdc://XV0kjaZADQO.jpg
-photo.115.author: an92000
+photo.115.author: an920000
 photo.115.commitdate: 2020/11/1
 photo.115.link: ig://CG7ehK8h3jp
 photo.115.tags: autumn, bridge, peek, sample, tail, tree
@@ -597,7 +597,7 @@ photo.116.commitdate: 2020/11/1
 photo.116.link: ig://CG7jVZqB9oO
 photo.116.tags: autumn, peek, sample, tail, tree
 photo.117: cwdc://XV5mCgiADQP.jpg
-photo.117.author: an92000
+photo.117.author: an920000
 photo.117.commitdate: 2020/12/30
 photo.117.link: ig://CG9_QuBB5FU
 photo.117.tags: autumn, laying down, mofumofu, portrait, sleeping, tail, tree
@@ -612,52 +612,52 @@ photo.119.commitdate: 2020/12/30
 photo.119.link: ig://CJbGYPNhdiv
 photo.119.tags: autumn, portrait, sample, whiskers
 photo.120: cwdc://Xd8JsjdADQQ.jpg
-photo.120.author: an92000
+photo.120.author: an920000
 photo.120.commitdate: 2021/3/7
 photo.120.link: ig://CK_RFvehHz4
 photo.120.tags: paws, portrait, sample, snow, whiskers
 photo.121: cwdc://XeBa_i9ADQA.jpg
-photo.121.author: an92000
+photo.121.author: an920000
 photo.121.commitdate: 2021/3/7
 photo.121.link: ig://CLB5vPOhs_J
 photo.121.tags: close-up, portrait, sample, snow, whiskers
 photo.122: cwdc://XeBa_i9ADQB.jpg
-photo.122.author: an92000
+photo.122.author: an920000
 photo.122.commitdate: 2026/12/15
 photo.122.link: ig://CLB5vPOhs_K
 photo.122.tags: paws, portrait, snow, whiskers
 photo.123: cwdc://XeBvqdnADQR.jpg
-photo.123.author: an92000
+photo.123.author: an920000
 photo.123.commitdate: 2021/3/7
 photo.123.link: ig://CLCEEsjhzph
 photo.123.tags: grooming, portrait, snow, tail, tree
 photo.124: cwdc://XeOFDZtADQS.jpg
-photo.124.author: an92000
+photo.124.author: an920000
 photo.124.commitdate: 2021/2/20
 photo.124.link: ig://CLIOxKmhZx_
 photo.124.tags: blink, peek, portrait, snow, tail, tree
 photo.125: cwdc://Xl3W172ADQT.jpg
-photo.125.author: an92000
+photo.125.author: an920000
 photo.125.commitdate: 2021/6/16
 photo.125.link: ig://CO83qbrBoTP
 photo.125.tags: laying down, paws, sleeping
 photo.126: cwdc://Xm1cnpmADQU.jpg
-photo.126.author: an92000
+photo.126.author: an920000
 photo.126.commitdate: 2021/6/29
 photo.126.link: ig://CPb6jSjBZdy
 photo.126.tags: laying down, paws, peek, portrait, sample, whiskers
 photo.127: cwdc://Xm1cnpmADQV.jpg
-photo.127.author: an92000
+photo.127.author: an920000
 photo.127.commitdate: 2026/12/15
 photo.127.link: ig://CPb6jSjBZdz
 photo.127.tags: laying down, portrait, sample, tail
 photo.128: cwdc://Xm1eDwVADQW.jpg
-photo.128.author: an92000
+photo.128.author: an920000
 photo.128.commitdate: 2021/6/29
 photo.128.link: ig://CPb7RV6hvlu
 photo.128.tags: mofumofu, portrait, sample, tail, tree
 photo.129: cwdc://Xm1eDwVADQX.jpg
-photo.129.author: an92000
+photo.129.author: an920000
 photo.129.commitdate: 2026/12/15
 photo.129.link: ig://CPb7RV6hvlv
 photo.129.tags: mofumofu, portrait, sample, tail, tree
