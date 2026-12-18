@@ -20,30 +20,40 @@ photo.1.author: redpandasingapore
 photo.1.commitdate: 2021/9/6
 photo.1.link: https://www.instagram.com/p/CP9WkuyB53x
 photo.1.tags: portrait, profile, sample, tree
-photo.2: ig://CQvdTpwB3VG/m
+photo.2: cwdc://XpciIYAADQB.jpg
 photo.2.author: redpandasingapore
 photo.2.commitdate: 2021/12/21
-photo.2.link: https://www.instagram.com/redpandasingapore/
-photo.2.tags: keeper, portrait, videolink, tail
-photo.3: ig://CT9hn-rBYbf/m
+photo.2.link: ig://CQvdTpwB3VG
+photo.2.tags: keeper, portrait, sample, tail, videolink
+photo.3: cwdc://Xv4qxB2ADQC.jpg
 photo.3.author: redpandasingapore
 photo.3.commitdate: 2021/12/21
-photo.3.link: https://www.instagram.com/redpandasingapore/
-photo.3.tags: laying down, paws, tail
+photo.3.link: ig://CT9hn-rBYbf
+photo.3.tags: bridge, laying down, paws, tail
 photo.4: ig://CW2mLIkh8KY/m
 photo.4.author: redpandasingapore
 photo.4.commitdate: 2021/12/21
 photo.4.link: https://www.instagram.com/redpandasingapore/
 photo.4.tags: paws, portrait, whiskers
-photo.5: ig://CXsamr0pCuo/m
+photo.5: cwdc://X3WcucJADQD.jpg
 photo.5.author: redpandasingapore
 photo.5.commitdate: 2022/1/4
-photo.5.link: https://www.instagram.com/redpandasingapore/
-photo.5.tags: apple time, paws, portrait, smile, tail
-photo.6: ig://CimcHZvp3V8/m
+photo.5.link: ig://CXsamr0pCuo
+photo.5.tags: apple time, paws, portrait, sample, smile, tail
+photo.6: cwdc://X3WcucJADQE.jpg
 photo.6.author: redpandasingapore
-photo.6.commitdate: 2022/9/18
-photo.6.link: https://www.instagram.com/redpandasingapore/
-photo.6.tags: portrait, sample, tree
+photo.6.commitdate: 2026/12/18
+photo.6.link: ig://CXsamr0pCup
+photo.6.tags: apple time, paws, portrait, sample, tail, whiskers
+photo.7: cwdc://X3WcucJADQF.jpg
+photo.7.author: redpandasingapore
+photo.7.commitdate: 2026/12/18
+photo.7.link: ig://CXsamr0pCur
+photo.7.tags: paws, portrait, sample, tree, whiskers
+photo.8: cwdc://YNKfv3_ADQA.jpg
+photo.8.author: redpandasingapore
+photo.8.commitdate: 2022/9/18
+photo.8.link: ig://CimcHZvp3V8
+photo.8.tags: portrait, sample, tree, whiskers
 species: 1
 zoo: 205
