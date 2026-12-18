@@ -16,326 +16,446 @@ language.order: ja, en
 litter: 368
 location.1: zoo.57, 2002/6/24
 location.2: zoo.21, 2007/3/23
-photo.1: ig://BPhp_-fDCXD/m
+photo.1: cwdc://VnA7hBeADQA.jpg
 photo.1.author: apple_jasmine33
 photo.1.commitdate: 2020/5/4
-photo.1.link: https://www.instagram.com/apple_jasmine33/
+photo.1.link: ig://BPhp_-fDCXD
 photo.1.tags: grooming, paws, portrait, tongue
-photo.2: ig://BR5P93plMxP/m
+photo.2: cwdc://VrwHczzADQT.jpg
 photo.2.author: yossi929
 photo.2.commitdate: 2020/5/17
-photo.2.link: https://www.instagram.com/yossi929/
-photo.2.tags: paws, tongue
-photo.3: ig://BTm95l4A3If/m
+photo.2.link: ig://BR5P93plMxP
+photo.2.tags: paws, sample, tongue
+photo.3: cwdc://VvLjUQQADQC.jpg
 photo.3.author: omutacityzoo
 photo.3.commitdate: 2018/9/2
-photo.3.link: https://www.instagram.com/omutacityzoo/
-photo.3.tags: lunch time, tongue
-photo.4: ig://BUJjv0ElyQb/m
+photo.3.link: ig://BTm95l4A3If
+photo.3.tags: apple time, dish, lunch time, sample, tongue
+photo.4: cwdc://VwQvAspADQc.jpg
 photo.4.author: yossi929
 photo.4.commitdate: 2020/5/17
-photo.4.link: https://www.instagram.com/yossi929/
-photo.4.tags: home, tongue
-photo.5: ig://BXU8llel9E4/m
+photo.4.link: ig://BUJjv0ElyQb
+photo.4.tags: home, sample, tongue
+photo.5: cwdc://V2ngsPdADQe.jpg
 photo.5.author: yossi929
 photo.5.commitdate: 2020/5/17
-photo.5.link: https://www.instagram.com/yossi929/
-photo.5.tags: home, laying down, paws, tongue
-photo.6: ig://BYnVzx2HAOE/m
+photo.5.link: ig://BXU8llel9E4
+photo.5.tags: home, laying down, paws, sample, tongue
+photo.6: cwdc://V5MTIoMADQf.jpg
 photo.6.author: yossi929
 photo.6.commitdate: 2020/5/17
-photo.6.link: https://www.instagram.com/yossi929/
-photo.6.tags: air tasting, tongue
-photo.7: ig://BYp3NlUFdnu/m
+photo.6.link: ig://BYnVzx2HAOE
+photo.6.tags: air tasting, mofumofu, sample, tongue
+photo.7: cwdc://V5RV8PIADQg.jpg
 photo.7.author: yossi929
 photo.7.commitdate: 2020/5/17
-photo.7.link: https://www.instagram.com/yossi929/
-photo.7.tags: portrait
-photo.8: ig://BYsmIRZhVwg/m
+photo.7.link: ig://BYp3NlUFdnu
+photo.7.tags: portrait, sample
+photo.8: cwdc://V5WzxnTADQB.jpg
 photo.8.author: miis_98
 photo.8.commitdate: 2020/4/1
-photo.8.link: https://www.instagram.com/miis_98/
-photo.8.tags: nose, portrait
-photo.9: ig://BZpCn2LnnmR/m
+photo.8.link: ig://BYsmIRZhVwg
+photo.8.tags: nose, portrait, sample
+photo.9: cwdc://V7Psww3ADQh.jpg
 photo.9.author: yossi929
 photo.9.commitdate: 2019/5/15
-photo.9.link: https://www.instagram.com/yossi929/
-photo.9.tags: home, tongue
-photo.10: ig://BZyFXHeHJ3-/m
+photo.9.link: ig://BZpCn2LnnmR
+photo.9.tags: home, laying down, sample, tongue
+photo.10: cwdc://V7hyPTcADQj.jpg
 photo.10.author: yossi929
 photo.10.commitdate: 2020/5/17
-photo.10.link: https://www.instagram.com/yossi929/
-photo.10.tags: grooming, home, laying down, paws, tongue
-photo.11: ig://Bc4PGh9nMCG/m
+photo.10.link: ig://BZyFXHeHJ3-
+photo.10.tags: grooming, home, laying down, paws, sample, tongue
+photo.11: cwdc://WBuFuIbADQF.jpg
 photo.11.author: yossi929
 photo.11.commitdate: 2019/5/15
-photo.11.link: https://www.instagram.com/yossi929/
-photo.11.tags: tongue
-photo.12: ig://BdbOrB5nAbV/m
+photo.11.link: ig://Bc4PGh9nMCG
+photo.11.tags: sample, tongue, whiskers
+photo.12: cwdc://WC0E3ITADQG.jpg
 photo.12.author: yossi929
 photo.12.commitdate: 2020/5/17
-photo.12.link: https://www.instagram.com/yossi929/
-photo.12.tags: close-up, paws, portrait
-photo.13: ig://BeEdK4vHH3Q/m
+photo.12.link: ig://BdbOrB5nAbV
+photo.12.tags: close-up, paws, portrait, sample
+photo.13: cwdc://WEGh21-ADQH.jpg
 photo.13.author: yossi929
 photo.13.commitdate: 2020/5/17
-photo.13.link: https://www.instagram.com/yossi929/
-photo.13.tags: paws, portrait, smile, tongue
-photo.14: ig://BfwolhnnkGD/m
+photo.13.link: ig://BeEdK4vHH3Q
+photo.13.tags: mofumofu, paws, portrait, sample, smile, tongue, whiskers
+photo.14: cwdc://WHe4sHvADQI.jpg
 photo.14.author: yossi929
 photo.14.commitdate: 2020/5/17
-photo.14.link: https://www.instagram.com/yossi929/
-photo.14.tags: apple time, lips, paws, portrait
-photo.15: ig://BjtDmqoF38y/m
+photo.14.link: ig://BfwolhnnkGD
+photo.14.tags: apple time, bite, lips, mofumofu, paws, portrait, sample
+photo.15: cwdc://WHe4sHvADQJ.jpg
 photo.15.author: yossi929
-photo.15.commitdate: 2018/7/22
-photo.15.link: https://www.instagram.com/yossi929/
-photo.15.tags: tongue
-photo.16: ig://BkX7H8IF9v-/m
-photo.16.author: yossi929
-photo.16.commitdate: 2018/7/22
-photo.16.link: https://www.instagram.com/yossi929/
-photo.16.tags: portrait, tongue
-photo.17: ig://Bkv6Kw1FsTu/m
-photo.17.author: _rifa_p
+photo.15.commitdate: 2026/12/18
+photo.15.link: ig://BfwolhnnkGE
+photo.15.tags: lips, mofumofu, portrait, sample
+photo.16: cwdc://WN-KuFxADQA.jpg
+photo.16.author: perie1027vivi
+photo.16.commitdate: 2026/12/18
+photo.16.link: ig://BjARmgolc1j
+photo.16.tags: home, laying down, portrait, sample, sleeping
+photo.17: cwdc://WPXuuZwADQL.jpg
+photo.17.author: yossi929
 photo.17.commitdate: 2018/7/22
-photo.17.link: https://www.instagram.com/_rifa_p/
-photo.17.tags: home, leeping, tongue
-photo.18: ig://BoAgYC4FaPT/m
-photo.18.author: re_ichimaru
-photo.18.commitdate: 2018/9/22
-photo.18.link: https://www.instagram.com/re_ichimaru/
-photo.18.tags: home, laying down, paws
-photo.19: ig://Boc4oLblt5U/m
-photo.19.author: _rifa_p
-photo.19.commitdate: 2018/10/2
-photo.19.link: https://www.instagram.com/_rifa_p/
-photo.19.tags: home, portrait, sleeping
-photo.20: ig://BqUyVTCl0f8/m
-photo.20.author: tokkoo0524
-photo.20.commitdate: 2018/11/18
-photo.20.link: https://www.instagram.com/tokkoo0524/
-photo.20.tags: laying down, paws, yawn
-photo.21: ig://BqYUdpilMvk/m
+photo.17.link: ig://BjtDmqoF38y
+photo.17.tags: sample, tongue
+photo.18: cwdc://WQtdw8wADQM.jpg
+photo.18.author: yossi929
+photo.18.commitdate: 2018/7/22
+photo.18.link: ig://BkX7H8IF9v-
+photo.18.tags: peek, portrait, sample, tongue
+photo.19: cwdc://WQtdw8wADQN.jpg
+photo.19.author: yossi929
+photo.19.commitdate: 2026/12/18
+photo.19.link: ig://BkX7H8IF9v_
+photo.19.tags: laying down, paws, portrait
+photo.20: cwdc://WQtdw8wADQO.jpg
+photo.20.author: yossi929
+photo.20.commitdate: 2026/12/18
+photo.20.link: ig://BkX7H8IF9wA
+photo.20.tags: home, portrait, sample, tongue
+photo.21: cwdc://WQtdw8wADQP.jpg
 photo.21.author: yossi929
-photo.21.commitdate: 2018/11/19
-photo.21.link: https://www.instagram.com/yossi929/
-photo.21.tags: home, portrait, tongue
-photo.22: ig://BrBhWkiFCXH/m
-photo.22.author: kipekaila
-photo.22.commitdate: 2018/12/6
-photo.22.link: https://www.instagram.com/kipekaila/
-photo.22.tags: air tasting, portrait, tongue
-photo.23: cwdc://WhXDn4sADQA.jpg
-photo.23.author: yossi929
-photo.23.commitdate: 2019/1/18
-photo.23.link: ig://BssuDaGFHht
-photo.23.tags: portrait, profile, sample, tongue
-photo.24: ig://Btxrm1HFkvI/m
-photo.24.author: yossi929
-photo.24.commitdate: 2020/5/17
-photo.24.link: https://www.instagram.com/yossi929/
-photo.24.tags: hammock, portrait, tongue
-photo.25: ig://BvmRQ1GlMJN/m
-photo.25.author: craig_craig_craig
-photo.25.commitdate: 2019/4/5
-photo.25.link: https://www.instagram.com/craig_craig_craig/
-photo.25.tags: home, portrait, smile, tongue
-photo.26: ig://BwTb5uTl9aX/m
-photo.26.author: miis_98
-photo.26.commitdate: 2019/4/17
-photo.26.link: https://www.instagram.com/miis_98/
-photo.26.tags: hammock, portrait, tongue
-photo.27: ig://Bw9hzail2Pg/m
+photo.21.commitdate: 2026/12/18
+photo.21.link: ig://BkX7H8IF9wB
+photo.21.tags: grooming, home, paws, portrait, sample, tongue
+photo.22: cwdc://WQtdw8wADQQ.jpg
+photo.22.author: yossi929
+photo.22.commitdate: 2026/12/18
+photo.22.link: ig://BkX7H8IF9wC
+photo.22.tags: home, laying down, paws, sleeping, tail
+photo.23: cwdc://WRdb2mKADQA.jpg
+photo.23.author: _rifa_p
+photo.23.commitdate: 2018/7/22
+photo.23.link: ig://Bkv6Kw1FsTu
+photo.23.tags: home, laying down, leeping, paws, sleeping, tongue
+photo.24: cwdc://WX-oRKQADQA.jpg
+photo.24.author: re_ichimaru
+photo.24.commitdate: 2018/9/22
+photo.24.link: ig://BoAgYC4FaPT
+photo.24.tags: home, laying down, paws, peek
+photo.25: cwdc://WY3YxbXADQB.jpg
+photo.25.author: _rifa_p
+photo.25.commitdate: 2018/10/2
+photo.25.link: ig://Boc4oLblt5U
+photo.25.tags: home, laying down, portrait, sample, sleeping
+photo.26: cwdc://WcnMLqlADQA.jpg
+photo.26.author: tokkoo0524
+photo.26.commitdate: 2018/11/18
+photo.26.link: ig://BqUyVTCl0f8
+photo.26.tags: home, laying down, paws, yawn
+photo.27: cwdc://WcuQcXlADQR.jpg
 photo.27.author: yossi929
-photo.27.commitdate: 2020/5/17
-photo.27.link: https://www.instagram.com/yossi929/
-photo.27.tags: peek, portrait, tree
-photo.28: ig://BzGIAscBOUn/m
-photo.28.author: panda.daisuki
-photo.28.commitdate: 2019/6/28
-photo.28.link: https://www.instagram.com/panda.daisuki/
-photo.28.tags: nose, portrait
-photo.29: ig://BzT-VMlB_fX/m
-photo.29.author: yossi929
-photo.29.commitdate: 2020/5/17
-photo.29.link: https://www.instagram.com/yossi929/
-photo.29.tags: portrait, smile, tongue
-photo.30: ig://B0pIYFrBUct/m
+photo.27.commitdate: 2018/11/19
+photo.27.link: ig://BqYUdpilMvk
+photo.27.tags: home, peek, portrait, sample, tongue, whiskers
+photo.28: cwdc://WcuQcXlADQS.jpg
+photo.28.author: yossi929
+photo.28.commitdate: 2026/12/18
+photo.28.link: ig://BqYUdpilMvl
+photo.28.tags: mofumofu, portrait, sample, smile, tongue, whiskers
+photo.29: cwdc://WeAqONkADQA.jpg
+photo.29.author: kipekaila
+photo.29.commitdate: 2018/12/6
+photo.29.link: ig://BrBhWkiFCXH
+photo.29.tags: air tasting, portrait, sample, tongue
+photo.30: cwdc://WhXDn4sADQA.jpg
 photo.30.author: yossi929
-photo.30.commitdate: 2019/8/2
-photo.30.link: https://www.instagram.com/yossi929/
-photo.30.tags: portrait, smile, tongue
-photo.31: ig://B2XsqzmB3Al/m
+photo.30.commitdate: 2019/1/18
+photo.30.link: ig://BssuDaGFHht
+photo.30.tags: portrait, profile, sample, tongue
+photo.31: cwdc://WhXDn4sADQU.jpg
 photo.31.author: yossi929
-photo.31.commitdate: 2019/9/13
-photo.31.link: https://www.instagram.com/yossi929/
-photo.31.tags: air tasting, smile, tongue
-photo.32: ig://B2rJa8KBc8F/m
-photo.32.author: ifumoto88
-photo.32.commitdate: 2019/9/26
-photo.32.link: https://www.instagram.com/ifumoto88/
-photo.32.tags: grooming, paws, portrait, tongue, wink
-photo.33: ig://B3I-Oewhek9/m
+photo.31.commitdate: 2026/12/18
+photo.31.link: ig://BssuDaGFHh1
+photo.31.tags: portrait, sample, tongue, whiskers
+photo.32: cwdc://WhXDn4sADQV.jpg
+photo.32.author: yossi929
+photo.32.commitdate: 2026/12/18
+photo.32.link: ig://BssuDaGFHhu
+photo.32.tags: peek, portrait, sample
+photo.33: cwdc://WhXDn4sADQW.jpg
 photo.33.author: yossi929
-photo.33.commitdate: 2019/10/6
-photo.33.link: https://www.instagram.com/yossi929/
-photo.33.tags: portrait, smile
-photo.34: ig://B3UVAgKh103/m
-photo.34.author: panda.daisuki
-photo.34.commitdate: 2019/10/15
-photo.34.link: https://www.instagram.com/panda.daisuki/
-photo.34.tags: paws, portrait, tongue
-photo.35: ig://B7HasipBoUE/m
+photo.33.commitdate: 2026/12/18
+photo.33.link: ig://BssuDaGFHhv
+photo.33.tags: paws, portrait, sample, whiskers
+photo.34: cwdc://WhXDn4sADQX.jpg
+photo.34.author: yossi929
+photo.34.commitdate: 2026/12/18
+photo.34.link: ig://BssuDaGFHhw
+photo.34.tags: portrait, sample, smile, tongue
+photo.35: cwdc://WhXDn4sADQY.jpg
 photo.35.author: yossi929
-photo.35.commitdate: 2020/1/14
-photo.35.link: https://www.instagram.com/yossi929/
-photo.35.tags: mofumofu, tongue
-photo.36: ig://B7ZaTQWBSSm/m
+photo.35.commitdate: 2026/12/18
+photo.35.link: ig://BssuDaGFHhx
+photo.35.tags: paws, portrait
+photo.36: cwdc://WhXDn4sADQZ.jpg
 photo.36.author: yossi929
-photo.36.commitdate: 2020/1/19
-photo.36.link: https://www.instagram.com/yossi929/
+photo.36.commitdate: 2026/12/18
+photo.36.link: ig://BssuDaGFHhy
 photo.36.tags: hammock, portrait
-photo.37: ig://B75BeMHndYh/m
-photo.37.author: omutacityzoo
-photo.37.commitdate: 2020/4/26
-photo.37.link: https://www.instagram.com/omutacityzoo/
-photo.37.tags: laying down, paws, portrait, smile, tongue, yawn
-photo.38: ig://B95T0iHHONQ/m
-photo.38.author: omutacityzoo
-photo.38.commitdate: 2020/4/26
-photo.38.link: https://www.instagram.com/omutacityzoo/
-photo.38.tags: close-up, paws, portrait, whiskers
-photo.39: ig://B-iT5F9B9-E/m
-photo.39.author: yossi929
-photo.39.commitdate: 2020/4/6
-photo.39.link: https://www.instagram.com/yossi929/
-photo.39.tags: paws, portrait, smile, tongue
-photo.40: ig://CAooak7nlyR/m
-photo.40.author: yossi929
-photo.40.commitdate: 2020/6/6
-photo.40.link: https://www.instagram.com/yossi929/
-photo.40.tags: portrait, smile, tongue
-photo.41: ig://CBF9EcFBWA9/m
-photo.41.author: yossi929
-photo.41.commitdate: 2020/6/20
-photo.41.link: https://www.instagram.com/yossi929/
-photo.41.tags: mofumofu, portrait, smile
-photo.42: ig://CBW0fGVhHFs/m
-photo.42.author: yossi929
-photo.42.commitdate: 2020/6/20
-photo.42.link: https://www.instagram.com/yossi929/
-photo.42.tags: portrait
-photo.43: ig://CBbyLlGhHrp/m
-photo.43.author: _rifa_p
-photo.43.commitdate: 2020/7/24
-photo.43.link: https://www.instagram.com/_rifa_p/
-photo.43.tags: home, laying down, paws, smile, tail
-photo.44: ig://CByzEuLB91X/m
-photo.44.author: yossi929
-photo.44.commitdate: 2020/7/24
-photo.44.link: https://www.instagram.com/yossi929/
-photo.44.tags: portrait, smile, tongue
-photo.45: ig://CB0WZc_hSbH/m
-photo.45.author: panda.daisuki
-photo.45.commitdate: 2020/7/24
-photo.45.link: https://www.instagram.com/panda.daisuki/
-photo.45.tags: portrait, smile, tongue, whiskers
-photo.46: ig://CB4DXqGhFsW/m
-photo.46.author: omutacityzoo
-photo.46.commitdate: 2020/9/10
-photo.46.link: https://www.instagram.com/omutacityzoo/
-photo.46.tags: home, portrait, tongue
-photo.47: ig://CCOEn8TBsy1/m
+photo.37: cwdc://WhXDn4sADQa.jpg
+photo.37.author: yossi929
+photo.37.commitdate: 2026/12/18
+photo.37.link: ig://BssuDaGFHhz
+photo.37.tags: home, portrait, sample, tongue
+photo.38: cwdc://Wjg-uuuADQb.jpg
+photo.38.author: yossi929
+photo.38.commitdate: 2020/5/17
+photo.38.link: ig://Btxrm1HFkvI
+photo.38.tags: hammock, portrait, sample, tongue
+photo.39: cwdc://WnKKCutADQC.jpg
+photo.39.author: craig_craig_craig
+photo.39.commitdate: 2019/4/5
+photo.39.link: ig://BvmRQ1GlMJN
+photo.39.tags: home, paws, portrait, sample, smile, tongue
+photo.40: cwdc://WnKKCutADQD.jpg
+photo.40.author: craig_craig_craig
+photo.40.commitdate: 2026/12/18
+photo.40.link: ig://BvmRQ1GlMJO
+photo.40.tags: home, paws, portrait, sample, smile
+photo.41: cwdc://WnKKCutADQE.jpg
+photo.41.author: craig_craig_craig
+photo.41.commitdate: 2026/12/18
+photo.41.link: ig://BvmRQ1GlMJP
+photo.41.tags: home, paws, portrait, sample, smile, tongue
+photo.42: cwdc://WokfUhHADQA.jpg
+photo.42.author: miis_98
+photo.42.commitdate: 2019/4/17
+photo.42.link: ig://BwTb5uTl9aX
+photo.42.tags: hammock, paws, portrait, sample, tongue, whiskers
+photo.43: cwdc://Wp4rH5lADQd.jpg
+photo.43.author: yossi929
+photo.43.commitdate: 2020/5/17
+photo.43.link: ig://Bw9hzail2Pg
+photo.43.tags: peek, portrait, sample, tree
+photo.44: cwdc://WuJ3idYADQA.jpg
+photo.44.author: panda.daisuki
+photo.44.commitdate: 2019/6/28
+photo.44.link: ig://BzGIAscBOUn
+photo.44.tags: nose, portrait, sample
+photo.45: cwdc://WulkLdqADQi.jpg
+photo.45.author: yossi929
+photo.45.commitdate: 2020/5/17
+photo.45.link: ig://BzT-VMlB_fX
+photo.45.tags: close-up, portrait, sample, smile, tongue, whiskers
+photo.46: cwdc://WxP4RP2ADQA.jpg
+photo.46.author: yossi929
+photo.46.commitdate: 2019/8/2
+photo.46.link: ig://B0pIYFrBUct
+photo.46.tags: portrait, sample, smile, tongue
+photo.47: cwdc://W0tA2rsADQB.jpg
 photo.47.author: yossi929
-photo.47.commitdate: 2020/7/24
-photo.47.link: https://www.instagram.com/yossi929/
-photo.47.tags: grooming, paws, portrait
-photo.48: ig://CD92qh1hk3P/m
-photo.48.author: craig_craig_craig
-photo.48.commitdate: 2020/10/26
-photo.48.link: https://www.instagram.com/craig_craig_craig/
-photo.48.tags: mofumofu
-photo.49: ig://CGldyxph2BZ/m
+photo.47.commitdate: 2019/9/13
+photo.47.link: ig://B2XsqzmB3Al
+photo.47.tags: air tasting, mofumofu, sample, smile, tongue
+photo.48: cwdc://W1T6W80ADQA.jpg
+photo.48.author: ifumoto88
+photo.48.commitdate: 2019/9/26
+photo.48.link: ig://B2rJa8KBc8F
+photo.48.tags: grooming, paws, portrait, sample, tongue, wink
+photo.49: cwdc://W2Pj-CBADQC.jpg
 photo.49.author: yossi929
-photo.49.commitdate: 2020/10/26
-photo.49.link: https://www.instagram.com/yossi929/
-photo.49.tags: mofumofu, paws, portrait
-photo.50: ig://CG9e7O0hzAm/m
-photo.50.author: omutacityzoo
-photo.50.commitdate: 2020/11/20
-photo.50.link: https://www.instagram.com/omutacityzoo/
-photo.50.tags: home, paws, smile, tongue
-photo.51: ig://CKWJbGsBtsR/m
-photo.51.author: yossi929
-photo.51.commitdate: 2021/3/7
-photo.51.link: https://www.instagram.com/yossi929/
-photo.51.tags: close-up, mofumofu
-photo.52: ig://CN93gWthOOu/m
+photo.49.commitdate: 2019/10/6
+photo.49.link: ig://B3I-Oewhek9
+photo.49.tags: close-up, mofumofu, portrait, sample, smile, tongue
+photo.50: cwdc://W2mRiE1ADQA.jpg
+photo.50.author: panda.daisuki
+photo.50.commitdate: 2019/10/15
+photo.50.link: ig://B3UVAgKh103
+photo.50.tags: paws, portrait, sample, tongue, whiskers
+photo.51: cwdc://W2mRiE1ADQB.jpg
+photo.51.author: panda.daisuki
+photo.51.commitdate: 2026/12/18
+photo.51.link: ig://B3UVAgKh104
+photo.51.tags: mofumofu, peek, portrait, sample, tongue, whiskers
+photo.52: cwdc://W-Mc6JyADQD.jpg
 photo.52.author: yossi929
-photo.52.commitdate: 2021/5/3
-photo.52.link: https://www.instagram.com/yossi929/
-photo.52.tags: close-up, paws, portrait, white face
-photo.53: ig://CPB9Z80B-Lq/m
+photo.52.commitdate: 2020/1/14
+photo.52.link: ig://B7HasipBoUE
+photo.52.tags: mofumofu, sample, tongue
+photo.53: cwdc://W-wcHlMADQE.jpg
 photo.53.author: yossi929
-photo.53.commitdate: 2021/6/16
-photo.53.link: https://www.instagram.com/yossi929/
-photo.53.tags: laying down, paws, portrait
-photo.54: ig://CPb9IWlBtEb/m
+photo.53.commitdate: 2020/1/19
+photo.53.link: ig://B7ZaTQWBSSm
+photo.53.tags: hammock, peek, portrait, sample
+photo.54: cwdc://W_vqdcvADQA.jpg
 photo.54.author: omutacityzoo
-photo.54.commitdate: 2021/6/29
-photo.54.link: https://www.instagram.com/omutacityzoo/
-photo.54.tags: home, portrait, tail, videolink
-photo.55: ig://CQTq_K_BRtq/m
-photo.55.author: yossi929
-photo.55.commitdate: 2021/6/23
-photo.55.link: https://www.instagram.com/yossi929/
-photo.55.tags: mofumofu, peek, smile
-photo.56: ig://CQepsavBHlq/m
+photo.54.commitdate: 2020/4/26
+photo.54.link: ig://B75BeMHndYh
+photo.54.tags: close-up, laying down, paws, portrait, sample, smile, tongue, yawn
+photo.55: cwdc://XDwPKIuADQB.jpg
+photo.55.author: omutacityzoo
+photo.55.commitdate: 2020/4/26
+photo.55.link: ig://B95T0iHHONQ
+photo.55.tags: close-up, paws, portrait, whiskers
+photo.56: cwdc://XFCPTQaADQK.jpg
 photo.56.author: yossi929
-photo.56.commitdate: 2021/7/26
-photo.56.link: https://www.instagram.com/yossi929/
-photo.56.tags: smile, tongue
-photo.57: ig://CVENr3YP-3U/m
+photo.56.commitdate: 2020/4/6
+photo.56.link: ig://B-iT5F9B9-E
+photo.56.tags: paws, portrait, sample, smile, tongue
+photo.57: cwdc://XJO4WOXADQk.jpg
 photo.57.author: yossi929
-photo.57.commitdate: 2021/10/17
-photo.57.link: https://www.instagram.com/yossi929/
-photo.57.tags: close-up, mofumofu, tongue, whiskers
-photo.58: ig://CVptRzvpgIr/m
+photo.57.commitdate: 2020/6/6
+photo.57.link: ig://CAooak7nlyR
+photo.57.tags: close-up, mofumofu, portrait, sample, smile, tongue
+photo.58: cwdc://XKJhp8qADQm.jpg
 photo.58.author: yossi929
-photo.58.commitdate: 2021/11/7
-photo.58.link: https://www.instagram.com/yossi929/
-photo.58.tags: paws, portrait, smile
-photo.59: ig://CYhvQByP4gd/m
+photo.58.commitdate: 2020/6/20
+photo.58.link: ig://CBF9EcFBWA9
+photo.58.tags: mofumofu, portrait, sample, smile
+photo.59: cwdc://XKrQfRLADQn.jpg
 photo.59.author: yossi929
-photo.59.commitdate: 2022/1/30
-photo.59.link: https://www.instagram.com/yossi929/
-photo.59.tags: close-up, mofumofu, smile, whiskers
-photo.60: ig://Cb_5cmTv4_y/m
-photo.60.author: yossi929
-photo.60.commitdate: 2022/4/13
-photo.60.link: https://www.instagram.com/yossi929/
-photo.60.tags: mofumofu, portrait, sample, whiskers
-photo.61: ig://CcAsy2UPhCp/m
-photo.61.author: apple_jasmine33
-photo.61.commitdate: 2022/4/13
-photo.61.link: https://www.instagram.com/apple_jasmine33/
-photo.61.tags: dish, lunch time, smile
-photo.62: ig://CcDFdI5v-AA/m
-photo.62.author: daniele.tokyo
-photo.62.commitdate: 2022/4/13
-photo.62.link: https://www.instagram.com/daniele.tokyo/
-photo.62.tags: grooming, home, paws, sample, smile, tail
-photo.63: ig://Cd6rVrjPt-K/m
-photo.63.author: yossi929
-photo.63.commitdate: 2022/6/29
-photo.63.link: https://www.instagram.com/yossi929/
-photo.63.tags: close-up, paws, portrait, whiskers
-photo.64: ig://CqrDsq4Behe/m
-photo.64.author: yossi929
-photo.64.commitdate: 2023/5/16
-photo.64.link: https://www.instagram.com/yossi929/
-photo.64.tags: peek, portrait, sample
+photo.59.commitdate: 2020/6/20
+photo.59.link: ig://CBW0fGVhHFs
+photo.59.tags: lips, peek, portrait, sample
+photo.60: cwdc://XK1L4OtADQC.jpg
+photo.60.author: _rifa_p
+photo.60.commitdate: 2020/7/24
+photo.60.link: ig://CBbyLlGhHrp
+photo.60.tags: home, laying down, paws, sample, smile, tail
+photo.61: cwdc://XLjNqg2ADQo.jpg
+photo.61.author: yossi929
+photo.61.commitdate: 2020/7/24
+photo.61.link: ig://CByzEuLB91X
+photo.61.tags: portrait, sample, smile, tongue
+photo.62: cwdc://XLmUT-fADQF.jpg
+photo.62.author: panda.daisuki
+photo.62.commitdate: 2020/7/24
+photo.62.link: ig://CB0WZc_hSbH
+photo.62.tags: portrait, sample, smile, tongue, whiskers
+photo.63: cwdc://XLmUT-fADQG.jpg
+photo.63.author: panda.daisuki
+photo.63.commitdate: 2026/12/18
+photo.63.link: ig://CB0WZc_hSbI
+photo.63.tags: paws, portrait, sample, tongue, whiskers
+photo.64: cwdc://XLtuQYtADQD.jpg
+photo.64.author: omutacityzoo
+photo.64.commitdate: 2020/9/10
+photo.64.link: ig://CB4DXqGhFsW
+photo.64.tags: home, portrait, sample, tongue
+photo.65: cwdc://XMZww9GADQp.jpg
+photo.65.author: yossi929
+photo.65.commitdate: 2020/7/24
+photo.65.link: ig://CCOEn8TBsy1
+photo.65.tags: grooming, paws, portrait, sample
+photo.66: cwdc://XP5U2ILADQH.jpg
+photo.66.author: craig_craig_craig
+photo.66.commitdate: 2020/10/26
+photo.66.link: ig://CD92qh1hk3P
+photo.66.tags: mofumofu, peek, portrait
+photo.67: cwdc://XVIjGnzADQr.jpg
+photo.67.author: yossi929
+photo.67.commitdate: 2020/10/26
+photo.67.link: ig://CGldyxph2BZ
+photo.67.tags: mofumofu, paws, portrait, sample
+photo.68: cwdc://XV4lXiJADQE.jpg
+photo.68.author: omutacityzoo
+photo.68.commitdate: 2020/11/20
+photo.68.link: ig://CG9e7O0hzAm
+photo.68.tags: home, paws, sample, smile, tongue
+photo.69: cwdc://Xcp6XR4ADQs.jpg
+photo.69.author: yossi929
+photo.69.commitdate: 2021/3/7
+photo.69.link: ig://CKWJbGsBtsR
+photo.69.tags: close-up, mofumofu, peek, sample
+photo.70: cwdc://Xj5Whx7ADQt.jpg
+photo.70.author: yossi929
+photo.70.commitdate: 2021/5/3
+photo.70.link: ig://CN93gWthOOu
+photo.70.tags: close-up, paws, portrait, sample, white face
+photo.71: cwdc://XmBiU-IADQu.jpg
+photo.71.author: yossi929
+photo.71.commitdate: 2021/6/16
+photo.71.link: ig://CPB9Z80B-Lq
+photo.71.tags: laying down, paws, portrait, sample
+photo.72: cwdc://Xm1hxxqADQF.jpg
+photo.72.author: omutacityzoo
+photo.72.commitdate: 2021/6/29
+photo.72.link: ig://CPb9IWlBtEb
+photo.72.tags: home, paws, portrait, sample, smile, tail, videolink
+photo.73: cwdc://Xok9faeADQx.jpg
+photo.73.author: yossi929
+photo.73.commitdate: 2021/6/23
+photo.73.link: ig://CQTq_K_BRtq
+photo.73.tags: mofumofu, peek, sample, smile
+photo.74: cwdc://Xo6655-ADQv.jpg
+photo.74.author: yossi929
+photo.74.commitdate: 2021/7/26
+photo.74.link: ig://CQepsavBHlq
+photo.74.tags: sample, smile, tongue
+photo.75: cwdc://XyGC4zQADQy.jpg
+photo.75.author: yossi929
+photo.75.commitdate: 2021/10/17
+photo.75.link: ig://CVENr3YP-3U
+photo.75.tags: close-up, mofumofu, sample, tongue, whiskers
+photo.76: cwdc://XzRCEr_ADQz.jpg
+photo.76.author: yossi929
+photo.76.commitdate: 2021/11/7
+photo.76.link: ig://CVptRzvpgIr
+photo.76.tags: paws, portrait, sample, smile
+photo.77: cwdc://X5BGBIEADQ0.jpg
+photo.77.author: yossi929
+photo.77.commitdate: 2022/1/30
+photo.77.link: ig://CYhvQByP4gd
+photo.77.tags: close-up, mofumofu, sample, smile, whiskers
+photo.78: cwdc://X_9aaRHADQl.webp
+photo.78.author: yossi929
+photo.78.commitdate: 2022/4/13
+photo.78.link: ig://Cb_5cmTv4_y
+photo.78.tags: mofumofu, portrait, sample, whiskers
+photo.79: cwdc://X__BGxIADQB.jpg
+photo.79.author: apple_jasmine33
+photo.79.commitdate: 2022/4/13
+photo.79.link: ig://CcAsy2UPhCp
+photo.79.tags: dish, lunch time, sample, smile
+photo.80: cwdc://X__BGxIADQC.jpg
+photo.80.author: apple_jasmine33
+photo.80.commitdate: 2026/12/18
+photo.80.link: ig://CcAsy2UPhCq
+photo.80.tags: laying down, tail
+photo.81: cwdc://X__BGxIADQD.jpg
+photo.81.author: apple_jasmine33
+photo.81.commitdate: 2026/12/18
+photo.81.link: ig://CcAsy2UPhCr
+photo.81.tags: grooming, paws, tongue
+photo.82: cwdc://YADybWTADQA.jpg
+photo.82.author: daniele.tokyo
+photo.82.commitdate: 2022/4/13
+photo.82.link: ig://CcDFdI5v-AA
+photo.82.tags: grooming, home, paws, sample, smile, tail
+photo.83: cwdc://YADybWTADQB.jpg
+photo.83.author: daniele.tokyo
+photo.83.commitdate: 2026/12/18
+photo.83.link: ig://CcDFdI5v-AB
+photo.83.tags: grooming, paws, sample, tongue, whiskers
+photo.84: cwdc://YADybWTADQC.jpg
+photo.84.author: daniele.tokyo
+photo.84.commitdate: 2026/12/18
+photo.84.link: ig://CcDFdI5v-AC
+photo.84.tags: grooming, paws, sample, tongue
+photo.85: cwdc://YADybWTADQD.jpg
+photo.85.author: daniele.tokyo
+photo.85.commitdate: 2026/12/18
+photo.85.link: ig://CcDFdI5v-AD
+photo.85.tags: mofumofu, sample, whiskers
+photo.86: cwdc://YADybWTADQE.jpg
+photo.86.author: daniele.tokyo
+photo.86.commitdate: 2026/12/18
+photo.86.link: ig://CcDFdI5v-AE
+photo.86.tags: paws, peek
+photo.87: cwdc://YDy-MbmADQq.webp
+photo.87.author: yossi929
+photo.87.commitdate: 2022/6/29
+photo.87.link: ig://Cd6rVrjPt-K
+photo.87.tags: close-up, paws, portrait, sample, whiskers
+photo.88: cwdc://YdTu6aQADQw.webp
+photo.88.author: yossi929
+photo.88.commitdate: 2023/5/16
+photo.88.link: ig://CqrDsq4Behe
+photo.88.tags: peek, portrait, sample
 species: 2
 studbook.id: 0264
 zoo: 21
