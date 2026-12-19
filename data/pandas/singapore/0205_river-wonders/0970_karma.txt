@@ -4,6 +4,7 @@ birthday: 2012/12/20
 birthplace: zoo.201
 children: unknown
 commitdate: 2019/8/16
+death: 2026/12/7
 en.name: Karma
 en.nicknames: none
 en.othernames: none
@@ -51,4 +52,5 @@ photo.7.commitdate: 2022/9/18
 photo.7.link: ig://CimcHZvp3V8
 photo.7.tags: portrait, sample, tree, whiskers
 species: 1
+uncertainty: died the week of 12/7/2026
 zoo: 205
