@@ -213,25 +213,90 @@ photo.40.author: fetorus_mami
 photo.40.commitdate: 2026/12/8
 photo.40.link: ig://CvFd4qxvzaZ
 photo.40.tags: peek, sample
-photo.41: cwdc://ZtzpmWnADQN.webp
+photo.41: cwdc://Y7U6qc2ADQA.webp
 photo.41.author: fetorus_mami
-photo.41.commitdate: 2026/12/8
-photo.41.link: ig://DS7BCpDkzWK
-photo.41.tags: peek, sample
-photo.42: cwdc://aJZYxsoADQA.jpg
-photo.42.author: wumpwoast
-photo.42.commitdate: 2026/12/11
-photo.42.link: ig://Dgt4oUEES2l
-photo.42.tags: bamboo, portrait, sample, whiskers
-photo.43: cwdc://aJZYxsoADQB.jpg
-photo.43.author: wumpwoast
-photo.43.commitdate: 2026/12/11
-photo.43.link: ig://Dgt4oUEES2m
-photo.43.tags: bamboo, mofumofu, peek, portrait, sample
-photo.44: cwdc://aJZYxsoADQC.jpg
-photo.44.author: wumpwoast
-photo.44.commitdate: 2026/12/11
-photo.44.link: ig://Dgt4oUEES2n
-photo.44.tags: peek, portrait, sample, whiskers
+photo.41.commitdate: 2026/12/18
+photo.41.link: ig://C5rpksLPyZR
+photo.41.tags: climb, tail
+photo.42: cwdc://Y7U6qc2ADQB.webp
+photo.42.author: fetorus_mami
+photo.42.commitdate: 2026/12/18
+photo.42.link: ig://C5rpksLPyZT
+photo.42.tags: apple time, bite, keeper, paws, sample
+photo.43: cwdc://Y7U6qc2ADQC.webp
+photo.43.author: fetorus_mami
+photo.43.commitdate: 2026/12/18
+photo.43.link: ig://C5rpksLPyZU
+photo.43.tags: sample, whiskers
+photo.44: cwdc://Y7U6qc2ADQD.webp
+photo.44.author: fetorus_mami
+photo.44.commitdate: 2026/12/18
+photo.44.link: ig://C5rpksLPyZV
+photo.44.tags: peek, sample
+photo.45: cwdc://Y7U76OwADQE.webp
+photo.45.author: fetorus_mami
+photo.45.commitdate: 2026/12/18
+photo.45.link: ig://C5rqMlIPfG1
+photo.45.tags: apple time, bite, close-up, keeper, portrait, sample, whiskers
+photo.46: cwdc://Y7U76OwADQF.webp
+photo.46.author: fetorus_mami
+photo.46.commitdate: 2026/12/18
+photo.46.link: ig://C5rqMlIPfGv
+photo.46.tags: apple time, keeper, portrait, sample, whiskers
+photo.47: cwdc://Y7U76OwADQG.webp
+photo.47.author: fetorus_mami
+photo.47.commitdate: 2026/12/18
+photo.47.link: ig://C5rqMlIPfGw
+photo.47.tags: apple time, keeper, portrait, sample, whiskers
+photo.48: cwdc://Y7U76OwADQH.webp
+photo.48.author: fetorus_mami
+photo.48.commitdate: 2026/12/18
+photo.48.link: ig://C5rqMlIPfGx
+photo.48.tags: apple time, bite, keeper, portrait, sample, whiskers
+photo.49: cwdc://Y7U76OwADQI.webp
+photo.49.author: fetorus_mami
+photo.49.commitdate: 2026/12/18
+photo.49.link: ig://C5rqMlIPfGy
+photo.49.tags: apple time, bite, close-up, keeper, portrait, sample, whiskers
+photo.50: cwdc://Y7U76OwADQJ.webp
+photo.50.author: fetorus_mami
+photo.50.commitdate: 2026/12/18
+photo.50.link: ig://C5rqMlIPfGz
+photo.50.tags: apple time, close-up, keeper, portrait
+photo.51: cwdc://Y7U83F6ADQK.webp
+photo.51.author: fetorus_mami
+photo.51.commitdate: 2026/12/18
+photo.51.link: ig://C5rqrAtPWk_
+photo.51.tags: sample, smile, tongue, whiskers
+photo.52: cwdc://Y7U83F6ADQL.webp
+photo.52.author: fetorus_mami
+photo.52.commitdate: 2026/12/18
+photo.52.link: ig://C5rqrAtPWlA
+photo.52.tags: paws, sample, whiskers
+photo.53: cwdc://Y7U83F6ADQM.webp
+photo.53.author: fetorus_mami
+photo.53.commitdate: 2026/12/18
+photo.53.link: ig://C5rqrAtPWlB
+photo.53.tags: paws, sample, smile, whiskers
+photo.54: cwdc://ZtzpmWnADQN.webp
+photo.54.author: fetorus_mami
+photo.54.commitdate: 2026/12/8
+photo.54.link: ig://DS7BCpDkzWK
+photo.54.tags: peek, sample
+photo.55: cwdc://aJZYxsoADQA.jpg
+photo.55.author: wumpwoast
+photo.55.commitdate: 2026/12/11
+photo.55.link: ig://Dgt4oUEES2l
+photo.55.tags: bamboo, portrait, sample, whiskers
+photo.56: cwdc://aJZYxsoADQB.jpg
+photo.56.author: wumpwoast
+photo.56.commitdate: 2026/12/11
+photo.56.link: ig://Dgt4oUEES2m
+photo.56.tags: bamboo, mofumofu, peek, portrait, sample
+photo.57: cwdc://aJZYxsoADQC.jpg
+photo.57.author: wumpwoast
+photo.57.commitdate: 2026/12/11
+photo.57.link: ig://Dgt4oUEES2n
+photo.57.tags: peek, portrait, sample, whiskers
 species: 1
 zoo: 59

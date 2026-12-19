@@ -17,11 +17,21 @@ photo.1.author: washimumu
 photo.1.commitdate: 2026/12/18
 photo.1.link: ig://DeYSVSdTmG3
 photo.1.tags: smile, whiskers
-photo.2: cwdc://Z-3LAgAI6YA.jpg
+photo.2: cwdc://Z-12_TYI6YA.png
 photo.2.author: washimumu
 photo.2.commitdate: 2026/12/18
-photo.2.link: ig://Db6w1WWy3Nu
-photo.2.tags: bridge, paws, smile, whiskers
+photo.2.link: ig://DeYSVSdTmG3
+photo.2.tags: smile, whiskers
+photo.3: cwdc://Z-3LAgAI6YA.jpg
+photo.3.author: washimumu
+photo.3.commitdate: 2026/12/18
+photo.3.link: ig://Db6w1WWy3Nu
+photo.3.tags: bridge, paws, smile, whiskers
+photo.4: cwdc://Z-3LAgAI6YA.jpg
+photo.4.author: washimumu
+photo.4.commitdate: 2026/12/18
+photo.4.link: ig://Db6w1WWy3Nu
+photo.4.tags: bridge, paws, smile, whiskers
 species: 2
 zh.name: Tian-Tian
 zh.nicknames: none

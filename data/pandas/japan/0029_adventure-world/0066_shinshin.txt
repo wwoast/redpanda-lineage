@@ -241,36 +241,46 @@ photo.45.author: chankunvv
 photo.45.commitdate: 2025/7/21
 photo.45.link: ig://Cnb65gRPupi
 photo.45.tags: paws, portrait, sample, wet, whiskers
-photo.46: cwdc://Yfz-02yADQA.jpg
-photo.46.author: chankunvv
-photo.46.commitdate: 2024/4/7
-photo.46.link: ig://Cr7Lp5JP2-O
-photo.46.tags: close-up, home, mofumofu, paws, portrait, wave
-photo.47: cwdc://Yfz-02yADQE.jpg
-photo.47.author: chankunvv
-photo.47.commitdate: 2023/6/30
-photo.47.link: ig://Cr7Lp5JP2-N
-photo.47.tags: grooming, home, paws, portrait, surprise
-photo.48: cwdc://YrG-ocmADQF.jpg
+photo.46: cwdc://YXP3ZbvADQA.jpg
+photo.46.author: yuredpanda
+photo.46.commitdate: 2026/12/18
+photo.46.link: ig://CnpH8LnvZov
+photo.46.tags: itchy, paws, portrait, sample, tail, tongue, whiskers
+photo.47: cwdc://YXP3ZbvADQB.jpg
+photo.47.author: yuredpanda
+photo.47.commitdate: 2026/12/18
+photo.47.link: ig://CnpH8LnvZow
+photo.47.tags: itchy, paws, portrait, sample, tail
+photo.48: cwdc://Yfz-02yADQA.jpg
 photo.48.author: chankunvv
-photo.48.commitdate: 2024/4/4
-photo.48.link: ig://CxkrjsDPkBH
-photo.48.tags: mofumofu, nose, portrait, sample, smile, tongue, whiskers
-photo.49: cwdc://ZE9FnujADQA.jpg
-photo.49.author: fetorus_mami
-photo.49.commitdate: 2024/10/18
-photo.49.link: ig://C-fvDVByf6q
-photo.49.tags: paws, portrait, sample, whiskers
-photo.50: cwdc://ZE9FnujADQB.jpg
-photo.50.author: fetorus_mami
-photo.50.commitdate: 2024/10/18
-photo.50.link: ig://C-fvDVByf6p
-photo.50.tags: dish, paws, portrait, sample, whiskers
-photo.51: cwdc://ZE9FnujADQC.jpg
+photo.48.commitdate: 2024/4/7
+photo.48.link: ig://Cr7Lp5JP2-O
+photo.48.tags: close-up, home, mofumofu, paws, portrait, wave
+photo.49: cwdc://Yfz-02yADQE.jpg
+photo.49.author: chankunvv
+photo.49.commitdate: 2023/6/30
+photo.49.link: ig://Cr7Lp5JP2-N
+photo.49.tags: grooming, home, paws, portrait, surprise
+photo.50: cwdc://YrG-ocmADQF.jpg
+photo.50.author: chankunvv
+photo.50.commitdate: 2024/4/4
+photo.50.link: ig://CxkrjsDPkBH
+photo.50.tags: mofumofu, nose, portrait, sample, smile, tongue, whiskers
+photo.51: cwdc://ZE9FnujADQA.jpg
 photo.51.author: fetorus_mami
 photo.51.commitdate: 2024/10/18
-photo.51.link: ig://C-fvDVByf6o
+photo.51.link: ig://C-fvDVByf6q
 photo.51.tags: paws, portrait, sample, whiskers
+photo.52: cwdc://ZE9FnujADQB.jpg
+photo.52.author: fetorus_mami
+photo.52.commitdate: 2024/10/18
+photo.52.link: ig://C-fvDVByf6p
+photo.52.tags: dish, paws, portrait, sample, whiskers
+photo.53: cwdc://ZE9FnujADQC.jpg
+photo.53.author: fetorus_mami
+photo.53.commitdate: 2024/10/18
+photo.53.link: ig://C-fvDVByf6o
+photo.53.tags: paws, portrait, sample, whiskers
 species: 2
 studbook.id: 1099
 zoo: 29

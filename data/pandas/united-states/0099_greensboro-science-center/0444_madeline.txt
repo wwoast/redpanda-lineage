@@ -56,6 +56,11 @@ photo.8.author: rossifari
 photo.8.commitdate: 2022/5/27
 photo.8.link: https://www.instagram.com/rossifari/
 photo.8.tags: close-up, portrait, sample, whiskers
+photo.9: cwdc://Y0UOzbNADQA.jpg
+photo.9.author: columbuszoo
+photo.9.commitdate: 2026/12/18
+photo.9.link: ig://C2LTpLWxBFx
+photo.9.tags: sample, snow, tail
 species: 2
 studbook.id: 1524
 uncertainty: location.3.date
