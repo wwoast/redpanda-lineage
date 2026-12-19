@@ -1124,7 +1124,7 @@ export class Dataset {
   /** Render the links object back into the longer keys of the `.txt` file */
   renderLinksObject = (entity: NodeLinks) => {
     /** Get all the basic stringly-stuff */
-    const working: Vertex = structuredClone(entity)
+    const working: Vertex = {...entity}
     /** And convert complicated things back to strings */
     if ("links" in entity) {
       entity.links.map((link: URLLink, index: number) => {
@@ -1149,7 +1149,7 @@ export class Dataset {
 
   renderMediaObject = (entity: NodeMedia) => {
     /** Get all the basic stringly-stuff */
-    const working: Vertex = structuredClone(entity)
+    const working: Vertex = {...entity}
     /** And convert complicated things back to strings */
     if ("panda.tags" in working)
       working['panda.tags'] = entity['panda.tags'].join(', ')
@@ -1186,7 +1186,7 @@ export class Dataset {
   }
   
   renderPandaObject = (entity: NodePanda, edges: Edge[]) => {
-    const working: Vertex = structuredClone(entity)
+    const working: Vertex = {...entity}
     // Unknown gender is just elided in the JSON. Add it back
     if ("gender" in entity)
       working.gender = (entity.gender == "Female") ? "f" : "m"
@@ -1295,7 +1295,7 @@ export class Dataset {
   }
   
   renderZooObject = (entity: NodeZoo | NodeWild) => {
-    const working: Vertex = structuredClone(entity)
+    const working: Vertex = {...entity}
     if ("address" in entity) {
       Object.keys(entity.address).map(language =>
         working[`${language}.address`] = entity.address[language as Language])
