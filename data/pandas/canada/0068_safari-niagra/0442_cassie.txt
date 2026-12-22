@@ -4,6 +4,7 @@ birthday: 2007/6/26
 birthplace: zoo.82
 children: none
 commitdate: 2018/11/24
+death: 2023/6/1
 en.name: Cassie
 en.nicknames: none
 en.othernames: Cassi
@@ -48,4 +49,5 @@ photo.6.link: https://www.instagram.com/worldthathesees/
 photo.6.tags: laying down, mofumofu, peek, tail
 species: 2
 studbook.id: 0713
+uncertainty: exact day of death in 2023
 zoo: 68
