@@ -2,38 +2,136 @@
 _id: media.13.mutan-tiara
 commitdate: 2019/6/21
 panda.tags: 118, 120
-photo.1: ig://Bu_QtU2l1xQ/l
-photo.1.author: jas_forever_love
-photo.1.commitdate: 2021/9/23
-photo.1.link: https://www.instagram.com/jas_forever_love/
-photo.1.tags: couple, laying down, tail
-photo.1.tags.118.coordinates: 220, 150
-photo.1.tags.120.coordinates: 150, 145
-photo.2: ig://By46iLXhR4j/m
-photo.2.author: leonard_redmof
-photo.2.commitdate: 2019/6/21
-photo.2.link: https://www.instagram.com/leonard_redmof/
-photo.2.tags: bamboo, couple, paws
-photo.2.tags.118.coordinates: 110, 125
-photo.2.tags.120.coordinates: 205, 90
-photo.3: ig://B46HVZVHq_c/l
-photo.3.author: tomo3700
-photo.3.commitdate: 2019/11/29
-photo.3.link: https://www.instagram.com/tomo3700/
-photo.3.tags: couple, home, top-to-bottom
-photo.3.tags.118.coordinates: 560, 1090
-photo.3.tags.120.coordinates: 540, 140
-photo.4: ig://B9P8ooon_T-/m
-photo.4.author: tomo3700
-photo.4.commitdate: 2020/4/17
-photo.4.link: https://www.instagram.com/tomo3700/
-photo.4.tags: couple, standing, tail
-photo.4.tags.118.coordinates: 45, 160
-photo.4.tags.120.coordinates: 155, 65
-photo.5: ig://CJ3FKyqB29f/l
-photo.5.author: tomo3700
-photo.5.commitdate: 2021/9/23
-photo.5.link: https://www.instagram.com/tomo3700/
-photo.5.tags: couple, laying down, portrait, tree
-photo.5.tags.118.coordinates: 140, 90
-photo.5.tags.120.coordinates: 235, 145
+photo.1: cwdc://Wd2u_skADQA.jpg
+photo.1.author: redpanda_nippon_takashi
+photo.1.commitdate: 2026/12/21
+photo.1.link: ig://Bq8jvUCF5qO
+photo.1.tags: couple, paws, playing
+photo.1.tags.118.coordinates: -1, -1
+photo.1.tags.120.coordinates: -1, -1
+photo.2: cwdc://Wl8I7uNADQA.jpg
+photo.2.author: jas_forever_love
+photo.2.commitdate: 2021/9/23
+photo.2.link: ig://Bu_QtU2l1xQ
+photo.2.tags: couple, laying down, sample, surprise, tail
+photo.2.tags.118.coordinates: 220, 150
+photo.2.tags.120.coordinates: 150, 145
+photo.3: cwdc://Wl8I7uNADQB.jpg
+photo.3.author: jas_forever_love
+photo.3.commitdate: 2026/12/21
+photo.3.link: ig://Bu_QtU2l1xR
+photo.3.tags: couple, home, paws, playing, tongue
+photo.3.tags.118.coordinates: -1, -1
+photo.3.tags.120.coordinates: -1, -1
+photo.4: cwdc://Wl8I7uNADQC.jpg
+photo.4.author: jas_forever_love
+photo.4.commitdate: 2026/12/21
+photo.4.link: ig://Bu_QtU2l1xS
+photo.4.tags: couple, paws, playing, tail
+photo.4.tags.118.coordinates: -1, -1
+photo.4.tags.120.coordinates: -1, -1
+photo.5: cwdc://WoHD5ECADQD.jpg
+photo.5.author: jas_forever_love
+photo.5.commitdate: 2026/12/21
+photo.5.link: ig://BwEuL_xFhEN
+photo.5.tags: couple, home, paws, tail, whiskers
+photo.5.tags.118.coordinates: -1, -1
+photo.5.tags.120.coordinates: -1, -1
+photo.6: cwdc://WoHD5ECADQE.jpg
+photo.6.author: jas_forever_love
+photo.6.commitdate: 2026/12/21
+photo.6.link: ig://BwEuL_xFhEP
+photo.6.tags: couple, lunch time
+photo.6.tags.118.coordinates: -1, -1
+photo.6.tags.120.coordinates: -1, -1
+photo.7: cwdc://WtvclbPADQA.jpg
+photo.7.author: leonard_redmof
+photo.7.commitdate: 2019/6/21
+photo.7.link: ig://By46iLXhR4j
+photo.7.tags: bamboo, couple, paws, portrait
+photo.7.tags.118.coordinates: 110, 125
+photo.7.tags.120.coordinates: 205, 90
+photo.8: cwdc://WtvclbPADQB.jpg
+photo.8.author: leonard_redmof
+photo.8.commitdate: 2026/12/21
+photo.8.link: ig://By46iLXhR4k
+photo.8.tags: apple time, couple, dish, portrait
+photo.8.tags.118.coordinates: -1, -1
+photo.8.tags.120.coordinates: -1, -1
+photo.9: cwdc://W5x2L3KADQB.jpg
+photo.9.author: tomo3700
+photo.9.commitdate: 2019/11/29
+photo.9.link: ig://B46HVZVHq_c
+photo.9.tags: couple, home, sample, smile, top-to-bottom
+photo.9.tags.118.coordinates: 560, 1090
+photo.9.tags.120.coordinates: 540, 140
+photo.10: cwdc://W5x2L3KADQC.jpg
+photo.10.author: tomo3700
+photo.10.commitdate: 2026/12/21
+photo.10.link: ig://B46HVZVHq_d
+photo.10.tags: couple, home, sample, tail
+photo.10.tags.118.coordinates: -1, -1
+photo.10.tags.120.coordinates: -1, -1
+photo.11: cwdc://XCdgyVxADQA.jpg
+photo.11.author: tomo3700
+photo.11.commitdate: 2020/4/17
+photo.11.link: ig://B9P8ooon_T-
+photo.11.tags: couple, standing, tail
+photo.11.tags.118.coordinates: 45, 160
+photo.11.tags.120.coordinates: 155, 65
+photo.12: cwdc://Xbrx2p0ADQD.jpg
+photo.12.author: tomo3700
+photo.12.commitdate: 2021/9/23
+photo.12.link: ig://CJ3FKyqB29f
+photo.12.tags: couple, laying down, portrait, sample, tail, tree
+photo.12.tags.118.coordinates: 140, 90
+photo.12.tags.120.coordinates: 235, 145
+photo.13: cwdc://Xbrx2p0ADQE.jpg
+photo.13.author: tomo3700
+photo.13.commitdate: 2026/12/21
+photo.13.link: ig://CJ3FKyqB29g
+photo.13.tags: couple, home, laying down, paws, playing, portrait
+photo.13.tags.118.coordinates: -1, -1
+photo.13.tags.120.coordinates: -1, -1
+photo.14: cwdc://Xbrx2p0ADQF.jpg
+photo.14.author: tomo3700
+photo.14.commitdate: 2026/12/21
+photo.14.link: ig://CJ3FKyqB29h
+photo.14.tags: couple, kiss, portrait
+photo.14.tags.118.coordinates: -1, -1
+photo.14.tags.120.coordinates: -1, -1
+photo.15: cwdc://Xbrx2p0ADQG.jpg
+photo.15.author: tomo3700
+photo.15.commitdate: 2026/12/21
+photo.15.link: ig://CJ3FKyqB29i
+photo.15.tags: couple, home, portrait
+photo.15.tags.118.coordinates: -1, -1
+photo.15.tags.120.coordinates: -1, -1
+photo.16: cwdc://Xbrx2p0ADQH.jpg
+photo.16.author: tomo3700
+photo.16.commitdate: 2026/12/21
+photo.16.link: ig://CJ3FKyqB29j
+photo.16.tags: couple, laying down, paws, portrait
+photo.16.tags.118.coordinates: -1, -1
+photo.16.tags.120.coordinates: -1, -1
+photo.17: cwdc://Y1uvQZdADQA.jpg
+photo.17.author: minato.yokohama4416
+photo.17.commitdate: 2026/12/21
+photo.17.link: ig://C24j3qevNtc
+photo.17.tags: bamboo, couple, portrait
+photo.17.tags.118.coordinates: -1, -1
+photo.17.tags.120.coordinates: -1, -1
+photo.18: cwdc://Y1zqtoGADQA.jpg
+photo.18.author: daniele.tokyo
+photo.18.commitdate: 2026/12/21
+photo.18.link: ig://C27BmRzP8Gr
+photo.18.tags: itchy, paws, tree, wink
+photo.18.tags.118.coordinates: -1, -1
+photo.18.tags.120.coordinates: -1, -1
+photo.19: cwdc://Y2HDiESADQA.jpg
+photo.19.author: fetorus_mami
+photo.19.commitdate: 2026/12/21
+photo.19.link: ig://C3EuAf5PEL7
+photo.19.tags: couple, paws, playing, tree
+photo.19.tags.118.coordinates: -1, -1
+photo.19.tags.120.coordinates: -1, -1
