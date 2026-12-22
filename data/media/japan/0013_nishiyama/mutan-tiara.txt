@@ -7,8 +7,8 @@ photo.1.author: redpanda_nippon_takashi
 photo.1.commitdate: 2026/12/21
 photo.1.link: ig://Bq8jvUCF5qO
 photo.1.tags: couple, paws, playing
-photo.1.tags.118.coordinates: -1, -1
-photo.1.tags.120.coordinates: -1, -1
+photo.1.tags.118.coordinates: 520, 395
+photo.1.tags.120.coordinates: 395, 160
 photo.2: cwdc://Wl8I7uNADQA.jpg
 photo.2.author: jas_forever_love
 photo.2.commitdate: 2021/9/23
@@ -21,29 +21,29 @@ photo.3.author: jas_forever_love
 photo.3.commitdate: 2026/12/21
 photo.3.link: ig://Bu_QtU2l1xR
 photo.3.tags: couple, home, paws, playing, tongue
-photo.3.tags.118.coordinates: -1, -1
-photo.3.tags.120.coordinates: -1, -1
+photo.3.tags.118.coordinates: 395, 205
+photo.3.tags.120.coordinates: 200, 265
 photo.4: cwdc://Wl8I7uNADQC.jpg
 photo.4.author: jas_forever_love
 photo.4.commitdate: 2026/12/21
 photo.4.link: ig://Bu_QtU2l1xS
 photo.4.tags: couple, paws, playing, tail
-photo.4.tags.118.coordinates: -1, -1
-photo.4.tags.120.coordinates: -1, -1
+photo.4.tags.118.coordinates: 490, 160
+photo.4.tags.120.coordinates: 385, 205
 photo.5: cwdc://WoHD5ECADQD.jpg
 photo.5.author: jas_forever_love
 photo.5.commitdate: 2026/12/21
 photo.5.link: ig://BwEuL_xFhEN
 photo.5.tags: couple, home, paws, tail, whiskers
-photo.5.tags.118.coordinates: -1, -1
-photo.5.tags.120.coordinates: -1, -1
+photo.5.tags.118.coordinates: 455, 430
+photo.5.tags.120.coordinates: 425, 195
 photo.6: cwdc://WoHD5ECADQE.jpg
 photo.6.author: jas_forever_love
 photo.6.commitdate: 2026/12/21
 photo.6.link: ig://BwEuL_xFhEP
 photo.6.tags: couple, lunch time
-photo.6.tags.118.coordinates: -1, -1
-photo.6.tags.120.coordinates: -1, -1
+photo.6.tags.118.coordinates: 215, 310
+photo.6.tags.120.coordinates: 605, 240
 photo.7: cwdc://WtvclbPADQA.jpg
 photo.7.author: leonard_redmof
 photo.7.commitdate: 2019/6/21
@@ -56,8 +56,8 @@ photo.8.author: leonard_redmof
 photo.8.commitdate: 2026/12/21
 photo.8.link: ig://By46iLXhR4k
 photo.8.tags: apple time, couple, dish, portrait
-photo.8.tags.118.coordinates: -1, -1
-photo.8.tags.120.coordinates: -1, -1
+photo.8.tags.118.coordinates: 485, 525
+photo.8.tags.120.coordinates: 300, 350
 photo.9: cwdc://W5x2L3KADQB.jpg
 photo.9.author: tomo3700
 photo.9.commitdate: 2019/11/29
@@ -70,8 +70,8 @@ photo.10.author: tomo3700
 photo.10.commitdate: 2026/12/21
 photo.10.link: ig://B46HVZVHq_d
 photo.10.tags: couple, home, sample, tail
-photo.10.tags.118.coordinates: -1, -1
-photo.10.tags.120.coordinates: -1, -1
+photo.10.tags.118.coordinates: 150, 680
+photo.10.tags.120.coordinates: 315, 50
 photo.11: cwdc://XCdgyVxADQA.jpg
 photo.11.author: tomo3700
 photo.11.commitdate: 2020/4/17
@@ -91,47 +91,47 @@ photo.13.author: tomo3700
 photo.13.commitdate: 2026/12/21
 photo.13.link: ig://CJ3FKyqB29g
 photo.13.tags: couple, home, laying down, paws, playing, portrait
-photo.13.tags.118.coordinates: -1, -1
-photo.13.tags.120.coordinates: -1, -1
+photo.13.tags.118.coordinates: 170, 320
+photo.13.tags.120.coordinates: 350, 470
 photo.14: cwdc://Xbrx2p0ADQF.jpg
 photo.14.author: tomo3700
 photo.14.commitdate: 2026/12/21
 photo.14.link: ig://CJ3FKyqB29h
 photo.14.tags: couple, kiss, portrait
-photo.14.tags.118.coordinates: -1, -1
-photo.14.tags.120.coordinates: -1, -1
+photo.14.tags.118.coordinates: 500, 405
+photo.14.tags.120.coordinates: 260, 505
 photo.15: cwdc://Xbrx2p0ADQG.jpg
 photo.15.author: tomo3700
 photo.15.commitdate: 2026/12/21
 photo.15.link: ig://CJ3FKyqB29i
 photo.15.tags: couple, home, portrait
-photo.15.tags.118.coordinates: -1, -1
-photo.15.tags.120.coordinates: -1, -1
+photo.15.tags.118.coordinates: 315, 290
+photo.15.tags.120.coordinates: 445, 365
 photo.16: cwdc://Xbrx2p0ADQH.jpg
 photo.16.author: tomo3700
 photo.16.commitdate: 2026/12/21
 photo.16.link: ig://CJ3FKyqB29j
 photo.16.tags: couple, laying down, paws, portrait
-photo.16.tags.118.coordinates: -1, -1
-photo.16.tags.120.coordinates: -1, -1
+photo.16.tags.118.coordinates: 610, 650
+photo.16.tags.120.coordinates: 430, 175
 photo.17: cwdc://Y1uvQZdADQA.jpg
 photo.17.author: minato.yokohama4416
 photo.17.commitdate: 2026/12/21
 photo.17.link: ig://C24j3qevNtc
 photo.17.tags: bamboo, couple, portrait
-photo.17.tags.118.coordinates: -1, -1
-photo.17.tags.120.coordinates: -1, -1
+photo.17.tags.118.coordinates: 595, 315
+photo.17.tags.120.coordinates: 265, 505
 photo.18: cwdc://Y1zqtoGADQA.jpg
 photo.18.author: daniele.tokyo
 photo.18.commitdate: 2026/12/21
 photo.18.link: ig://C27BmRzP8Gr
 photo.18.tags: itchy, paws, tree, wink
-photo.18.tags.118.coordinates: -1, -1
-photo.18.tags.120.coordinates: -1, -1
+photo.18.tags.118.coordinates: 515, 330
+photo.18.tags.120.coordinates: 155, 310
 photo.19: cwdc://Y2HDiESADQA.jpg
 photo.19.author: fetorus_mami
 photo.19.commitdate: 2026/12/21
 photo.19.link: ig://C3EuAf5PEL7
 photo.19.tags: couple, paws, playing, tree
-photo.19.tags.118.coordinates: -1, -1
-photo.19.tags.120.coordinates: -1, -1
+photo.19.tags.118.coordinates: 380, 170
+photo.19.tags.120.coordinates: 440, 380
