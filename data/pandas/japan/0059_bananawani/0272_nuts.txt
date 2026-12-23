@@ -99,16 +99,21 @@ photo.17.author: craig_craig_craig
 photo.17.commitdate: 2026/12/3
 photo.17.link: ig://BtvK2Galk5n
 photo.17.tags: mofumofu, portrait, sample, whiskers
-photo.18: cwdc://YGfItHUADQA.jpg
+photo.18: cwdc://YAiT1sEADQB.jpg
 photo.18.author: bananawani_official
-photo.18.commitdate: 2023/8/27
-photo.18.link: ig://CfQwmBaPqiU
-photo.18.tags: sample, whiskers
-photo.19: cwdc://YZPJAyjADQA.jpg
+photo.18.commitdate: 2026/12/22
+photo.18.link: ig://CcSWKTyPE61
+photo.18.tags: close-up, sample, tail, whiskers
+photo.19: cwdc://YGfItHUADQA.jpg
 photo.19.author: bananawani_official
-photo.19.commitdate: 2026/12/3
-photo.19.link: ig://Coowv3Bvx3T
-photo.19.tags: apple time, keeper, sample, whiskers
+photo.19.commitdate: 2023/8/27
+photo.19.link: ig://CfQwmBaPqiU
+photo.19.tags: sample, whiskers
+photo.20: cwdc://YZPJAyjADQA.jpg
+photo.20.author: bananawani_official
+photo.20.commitdate: 2026/12/3
+photo.20.link: ig://Coowv3Bvx3T
+photo.20.tags: apple time, keeper, sample, whiskers
 species: 1
 studbook.id: 1092
 uncertainty: off exhibit since 11/2019, twitter spotting 1/2020, died ~5mo before 12/2026

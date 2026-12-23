@@ -128,41 +128,45 @@ photo.23.author: ifumoto88
 photo.23.commitdate: 2025/6/4
 photo.23.link: ig://DBgFeoRTJfd
 photo.23.tags: laying down, mofumofu, portrait, sample
-photo.24: cwdc://ZLigiBmADQB.jpg
-photo.24.author: ifumoto88
-photo.24.commitdate: 2025/6/4
-photo.24.link: ig://DBycgejTBQY
-photo.24.tags: paws, tail, toys
-photo.25: cwdc://ZL2uUZlADQB.jpg
-photo.25.author: daniele.tokyo
+photo.24: cwdc://ZK-E1aDADQA.jpg
+photo.24.author: daniele.tokyo
+photo.24.commitdate: 2026/12/22
+photo.24.link: ig://DBgOqKxyIDB
+photo.24.tags: baby, paws, sample, smile
+photo.25: cwdc://ZLigiBmADQB.jpg
+photo.25.author: ifumoto88
 photo.25.commitdate: 2025/6/4
-photo.25.link: ig://DB8jZqiyK9l
-photo.25.tags: sample
-photo.26: cwdc://ZNZauy0ADQB.jpg
-photo.26.author: mini_cochi
-photo.26.commitdate: 2025/7/17
-photo.26.link: ig://DCt5m3KSTqf
-photo.26.tags: mofumofu, portrait, sample
-photo.27: cwdc://ZPKVk7aADQA.jpg
+photo.25.link: ig://DBycgejTBQY
+photo.25.tags: paws, tail, toys
+photo.26: cwdc://ZL2uUZlADQB.jpg
+photo.26.author: daniele.tokyo
+photo.26.commitdate: 2025/6/4
+photo.26.link: ig://DB8jZqiyK9l
+photo.26.tags: sample
+photo.27: cwdc://ZNZauy0ADQB.jpg
 photo.27.author: mini_cochi
 photo.27.commitdate: 2025/7/17
-photo.27.link: ig://DDmXB7dS3jN
-photo.27.tags: paws, portrait, sample
-photo.28: cwdc://ZRUQgb8ADQA.webp
-photo.28.author: fetorus_mami
-photo.28.commitdate: 2025/3/14
-photo.28.link: ig://DErUfruSGdD
-photo.28.tags: bamboo, paws, window
-photo.29: cwdc://ZRUQgb8ADQB.webp
+photo.27.link: ig://DCt5m3KSTqf
+photo.27.tags: mofumofu, portrait, sample
+photo.28: cwdc://ZPKVk7aADQA.jpg
+photo.28.author: mini_cochi
+photo.28.commitdate: 2025/7/17
+photo.28.link: ig://DDmXB7dS3jN
+photo.28.tags: paws, portrait, sample
+photo.29: cwdc://ZRUQgb8ADQA.webp
 photo.29.author: fetorus_mami
 photo.29.commitdate: 2025/3/14
-photo.29.link: ig://DErUfruSGdE
-photo.29.tags: close-up, paws, sample
-photo.30: cwdc://ZRUQgb8ADQC.webp
+photo.29.link: ig://DErUfruSGdD
+photo.29.tags: bamboo, paws, window
+photo.30: cwdc://ZRUQgb8ADQB.webp
 photo.30.author: fetorus_mami
 photo.30.commitdate: 2025/3/14
-photo.30.link: ig://DErUfruSGdF
+photo.30.link: ig://DErUfruSGdE
 photo.30.tags: close-up, paws, sample
+photo.31: cwdc://ZRUQgb8ADQC.webp
+photo.31.author: fetorus_mami
+photo.31.commitdate: 2025/3/14
+photo.31.link: ig://DErUfruSGdF
+photo.31.tags: close-up, paws, sample
 species: 2
-studbook.id: unknown
 zoo: 69

@@ -100,31 +100,46 @@ photo.17.author: mini_cochi
 photo.17.commitdate: 2023/6/9
 photo.17.link: https://www.instagram.com/mini_cochi/
 photo.17.tags: eye, itchy, old, portrait, sample, smile, tongue
-photo.18: ig://Cs8eJTUPH0l/m
-photo.18.author: tamazoowalking
-photo.18.commitdate: 2023/6/20
-photo.18.link: https://www.instagram.com/tamazoowalking/
-photo.18.tags: mofumofu, old
-photo.19: ig://Cs8fbLLvcyk/m
-photo.19.author: tamazoowalking
-photo.19.commitdate: 2023/6/20
-photo.19.link: https://www.instagram.com/tamazoowalking/
-photo.19.tags: laying down, old, sleeping
-photo.20: ig://CtrHcx2ve7V/m
-photo.20.author: mini_cochi
-photo.20.commitdate: 2023/7/6
-photo.20.link: https://www.instagram.com/mini_cochi/
-photo.20.tags: apple time, birthday, dish, eye, mofumofu, old, portrait, sample
-photo.21: ig://CtskU6uvucB/m
+photo.18: cwdc://YfVZFaeADQA.jpg
+photo.18.author: kaoru_a358
+photo.18.commitdate: 2026/12/22
+photo.18.link: ig://Crr4yK_PtAh
+photo.18.tags: autumn, mofumofu, peek, portrait
+photo.19: cwdc://YfVZFaeADQB.jpg
+photo.19.author: kaoru_a358
+photo.19.commitdate: 2026/12/22
+photo.19.link: ig://Crr4yK_PtAg
+photo.19.tags: autumn, eye, old, mofumofu, peek, portrait
+photo.20: ig://Cs8eJTUPH0l/m
+photo.20.author: tamazoowalking
+photo.20.commitdate: 2023/6/20
+photo.20.link: https://www.instagram.com/tamazoowalking/
+photo.20.tags: mofumofu, old
+photo.21: ig://Cs8fbLLvcyk/m
 photo.21.author: tamazoowalking
-photo.21.commitdate: 2023/7/6
+photo.21.commitdate: 2023/6/20
 photo.21.link: https://www.instagram.com/tamazoowalking/
-photo.21.tags: dish, old, mofumofu, portrait, sample
-photo.22: ig://CwfZNSXvijv/m
+photo.21.tags: laying down, old, sleeping
+photo.22: ig://CtrHcx2ve7V/m
 photo.22.author: mini_cochi
-photo.22.commitdate: 2023/9/25
+photo.22.commitdate: 2023/7/6
 photo.22.link: https://www.instagram.com/mini_cochi/
-photo.22.tags: eye, old, portrait, sample, tail
+photo.22.tags: apple time, birthday, dish, eye, mofumofu, old, portrait, sample
+photo.23: ig://CtskU6uvucB/m
+photo.23.author: tamazoowalking
+photo.23.commitdate: 2023/7/6
+photo.23.link: https://www.instagram.com/tamazoowalking/
+photo.23.tags: dish, old, mofumofu, portrait, sample
+photo.24: ig://CwfZNSXvijv/m
+photo.24.author: mini_cochi
+photo.24.commitdate: 2023/9/25
+photo.24.link: https://www.instagram.com/mini_cochi/
+photo.24.tags: eye, old, portrait, sample, tail
+photo.25: cwdc://ZIfIoGcADQA.webp
+photo.25.author: eos1089
+photo.25.commitdate: 2026/12/22
+photo.25.link: ig://DAQwjg-S5QA
+photo.25.tags: dish, old, paws, peek, portrait
 species: 2
 studbook.id: 01115
 zoo: 69

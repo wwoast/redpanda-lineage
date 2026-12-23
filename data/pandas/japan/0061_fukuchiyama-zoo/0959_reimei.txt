@@ -1144,25 +1144,30 @@ photo.226.author: sakikukeco
 photo.226.commitdate: 2025/6/4
 photo.226.link: ig://DBBz3GJyJsv
 photo.226.tags: paws, portrait, sample, smile, tongue, whiskers
-photo.227: cwdc://Z00O-yxADQA.jpg
-photo.227.author: tomo3700
-photo.227.commitdate: 2026/12/18
-photo.227.link: ig://DWbTu3Ijza1
-photo.227.tags: baby, mofumofu, paws, portrait, sample
-photo.228: cwdc://Z00O-yxADQB.jpg
+photo.227: cwdc://ZnT1dChADQC.jpg
+photo.227.author: sakikukeco
+photo.227.commitdate: 2026/12/22
+photo.227.link: ig://DPrG9_Aiahk
+photo.227.tags: portrait, sample, smile, whiskers
+photo.228: cwdc://Z00O-yxADQA.jpg
 photo.228.author: tomo3700
 photo.228.commitdate: 2026/12/18
-photo.228.link: ig://DWbTu3Ijza2
-photo.228.tags: mofumofu, portrait, sample, tail
-photo.229: cwdc://Z00O-yxADQC.jpg
+photo.228.link: ig://DWbTu3Ijza1
+photo.228.tags: baby, mofumofu, paws, portrait, sample
+photo.229: cwdc://Z00O-yxADQB.jpg
 photo.229.author: tomo3700
 photo.229.commitdate: 2026/12/18
-photo.229.link: ig://DWbTu3Ijza3
-photo.229.tags: grooming, portrait, whiskers, wink
-photo.230: cwdc://Z00O-yxADQD.jpg
+photo.229.link: ig://DWbTu3Ijza2
+photo.229.tags: mofumofu, portrait, sample, tail
+photo.230: cwdc://Z00O-yxADQC.jpg
 photo.230.author: tomo3700
 photo.230.commitdate: 2026/12/18
-photo.230.link: ig://DWbTu3Ijzaz
-photo.230.tags: baby, mofumofu, portrait, sample, smile, tail
+photo.230.link: ig://DWbTu3Ijza3
+photo.230.tags: grooming, portrait, whiskers, wink
+photo.231: cwdc://Z00O-yxADQD.jpg
+photo.231.author: tomo3700
+photo.231.commitdate: 2026/12/18
+photo.231.link: ig://DWbTu3Ijzaz
+photo.231.tags: baby, mofumofu, portrait, sample, smile, tail
 species: 2
 zoo: 61

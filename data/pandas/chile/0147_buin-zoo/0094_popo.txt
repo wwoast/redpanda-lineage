@@ -464,6 +464,11 @@ photo.90.author: buin_zoo
 photo.90.commitdate: 2022/10/14
 photo.90.link: https://www.instagram.com/buin_zoo/
 photo.90.tags: portrait, sample, whiskers
+photo.91: cwdc://ZEnw2BmADQA.jpg
+photo.91.author: buin_zoo
+photo.91.commitdate: 2026/12/22
+photo.91.link: ig://C-VEqejTCjo
+photo.91.tags: sample, whiskers
 species: 2
 studbook.id: 14150
 zoo: 147

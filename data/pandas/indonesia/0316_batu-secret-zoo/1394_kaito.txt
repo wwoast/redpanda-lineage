@@ -95,106 +95,125 @@ photo.16.author: tomo3700
 photo.16.commitdate: 2023/8/23
 photo.16.link: https://www.instagram.com/tomo3700/
 photo.16.tags: baby, paws, portrait, sample, sign
-photo.17: ig://CpYbP_mBUYc/m
-photo.17.author: hamamatsu.chiita
-photo.17.commitdate: 2023/10/24
-photo.17.link: https://www.instagram.com/hamamatsu.chiita/
-photo.17.tags: paws, portrait, sample, wet
-photo.18: ig://Cp-Af-Pvnh0/m
-photo.18.author: daniele.tokyo
-photo.18.commitdate: 2023/10/18
-photo.18.link: https://www.instagram.com/daniele.tokyo/
-photo.18.tags: baby, sample, tree, whiskers
-photo.19: ig://CqaSRZ7PgRs/m
-photo.19.author: kotata_513
-photo.19.commitdate: 2023/6/20
-photo.19.link: https://www.instagram.com/kotata_513/
-photo.19.tags: laying down, paws, portrait, sample, tree
-photo.20: ig://CrvgVRxPpY2/m
-photo.20.author: resapanlove
-photo.20.commitdate: 2023/5/3
-photo.20.link: https://www.instagram.com/resapanlove/
-photo.20.tags: laying down, portrait, sample, white face
-photo.21: ig://Cs2BYj8BQX4/m
-photo.21.author: tomo3700
-photo.21.commitdate: 2023/6/10
-photo.21.link: https://www.instagram.com/tomo3700/
-photo.21.tags: bamboo, portrait, sample, shoots
-photo.22: ig://Cw435sSPnwP/m
-photo.22.author: jas_forever_love
-photo.22.commitdate: 2023/9/24
-photo.22.link: https://www.instagram.com/jas_forever_love/
-photo.22.tags: paws, sample, whiskers
-photo.23: cwdc://Y0Or4vnADQA.jpg
-photo.23.author: hamamatsu.chiita
-photo.23.commitdate: 2025/3/14
-photo.23.link: ig://C2IiL1jhoEO
-photo.23.tags: mofumofu, portrait, sample, whiskers
-photo.24: cwdc://Y0Or4vnADQB.jpg
-photo.24.author: hamamatsu.chiita
-photo.24.commitdate: 2025/3/14
-photo.24.link: ig://C2IiL1jhoEQ
-photo.24.tags: portrait, sample, whiskers
-photo.25: cwdc://Y_agLAMADQA.jpg
-photo.25.author: hamamatsu.chiita
-photo.25.commitdate: 2024/10/6
-photo.25.link: ig://C7ucU92B8UM
-photo.25.tags: close-up, mofumofu, portrait, sample, whiskers
-photo.26: cwdc://Y_agLAMADQB.jpg
-photo.26.author: hamamatsu.chiita
-photo.26.commitdate: 2024/10/6
-photo.26.link: ig://C7ucU92B8UN
-photo.26.tags: mofumofu, paws, portrait, sample, whiskers
-photo.27: cwdc://Y_agLAMADQC.jpg
+photo.17: cwdc://YZHyCYkADQA.webp
+photo.17.author: tomo3700
+photo.17.commitdate: 2026/12/22
+photo.17.link: ig://ColFQqCBejR
+photo.17.tags: portrait, techitechi, toys
+photo.18: cwdc://YZHyCYkADQB.webp
+photo.18.author: tomo3700
+photo.18.commitdate: 2026/12/22
+photo.18.link: ig://ColFQqCBejQ
+photo.18.tags: portrait, sample, tongue, toys
+photo.19: cwdc://YZHyCYkADQC.webp
+photo.19.author: tomo3700
+photo.19.commitdate: 2026/12/22
+photo.19.link: ig://ColFQqCBejP
+photo.19.tags: paws, portrait, standing, toys
+photo.20: cwdc://YZHyCYkADQD.webp
+photo.20.author: tomo3700
+photo.20.commitdate: 2026/12/22
+photo.20.link: ig://ColFQqCBejO
+photo.20.tags: peek, portrait, tongue, toys
+photo.21: ig://CpYbP_mBUYc/m
+photo.21.author: hamamatsu.chiita
+photo.21.commitdate: 2023/10/24
+photo.21.link: https://www.instagram.com/hamamatsu.chiita/
+photo.21.tags: paws, portrait, sample, wet
+photo.22: ig://Cp-Af-Pvnh0/m
+photo.22.author: daniele.tokyo
+photo.22.commitdate: 2023/10/18
+photo.22.link: https://www.instagram.com/daniele.tokyo/
+photo.22.tags: baby, sample, tree, whiskers
+photo.23: ig://CqaSRZ7PgRs/m
+photo.23.author: kotata_513
+photo.23.commitdate: 2023/6/20
+photo.23.link: https://www.instagram.com/kotata_513/
+photo.23.tags: laying down, paws, portrait, sample, tree
+photo.24: ig://CrvgVRxPpY2/m
+photo.24.author: resapanlove
+photo.24.commitdate: 2023/5/3
+photo.24.link: https://www.instagram.com/resapanlove/
+photo.24.tags: laying down, portrait, sample, white face
+photo.25: ig://Cs2BYj8BQX4/m
+photo.25.author: tomo3700
+photo.25.commitdate: 2023/6/10
+photo.25.link: https://www.instagram.com/tomo3700/
+photo.25.tags: bamboo, portrait, sample, shoots
+photo.26: ig://Cw435sSPnwP/m
+photo.26.author: jas_forever_love
+photo.26.commitdate: 2023/9/24
+photo.26.link: https://www.instagram.com/jas_forever_love/
+photo.26.tags: paws, sample, whiskers
+photo.27: cwdc://Y0Or4vnADQA.jpg
 photo.27.author: hamamatsu.chiita
-photo.27.commitdate: 2024/10/6
-photo.27.link: ig://C7ucU92B8UO
-photo.27.tags: peek, portrait, sample, whiskers
-photo.28: cwdc://Y_agLAMADQD.jpg
+photo.27.commitdate: 2025/3/14
+photo.27.link: ig://C2IiL1jhoEO
+photo.27.tags: mofumofu, portrait, sample, whiskers
+photo.28: cwdc://Y0Or4vnADQB.jpg
 photo.28.author: hamamatsu.chiita
-photo.28.commitdate: 2024/10/6
-photo.28.link: ig://C7ucU92B8UP
-photo.28.tags: baby, mofumofu, portrait, sample, whiskers
-photo.29: cwdc://Y_agLAMADQE.jpg
+photo.28.commitdate: 2025/3/14
+photo.28.link: ig://C2IiL1jhoEQ
+photo.28.tags: portrait, sample, whiskers
+photo.29: cwdc://Y_agLAMADQA.jpg
 photo.29.author: hamamatsu.chiita
 photo.29.commitdate: 2024/10/6
-photo.29.link: ig://C7ucU92B8UQ
-photo.29.tags: baby, close-up, mofumofu, peek, portrait, sample, tree
-photo.30: cwdc://Y_agLAMADQF.jpg
+photo.29.link: ig://C7ucU92B8UM
+photo.29.tags: close-up, mofumofu, portrait, sample, whiskers
+photo.30: cwdc://Y_agLAMADQB.jpg
 photo.30.author: hamamatsu.chiita
 photo.30.commitdate: 2024/10/6
-photo.30.link: ig://C7ucU92B8UR
-photo.30.tags: baby, mofumofu, portrait, sample, smile, tongue, tree
-photo.31: cwdc://Y_agLAMADQG.jpg
+photo.30.link: ig://C7ucU92B8UN
+photo.30.tags: mofumofu, paws, portrait, sample, whiskers
+photo.31: cwdc://Y_agLAMADQC.jpg
 photo.31.author: hamamatsu.chiita
 photo.31.commitdate: 2024/10/6
-photo.31.link: ig://C7ucU92B8US
-photo.31.tags: baby, mofumofu, peek, portrait, sample
-photo.32: cwdc://Y_b-tVHADQA.jpg
-photo.32.author: joy_redpanda
+photo.31.link: ig://C7ucU92B8UO
+photo.31.tags: peek, portrait, sample, whiskers
+photo.32: cwdc://Y_agLAMADQD.jpg
+photo.32.author: hamamatsu.chiita
 photo.32.commitdate: 2024/10/6
-photo.32.link: ig://C7vLmITvJfp
-photo.32.tags: apple time, sample, tail, tree
-photo.33: cwdc://Y_b-tVHADQB.jpg
-photo.33.author: joy_redpanda
+photo.32.link: ig://C7ucU92B8UP
+photo.32.tags: baby, mofumofu, portrait, sample, whiskers
+photo.33: cwdc://Y_agLAMADQE.jpg
+photo.33.author: hamamatsu.chiita
 photo.33.commitdate: 2024/10/6
-photo.33.link: ig://C7vLmITvJfq
-photo.33.tags: apple time, peek, sample
-photo.34: cwdc://Y_b-tVHADQC.jpg
-photo.34.author: joy_redpanda
+photo.33.link: ig://C7ucU92B8UQ
+photo.33.tags: baby, close-up, mofumofu, peek, portrait, sample, tree
+photo.34: cwdc://Y_agLAMADQF.jpg
+photo.34.author: hamamatsu.chiita
 photo.34.commitdate: 2024/10/6
-photo.34.link: ig://C7vLmITvJfr
-photo.34.tags: apple time, bite, sample, tree
-photo.35: cwdc://Y_b-tVHADQD.jpg
-photo.35.author: joy_redpanda
+photo.34.link: ig://C7ucU92B8UR
+photo.34.tags: baby, mofumofu, portrait, sample, smile, tongue, tree
+photo.35: cwdc://Y_agLAMADQG.jpg
+photo.35.author: hamamatsu.chiita
 photo.35.commitdate: 2024/10/6
-photo.35.link: ig://C7vLmITvJfs
-photo.35.tags: apple time, home, sample, tree
-photo.36: cwdc://Y_b-tVHADQE.jpg
+photo.35.link: ig://C7ucU92B8US
+photo.35.tags: baby, mofumofu, peek, portrait, sample
+photo.36: cwdc://Y_b-tVHADQA.jpg
 photo.36.author: joy_redpanda
 photo.36.commitdate: 2024/10/6
-photo.36.link: ig://C7vLmITvJft
-photo.36.tags: laying down, paws, sample, tongue, tree
+photo.36.link: ig://C7vLmITvJfp
+photo.36.tags: apple time, sample, tail, tree
+photo.37: cwdc://Y_b-tVHADQB.jpg
+photo.37.author: joy_redpanda
+photo.37.commitdate: 2024/10/6
+photo.37.link: ig://C7vLmITvJfq
+photo.37.tags: apple time, peek, sample
+photo.38: cwdc://Y_b-tVHADQC.jpg
+photo.38.author: joy_redpanda
+photo.38.commitdate: 2024/10/6
+photo.38.link: ig://C7vLmITvJfr
+photo.38.tags: apple time, bite, sample, tree
+photo.39: cwdc://Y_b-tVHADQD.jpg
+photo.39.author: joy_redpanda
+photo.39.commitdate: 2024/10/6
+photo.39.link: ig://C7vLmITvJfs
+photo.39.tags: apple time, home, sample, tree
+photo.40: cwdc://Y_b-tVHADQE.jpg
+photo.40.author: joy_redpanda
+photo.40.commitdate: 2024/10/6
+photo.40.link: ig://C7vLmITvJft
+photo.40.tags: laying down, paws, sample, tongue, tree
 species: 2
-studbook.id: unknown
 zoo: 316
