@@ -596,31 +596,76 @@ photo.116.author: aami__kaa
 photo.116.commitdate: 2026/8/21
 photo.116.link: ig://CfOt6kUPwv-
 photo.116.tags: home, paws, sample, whiskers
-photo.117: cwdc://YjxllgrADQA.jpg
-photo.117.author: joy_redpanda
-photo.117.commitdate: 2023/11/18
-photo.117.link: ig://Ct5_COFv5Oq
-photo.117.tags: sample, smile, tail
-photo.118: cwdc://YjxllgrADQB.jpg
-photo.118.author: joy_redpanda
-photo.118.commitdate: 2026/8/21
-photo.118.link: ig://Ct5_COFv5Or
-photo.118.tags: apple time, peek, sample, tongue
-photo.119: cwdc://YjxllgrADQC.jpg
-photo.119.author: joy_redpanda
-photo.119.commitdate: 2026/8/21
-photo.119.link: ig://Ct5_COFv5Os
-photo.119.tags: apple time, paws
-photo.120: cwdc://YjxllgrADQD.jpg
-photo.120.author: joy_redpanda
-photo.120.commitdate: 2026/8/21
-photo.120.link: ig://Ct5_COFv5Ot
-photo.120.tags: apple time, paws, tongue, whiskers
-photo.121: cwdc://YjxllgrADQE.jpg
-photo.121.author: joy_redpanda
-photo.121.commitdate: 2026/8/21
-photo.121.link: ig://Ct5_COFv5Ou
-photo.121.tags: bridge, peek, tail
+photo.117: cwdc://YP-2NX2ADQA.jpg
+photo.117.author: akiakiakiko18
+photo.117.commitdate: 2026/12/24
+photo.117.link: ig://CkAnWJrBZu9
+photo.117.tags: bamboo, mofumofu, portrait, sample
+photo.118: cwdc://YP-2NX2ADQB.jpg
+photo.118.author: akiakiakiko18
+photo.118.commitdate: 2026/12/24
+photo.118.link: ig://CkAnWJrBZu-
+photo.118.tags: bamboo, portrait, sample
+photo.119: cwdc://YP-2NX2ADQC.jpg
+photo.119.author: akiakiakiko18
+photo.119.commitdate: 2026/12/24
+photo.119.link: ig://CkAnWJrBZu_
+photo.119.tags: bamboo, bite, paws, portrait, sample
+photo.120: cwdc://YP-2NX2ADQD.jpg
+photo.120.author: akiakiakiko18
+photo.120.commitdate: 2026/12/24
+photo.120.link: ig://CkAnWJrBZvA
+photo.120.tags: bamboo, mofumofu, paws, portrait, sample
+photo.121: cwdc://YP-2NX2ADQE.jpg
+photo.121.author: akiakiakiko18
+photo.121.commitdate: 2026/12/24
+photo.121.link: ig://CkAnWJrBZvB
+photo.121.tags: itchy, paws, portrait, tail
+photo.122: cwdc://YP-2NX2ADQF.jpg
+photo.122.author: akiakiakiko18
+photo.122.commitdate: 2026/12/24
+photo.122.link: ig://CkAnWJrBZvC
+photo.122.tags: mofumofu, peek, portrait, sample, tail
+photo.123: cwdc://YP-2NX2ADQG.jpg
+photo.123.author: akiakiakiko18
+photo.123.commitdate: 2026/12/24
+photo.123.link: ig://CkAnWJrBZvD
+photo.123.tags: distance, portrait, tree
+photo.124: cwdc://YP-2NX2ADQH.jpg
+photo.124.author: akiakiakiko18
+photo.124.commitdate: 2026/12/24
+photo.124.link: ig://CkAnWJrBZvE
+photo.124.tags: portrait, wet
+photo.125: cwdc://YP-2NX2ADQI.jpg
+photo.125.author: akiakiakiko18
+photo.125.commitdate: 2026/12/24
+photo.125.link: ig://CkAnWJrBZvF
+photo.125.tags: portrait, sample, tail, tree
+photo.126: cwdc://YjxllgrADQA.jpg
+photo.126.author: joy_redpanda
+photo.126.commitdate: 2023/11/18
+photo.126.link: ig://Ct5_COFv5Oq
+photo.126.tags: sample, smile, tail
+photo.127: cwdc://YjxllgrADQB.jpg
+photo.127.author: joy_redpanda
+photo.127.commitdate: 2026/8/21
+photo.127.link: ig://Ct5_COFv5Or
+photo.127.tags: apple time, peek, sample, tongue
+photo.128: cwdc://YjxllgrADQC.jpg
+photo.128.author: joy_redpanda
+photo.128.commitdate: 2026/8/21
+photo.128.link: ig://Ct5_COFv5Os
+photo.128.tags: apple time, paws
+photo.129: cwdc://YjxllgrADQD.jpg
+photo.129.author: joy_redpanda
+photo.129.commitdate: 2026/8/21
+photo.129.link: ig://Ct5_COFv5Ot
+photo.129.tags: apple time, paws, tongue, whiskers
+photo.130: cwdc://YjxllgrADQE.jpg
+photo.130.author: joy_redpanda
+photo.130.commitdate: 2026/8/21
+photo.130.link: ig://Ct5_COFv5Ou
+photo.130.tags: bridge, peek, tail
 species: 2
 studbook.id: 15133
 zoo: 63
