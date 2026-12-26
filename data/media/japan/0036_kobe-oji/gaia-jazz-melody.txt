@@ -2,11 +2,19 @@
 _id: media.36.gaia-jazz-melody
 commitdate: 2026/12/26
 panda.tags: 165, 166, 167
-photo.1: cwdc://Zn2g-TMADQC.jpg
-photo.1.author: tomo3700
+photo.1: cwdc://Y20dS2WADQA.jpg
+photo.1.author: falcon_tenor
 photo.1.commitdate: 2026/12/26
-photo.1.link: ig://DP8cunWDzb_
-photo.1.tags: paws, playing, portrait, siblings, tail, twins 
-photo.1.tags.165.coordinates: 675, 355
-photo.1.tags.166.coordinates: 150, 370
-photo.1.tags.167.coordinates: 330, 355
+photo.1.link: ig://C3ba447B-gy
+photo.1.tags: father's day, family, siblings, tree, twins
+photo.1.tags.165.coordinates: -1, -1
+photo.1.tags.166.coordinates: -1, -1
+photo.1.tags.167.coordinates: -1, -1
+photo.2: cwdc://Zn2g-TMADQC.jpg
+photo.2.author: tomo3700
+photo.2.commitdate: 2026/12/26
+photo.2.link: ig://DP8cunWDzb_
+photo.2.tags: paws, playing, portrait, siblings, tail, twins
+photo.2.tags.165.coordinates: 675, 355
+photo.2.tags.166.coordinates: 150, 370
+photo.2.tags.167.coordinates: 330, 355
