@@ -10,11 +10,27 @@ photo.1.tags: family, mofumofu, siblings, twins
 photo.1.tags.111.coordinates: 340, 240
 photo.1.tags.166.coordinates: 675, 235
 photo.1.tags.167.coordinates: 275, 400
-photo.2: ig://B1tcK1ABHGs/l
+photo.2: cwdc://WzYf2ugADQA.jpg
 photo.2.author: i.satosato
 photo.2.commitdate: 2019/8/31
-photo.2.link: https://www.instagram.com/i.satosato/
-photo.2.tags: family, twins
+photo.2.link: ig://B1tcK1ABHGs
+photo.2.tags: family, portrait, sample, siblings, twins
 photo.2.tags.111.coordinates: 155, 570
 photo.2.tags.166.coordinates: 875, 440
 photo.2.tags.167.coordinates: 460, 535
+photo.3: cwdc://XwrpWzxADQA.jpg
+photo.3.author: tomo3700
+photo.3.commitdate: 2026/12/26
+photo.3.link: ig://CUXA63ov0hL
+photo.3.tags: mother's day, playing, siblings, twins
+photo.3.tags.111.coordinates: -1, -1
+photo.3.tags.166.coordinates: -1, -1
+photo.3.tags.167.coordinates: -1, -1
+photo.4: cwdc://Yo1ir9bADQB.jpg
+photo.4.author: tomo3700
+photo.4.commitdate: 2026/12/26
+photo.4.link: ig://Cwb9lcdrEvb
+photo.4.tags: family, mother's day, siblings, tree, twins
+photo.4.tags.111.coordinates: -1, -1
+photo.4.tags.166.coordinates: -1, -1
+photo.4.tags.167.coordinates: -1, -1
