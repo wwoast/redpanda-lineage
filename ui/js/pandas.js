@@ -1412,7 +1412,6 @@ function locationZoo(animal) {
 // corresponding animal photo.
 function locatorToPhoto(locator) {
   const parts = locator.split(".");
-  const photo_index = parseInt(parts[parts.length - 1]);
   // Given the entity type, convert to the proper media/panda/zoo
   const entity_type = parts[0];
   let entity_id = undefined;
@@ -1430,6 +1429,8 @@ function locatorToPhoto(locator) {
     entity = graphId(entity_id);
   }
   // Get the photo for this entity
+  // if its a new entity, any photo we pick is new so choose a random index
+  const photo_index = parseInt(parts[parts.length - 1]) ?? Math.floor(Math.random() * entity.photos.length);
   // Turn the natural number index to an array index
   const choice = entity.photos[photo_index - 1];
   const desired = {
