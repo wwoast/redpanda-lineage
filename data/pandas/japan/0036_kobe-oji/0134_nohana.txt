@@ -1647,56 +1647,61 @@ photo.326.author: otogami76
 photo.326.commitdate: 2026/12/22
 photo.326.link: ig://Cxh0P4yv8ZY
 photo.326.tags: home, sample, smile, whiskers
-photo.327: cwdc://Y2IYsa6ADQE.jpg
-photo.327.author: otogami76
-photo.327.commitdate: 2026/11/29
-photo.327.link: ig://C3FYlrNPeRQ
-photo.327.tags: apple time, keeper, paws, peek, sample, whiskers
-photo.328: cwdc://Y4Ybdo1ADQF.jpg
+photo.327: cwdc://YzT6LudADQC.jpg
+photo.327.author: i.satosato
+photo.327.commitdate: 2026/12/27
+photo.327.link: ig://C1rJVU-vZct
+photo.327.tags: apple time, sample, standing
+photo.328: cwdc://Y2IYsa6ADQE.jpg
 photo.328.author: otogami76
 photo.328.commitdate: 2026/11/29
-photo.328.link: ig://C4NZ-SKvQzp
-photo.328.tags: distance, door, tail
-photo.329: cwdc://Y4Ybdo1ADQG.jpg
+photo.328.link: ig://C3FYlrNPeRQ
+photo.328.tags: apple time, keeper, paws, peek, sample, whiskers
+photo.329: cwdc://Y4Ybdo1ADQF.jpg
 photo.329.author: otogami76
 photo.329.commitdate: 2026/11/29
-photo.329.link: ig://C4NZ-SKvQzr
-photo.329.tags: keeper, paws, sample, whiskers
-photo.330: cwdc://Y4Ybdo1ADQH.jpg
+photo.329.link: ig://C4NZ-SKvQzp
+photo.329.tags: distance, door, tail
+photo.330: cwdc://Y4Ybdo1ADQG.jpg
 photo.330.author: otogami76
 photo.330.commitdate: 2026/11/29
-photo.330.link: ig://C4NZ-SKvQzs
-photo.330.tags: keeper, paws, tongue
-photo.331: cwdc://Y4iaqIAADQA.webp
-photo.331.author: chankunvv
-photo.331.commitdate: 2026/12/22
-photo.331.link: ig://C4SZkhwPlAx
-photo.331.tags: bamboo, bite, portrait, sample, whiskers
-photo.332: cwdc://ZICUn4sADQo.jpg
-photo.332.author: i.satosato
-photo.332.commitdate: 2026/11/29
-photo.332.link: ig://DACWjaGBvrM
-photo.332.tags: peek, sample, tree
-photo.333: cwdc://ZICUn4sADQp.jpg
+photo.330.link: ig://C4NZ-SKvQzr
+photo.330.tags: keeper, paws, sample, whiskers
+photo.331: cwdc://Y4Ybdo1ADQH.jpg
+photo.331.author: otogami76
+photo.331.commitdate: 2026/11/29
+photo.331.link: ig://C4NZ-SKvQzs
+photo.331.tags: keeper, paws, tongue
+photo.332: cwdc://Y4iaqIAADQA.webp
+photo.332.author: chankunvv
+photo.332.commitdate: 2026/12/22
+photo.332.link: ig://C4SZkhwPlAx
+photo.332.tags: bamboo, bite, portrait, sample, whiskers
+photo.333: cwdc://ZICUn4sADQo.jpg
 photo.333.author: i.satosato
 photo.333.commitdate: 2026/11/29
-photo.333.link: ig://DACWjaGBvrN
-photo.333.tags: peek, tree
-photo.334: cwdc://ZICUn4sADQq.jpg
+photo.333.link: ig://DACWjaGBvrM
+photo.333.tags: peek, sample, tree
+photo.334: cwdc://ZICUn4sADQp.jpg
 photo.334.author: i.satosato
 photo.334.commitdate: 2026/11/29
-photo.334.link: ig://DACWjaGBvrO
-photo.334.tags: mofumofu, peek, sample, tongue, tree, whiskers
-photo.335: cwdc://ZIUZee7ADQA.jpg
+photo.334.link: ig://DACWjaGBvrN
+photo.334.tags: peek, tree
+photo.335: cwdc://ZICUn4sADQq.jpg
 photo.335.author: i.satosato
-photo.335.commitdate: 2026/12/22
-photo.335.link: ig://DALY-tNyWdY
-photo.335.tags: peek, tree
-photo.336: cwdc://aDlbk_YI6YA.png
-photo.336.author: washimumu
-photo.336.commitdate: 2026/11/28
-photo.336.link: https://www.instagram.com/washimumu
-photo.336.tags: peek, whiskers
+photo.335.commitdate: 2026/11/29
+photo.335.link: ig://DACWjaGBvrO
+photo.335.tags: mofumofu, peek, sample, tongue, tree, whiskers
+photo.336: cwdc://ZIUZee7ADQA.jpg
+photo.336.author: i.satosato
+photo.336.commitdate: 2026/12/22
+photo.336.link: ig://DALY-tNyWdY
+photo.336.tags: peek, tree
+photo.337: cwdc://aDlbk_YI6YA.png
+photo.337.author: washimumu
+photo.337.commitdate: 2026/11/28
+photo.337.link: https://www.instagram.com/washimumu
+photo.337.tags: peek, whiskers
 species: 2
 studbook.id: 1789
 zoo: 36

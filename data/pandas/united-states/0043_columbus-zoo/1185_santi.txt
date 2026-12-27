@@ -139,10 +139,15 @@ photo.25.author: rossifari
 photo.25.commitdate: 2026/8/27
 photo.25.link: ig://CyLtQ6Xgx_U
 photo.25.tags: sample, tongue, whiskers
-photo.26: cwdc://aDzNYxnADQA.jpg
-photo.26.author: nusserator
-photo.26.commitdate: 2026/9/30
-photo.26.link: https://www.instagram.com/nusserator
-photo.26.tags: home, keeper, sample, tail, whiskers
+photo.26: cwdc://Yvak9wBADQA.jpg
+photo.26.author: columbuszoo
+photo.26.commitdate: 2026/12/27
+photo.26.link: ig://CzueuVwuOk-
+photo.26.tags: paws, sample, tree
+photo.27: cwdc://aDzNYxnADQA.jpg
+photo.27.author: nusserator
+photo.27.commitdate: 2026/9/30
+photo.27.link: https://www.instagram.com/nusserator
+photo.27.tags: home, keeper, sample, tail, whiskers
 species: 2
 zoo: 43

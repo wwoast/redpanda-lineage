@@ -1737,61 +1737,66 @@ photo.344.author: hamamatsu.chiita
 photo.344.commitdate: 2026/5/24
 photo.344.link: ig://CyePorih4Ex
 photo.344.tags: close-up, portrait, sample, whiskers
-photo.345: cwdc://Y74sVhbADQC.jpg
-photo.345.author: leonard_redmof
-photo.345.commitdate: 2026/5/25
-photo.345.link: ig://C59iaOdyvW8
-photo.345.tags: apple time, lips, paws, peek, portrait
-photo.346: cwdc://ZIouGIqADQF.jpg
-photo.346.author: tomo3700
-photo.346.commitdate: 2026/2/16
-photo.346.link: ig://DAVjSiFSMgL
-photo.346.tags: paws, playing, portrait, sample, tail
-photo.347: cwdc://ZIouGIqADQG.jpg
+photo.345: cwdc://Y7m9SW1ADQA.jpg
+photo.345.author: tomo3700
+photo.345.commitdate: 2026/12/27
+photo.345.link: ig://C50q4pKvPYE
+photo.345.tags: bridge, portrait, sample, smile, tail
+photo.346: cwdc://Y74sVhbADQC.jpg
+photo.346.author: leonard_redmof
+photo.346.commitdate: 2026/5/25
+photo.346.link: ig://C59iaOdyvW8
+photo.346.tags: apple time, lips, paws, peek, portrait
+photo.347: cwdc://ZIouGIqADQF.jpg
 photo.347.author: tomo3700
 photo.347.commitdate: 2026/2/16
-photo.347.link: ig://DAVjSiFSMgM
-photo.347.tags: bridge, climb, paws, portrait, sample, tail
-photo.348: cwdc://ZIouGIqADQH.jpg
+photo.347.link: ig://DAVjSiFSMgL
+photo.347.tags: paws, playing, portrait, sample, tail
+photo.348: cwdc://ZIouGIqADQG.jpg
 photo.348.author: tomo3700
 photo.348.commitdate: 2026/2/16
-photo.348.link: ig://DAVjSiFSMgN
-photo.348.tags: climb, paws, portrait, sample
-photo.349: cwdc://ZIouGIqADQI.jpg
+photo.348.link: ig://DAVjSiFSMgM
+photo.348.tags: bridge, climb, paws, portrait, sample, tail
+photo.349: cwdc://ZIouGIqADQH.jpg
 photo.349.author: tomo3700
 photo.349.commitdate: 2026/2/16
-photo.349.link: ig://DAVjSiFSMgO
-photo.349.tags: climb, portrait
-photo.350: cwdc://ZIouGIqADQJ.jpg
+photo.349.link: ig://DAVjSiFSMgN
+photo.349.tags: climb, paws, portrait, sample
+photo.350: cwdc://ZIouGIqADQI.jpg
 photo.350.author: tomo3700
 photo.350.commitdate: 2026/2/16
-photo.350.link: ig://DAVjSiFSMgP
-photo.350.tags: bridge, climb, portrait, sample, tail
-photo.351: cwdc://ZIouGIqADQK.jpg
+photo.350.link: ig://DAVjSiFSMgO
+photo.350.tags: climb, portrait
+photo.351: cwdc://ZIouGIqADQJ.jpg
 photo.351.author: tomo3700
 photo.351.commitdate: 2026/2/16
-photo.351.link: ig://DAVjSiFSMgQ
-photo.351.tags: paws, portrait, sample, tail
-photo.352: cwdc://ZIouGIqADQL.jpg
+photo.351.link: ig://DAVjSiFSMgP
+photo.351.tags: bridge, climb, portrait, sample, tail
+photo.352: cwdc://ZIouGIqADQK.jpg
 photo.352.author: tomo3700
 photo.352.commitdate: 2026/2/16
-photo.352.link: ig://DAVjSiFSMgR
-photo.352.tags: climb, portrait, tail
-photo.353: cwdc://ZLnnrU5ADQB.jpg
-photo.353.author: na.mo.pan
-photo.353.commitdate: 2026/5/25
-photo.353.link: ig://DB1AFIMyD9h
-photo.353.tags: portrait, sample, tongue, whiskers
-photo.354: cwdc://ZxcVrxJADQA.jpg
-photo.354.author: tomo3700
-photo.354.commitdate: 2026/2/16
-photo.354.link: ig://DUvXFWUj4sE
-photo.354.tags: apple time, dish, paws, portrait, sample, smile, whiskers
-photo.355: cwdc://Z5Vt0q7ADQA.jpg
-photo.355.author: wumpwoast
-photo.355.commitdate: 2026/5/25
-photo.355.link: ig://DYsDJzNyA_H
-photo.355.tags: paws, peek, portrait, whiskers
+photo.352.link: ig://DAVjSiFSMgQ
+photo.352.tags: paws, portrait, sample, tail
+photo.353: cwdc://ZIouGIqADQL.jpg
+photo.353.author: tomo3700
+photo.353.commitdate: 2026/2/16
+photo.353.link: ig://DAVjSiFSMgR
+photo.353.tags: climb, portrait, tail
+photo.354: cwdc://ZLnnrU5ADQB.jpg
+photo.354.author: na.mo.pan
+photo.354.commitdate: 2026/5/25
+photo.354.link: ig://DB1AFIMyD9h
+photo.354.tags: portrait, sample, tongue, whiskers
+photo.355: cwdc://ZxcVrxJADQA.jpg
+photo.355.author: tomo3700
+photo.355.commitdate: 2026/2/16
+photo.355.link: ig://DUvXFWUj4sE
+photo.355.tags: apple time, dish, paws, portrait, sample, smile, whiskers
+photo.356: cwdc://Z5Vt0q7ADQA.jpg
+photo.356.author: wumpwoast
+photo.356.commitdate: 2026/5/25
+photo.356.link: ig://DYsDJzNyA_H
+photo.356.tags: paws, peek, portrait, whiskers
 species: 2
 studbook.id: 0672
 zoo: 13
