@@ -1430,7 +1430,8 @@ function locatorToPhoto(locator) {
   }
   // Get the photo for this entity
   // if its a new entity, any photo we pick is new so choose a random index
-  const photo_index = parseInt(parts[parts.length - 1]) ?? Math.floor(Math.random() * entity.photos.length);
+  const locator_photo_index = parseInt(parts[parts.length - 1]);
+  const photo_index = isNaN(locator_photo_index) ? Math.floor(Math.random() * entity.photos.length) : locator_photo_index;
   // Turn the natural number index to an array index
   const choice = entity.photos[photo_index - 1];
   const desired = {
