@@ -21,21 +21,41 @@ photo.1.author: miis_98
 photo.1.commitdate: 2018/7/26
 photo.1.link: ig://Bh8P0uOlcEB
 photo.1.tags: eye, old, portrait, profile, sample, tail
-photo.2: ig://Bj8351WFAb_/m
-photo.2.author: makimaru18
-photo.2.commitdate: 2018/7/26
-photo.2.link: https://www.instagram.com/makimaru18/
-photo.2.tags: eye, old
-photo.3: ig://Bn4qXNdlXoT/m
-photo.3.author: kipekaila
-photo.3.commitdate: 2018/9/22
-photo.3.link: https://www.instagram.com/kipekaila/
-photo.3.tags: ear, eye, old
-photo.4: ig://BqasbS5n_EB/m
-photo.4.author: joy_redpanda
-photo.4.commitdate: 2021/11/10
-photo.4.link: https://www.instagram.com/joy_redpanda/
-photo.4.tags: ear, old, bamboo, portrait
+photo.2: cwdc://WL2HKg9ADQB.jpg
+photo.2.author: miis_98
+photo.2.commitdate: 2026/12/28
+photo.2.link: ig://Bh8P0uOlcEC
+photo.2.tags: ear, eye, paws, portrait, sample, wet
+photo.3: cwdc://WP3XUvMADQA.jpg
+photo.3.author: makimaru18
+photo.3.commitdate: 2018/7/26
+photo.3.link: ig://Bj8351WFAb_
+photo.3.tags: ear, eye, old, portrait, sample, smile, whiskers
+photo.4: cwdc://WP3XUvMADQB.jpg
+photo.4.author: makimaru18
+photo.4.commitdate: 2026/12/28
+photo.4.link: ig://Bj8351WFAcA
+photo.4.tags: eye, paws, peek, portrait, sample
+photo.5: cwdc://WP3XUvMADQC.jpg
+photo.5.author: makimaru18
+photo.5.commitdate: 2026/12/28
+photo.5.link: ig://Bj8351WFAcB
+photo.5.tags: door, eye, mofumofu, portrait, sample
+photo.6: cwdc://WXu8PfbADQA.jpg
+photo.6.author: kipekaila
+photo.6.commitdate: 2018/9/22
+photo.6.link: ig://Bn4qXNdlXoT
+photo.6.tags: ear, eye, old, paws, sample
+photo.7: cwdc://WczAXqTADQA.jpg
+photo.7.author: joy_redpanda
+photo.7.commitdate: 2021/11/10
+photo.7.link: ig://BqasbS5n_EB
+photo.7.tags: bamboo, ear, old, portrait
+photo.8: cwdc://WczAXqTADQB.jpg
+photo.8.author: joy_redpanda
+photo.8.commitdate: 2026/12/28
+photo.8.link: ig://BqasbS5n_EC
+photo.8.tags: bamboo, ear, old, portrait
 species: 2
 studbook.id: 9998
 zoo: 46
