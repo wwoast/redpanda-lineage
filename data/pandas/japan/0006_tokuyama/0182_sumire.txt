@@ -55,10 +55,11 @@ photo.8.author: kamio2011
 photo.8.commitdate: 2018/7/24
 photo.8.link: ig://BkUsFqnhbLk
 photo.8.tags: sample, smile, tongue, whiskers
-photo.9: ig://BqcQJ8plA9F/m
+photo.9: cwdc://Wc2H09zADQC.jpg
 photo.9.author: makimaru18
 photo.9.commitdate: 2018/11/21
-photo.9.link: https://www.instagram.com/makimaru18/
+photo.9.link: ig://BqcQJ8plA9F
+photo.9.tags: ear, peek, portrait, sample, whiskers
 photo.10: cwdc://Wc2H09zADQB.jpg
 photo.10.author: makimaru18
 photo.10.commitdate: 2026/12/28
