@@ -15,180 +15,510 @@ language.order: ja, en
 litter: 181
 location.1: zoo.31, 2014/7/11
 location.2: zoo.6, 2018/5/9
-photo.1: ig://BVhkFXMBJEE/m
+photo.1: cwdc://VzAvry4ADQA.jpg
 photo.1.author: meiki.0331km
 photo.1.commitdate: 2018/7/24
-photo.1.link: https://www.instagram.com/meiki.0331km/
-photo.1.tags: tail
-photo.2: ig://BbLq29ajVOP/m
+photo.1.link: ig://BVhkFXMBJEE
+photo.1.tags: bridge, tail
+photo.2: cwdc://V-U9O_VADQA.jpg
 photo.2.author: okuma96
 photo.2.commitdate: 2018/7/24
-photo.2.link: https://www.instagram.com/okuma96/
-photo.2.tags: itchy
-photo.3: ig://Bfa_AYVj1La/m
+photo.2.link: ig://BbLq29ajVOP
+photo.2.tags: itchy, paws, portrait
+photo.3: cwdc://WGzlh1LADQA.jpg
 photo.3.author: tak_grouses
 photo.3.commitdate: 2018/7/24
-photo.3.link: https://www.instagram.com/tak_grouses/
-photo.3.tags: tree
-photo.4: ig://BkUsFqnhbLk/m
-photo.4.author: kamio2011
-photo.4.commitdate: 2018/7/24
-photo.4.link: https://www.instagram.com/kamio2011/
-photo.4.tags: smile, tongue
-photo.5: ig://BqcQJ8plA9F/m
-photo.5.author: makimaru18
-photo.5.commitdate: 2018/11/21
-photo.5.link: https://www.instagram.com/makimaru18/
-photo.6: ig://BqoMadHlC64/m
-photo.6.author: perie1027vivi
-photo.6.commitdate: 2020/5/23
-photo.6.link: https://www.instagram.com/perie1027vivi/
-photo.6.tags: apple time, paws, portrait
-photo.7: ig://BsI14xhls45/m
-photo.7.author: animal_love_us
-photo.7.commitdate: 2020/2/3
-photo.7.link: https://www.instagram.com/animal_love_us/
-photo.7.tags: bamboo, portrait, tongue
-photo.8: ig://Bxx6wczlDOS/m
-photo.8.author: kipekaila
-photo.8.commitdate: 2019/5/29
-photo.8.link: https://www.instagram.com/kipekaila/
-photo.8.tags: apple time
-photo.9: ig://B3luQunhunI/m
-photo.9.author: kmasahon
-photo.9.commitdate: 2019/10/15
-photo.9.link: https://www.instagram.com/kmasahon/
-photo.9.tags: paws, smile
-photo.10: cwdc://W-qAJrmADQA.jpg
-photo.10.author: kojikoji2011
-photo.10.commitdate: 2022/8/26
-photo.10.link: ig://B7WMUTjFV9x
-photo.10.tags: portrait, profile, sample
-photo.11: ig://B-mra3NFZTF/m
-photo.11.author: kojikoji2011
-photo.11.commitdate: 2022/8/26
-photo.11.link: https://www.instagram.com/kojikoji2011/
-photo.11.tags: apple time, close-up, paws, portrait, sample, window
-photo.12: ig://CErfB4iF-Vi/m
-photo.12.author: kojikoji2011
-photo.12.commitdate: 2022/8/26
-photo.12.link: https://www.instagram.com/kojikoji2011/
-photo.12.tags: laying down, nose, sleeping
-photo.13: ig://CGIMgTpFCmc/m
-photo.13.author: kojikoji2011
-photo.13.commitdate: 2022/8/26
-photo.13.link: https://www.instagram.com/kojikoji2011/
-photo.13.tags: lips, peek, sample, whiskers
-photo.14: ig://CHDKJHwBvJz/m
-photo.14.author: kojikoji2011
-photo.14.commitdate: 2022/8/26
-photo.14.link: https://www.instagram.com/kojikoji2011/
-photo.14.tags: ear, portrait, sample
-photo.15: ig://CHX2I_1hDlb/m
-photo.15.author: kojikoji2011
-photo.15.commitdate: 2021/11/11
-photo.15.link: https://www.instagram.com/kojikoji2011/
-photo.15.tags: bamboo, blink, paws, portrait
-photo.16: ig://CJJU2jihAUH/m
-photo.16.author: kojikoji2011
-photo.16.commitdate: 2022/8/26
-photo.16.link: https://www.instagram.com/kojikoji2011/
-photo.16.tags: bamboo, bite, portrait, sample, tongue
-photo.17: ig://CJfpYOaByT-/m
-photo.17.author: kojikoji2011
-photo.17.commitdate: 2021/6/7
-photo.17.link: https://www.instagram.com/kojikoji2011/
-photo.17.tags: close-up, portrait, tongue
-photo.18: ig://CKwRtjNBHnW/m
-photo.18.author: kojikoji2011
-photo.18.commitdate: 2021/6/7
-photo.18.link: https://www.instagram.com/kojikoji2011/
-photo.18.tags: bamboo, paws, portrait, smile
-photo.19: ig://CMEdEp6BKfM/m
+photo.3.link: ig://Bfa_AYVj1La
+photo.3.tags: portrait, tree
+photo.4: cwdc://WGzlh1LADQB.jpg
+photo.4.author: tak_grouses
+photo.4.commitdate: 2026/12/28
+photo.4.link: ig://Bfa_AYVj1Lb
+photo.4.tags: portrait, tree
+photo.5: cwdc://WGzlh1LADQC.jpg
+photo.5.author: tak_grouses
+photo.5.commitdate: 2026/12/28
+photo.5.link: ig://Bfa_AYVj1Lc
+photo.5.tags: peek, portrait, tree
+photo.6: cwdc://WGzlh1LADQD.jpg
+photo.6.author: tak_grouses
+photo.6.commitdate: 2026/12/28
+photo.6.link: ig://Bfa_AYVj1Ld
+photo.6.tags: paws, portrait, tree
+photo.7: cwdc://WGzlh1LADQE.jpg
+photo.7.author: tak_grouses
+photo.7.commitdate: 2026/12/28
+photo.7.link: ig://Bfa_AYVj1Le
+photo.7.tags: bridge, peek, portrait
+photo.8: cwdc://WQm_sZvADQA.jpg
+photo.8.author: kamio2011
+photo.8.commitdate: 2018/7/24
+photo.8.link: ig://BkUsFqnhbLk
+photo.8.tags: sample, smile, tongue, whiskers
+photo.9: ig://BqcQJ8plA9F/m
+photo.9.author: makimaru18
+photo.9.commitdate: 2018/11/21
+photo.9.link: https://www.instagram.com/makimaru18/
+photo.10: cwdc://Wc2H09zADQB.jpg
+photo.10.author: makimaru18
+photo.10.commitdate: 2026/12/28
+photo.10.link: ig://BqcQJ8plA9H
+photo.10.tags: paws, portrait, sample, whiskers
+photo.11: cwdc://WdOAV-vADQA.jpg
+photo.11.author: perie1027vivi
+photo.11.commitdate: 2020/5/23
+photo.11.link: ig://BqoMadHlC64
+photo.11.tags: apple time, paws, portrait, sample, standing
+photo.12: cwdc://WdOAV-vADQB.jpg
+photo.12.author: perie1027vivi
+photo.12.commitdate: 2026/12/28
+photo.12.link: ig://BqoMadHlC65
+photo.12.tags: apple time, paws, portrait, sample, standing
+photo.13: cwdc://WdOAV-vADQC.jpg
+photo.13.author: perie1027vivi
+photo.13.commitdate: 2026/12/28
+photo.13.link: ig://BqoMadHlC66
+photo.13.tags: paws, portrait, sample, tail
+photo.14: cwdc://WdOAV-vADQD.jpg
+photo.14.author: perie1027vivi
+photo.14.commitdate: 2026/12/28
+photo.14.link: ig://BqoMadHlC67
+photo.14.tags: close-up, paws, portrait, sample, whiskers
+photo.15: cwdc://WgPTSnjADQA.jpg
+photo.15.author: animal_love_us
+photo.15.commitdate: 2020/2/3
+photo.15.link: ig://BsI14xhls45
+photo.15.tags: bamboo, peek, portrait, tongue
+photo.16: cwdc://Wqr6ceJADQE.jpg
+photo.16.author: daniele.tokyo
+photo.16.commitdate: 2026/12/28
+photo.16.link: ig://BxXJds0lYT7
+photo.16.tags: close-up, ear, lips, mofumofu, portrait, sample, whiskers
+photo.17: cwdc://WrhdB-HADQA.jpg
+photo.17.author: kipekaila
+photo.17.commitdate: 2019/5/29
+photo.17.link: ig://Bxx6wczlDOS
+photo.17.tags: apple time, ear, lips, sample, whiskers
+photo.18: cwdc://W3JEChvADQA.jpg
+photo.18.author: kmasahon
+photo.18.commitdate: 2019/10/15
+photo.18.link: ig://B3luQunhunI
+photo.18.tags: paws, sample, smile
+photo.19: cwdc://W-qAJrmADQA.jpg
 photo.19.author: kojikoji2011
-photo.19.commitdate: 2021/6/7
-photo.19.link: https://www.instagram.com/kojikoji2011/
-photo.19.tags: peek
-photo.20: ig://CMWzWNehhe5/m
+photo.19.commitdate: 2022/8/26
+photo.19.link: ig://B7WMUTjFV9x
+photo.19.tags: portrait, profile, sample
+photo.20: cwdc://XFK-Wy6ADQA.jpg
 photo.20.author: kojikoji2011
-photo.20.commitdate: 2021/6/7
-photo.20.link: https://www.instagram.com/kojikoji2011/
-photo.20.tags: lips, portrait, smile, tongue
-photo.21: ig://CPSszoghXK7/m
+photo.20.commitdate: 2022/8/26
+photo.20.link: ig://B-mra3NFZTF
+photo.20.tags: apple time, close-up, paws, portrait, sample, window
+photo.21: cwdc://XFK-Wy6ADQB.jpg
 photo.21.author: kojikoji2011
-photo.21.commitdate: 2021/6/7
-photo.21.link: https://www.instagram.com/kojikoji2011/
-photo.21.tags: peek
-photo.22: ig://CROYQyzBiWP/m
+photo.21.commitdate: 2026/12/28
+photo.21.link: ig://B-mra3NFZTG
+photo.21.tags: apple time, close-up, paws, portrait, window
+photo.22: cwdc://XRUlk1kADQD.jpg
 photo.22.author: kojikoji2011
-photo.22.commitdate: 2021/7/13
-photo.22.link: https://www.instagram.com/kojikoji2011/
-photo.22.tags: bamboo, bite, close-up, mofumofu
-photo.23: ig://CRglOdPh4Cv/m
+photo.22.commitdate: 2022/8/26
+photo.22.link: ig://CErfB4iF-Vi
+photo.22.tags: blink, laying down, nose, portrait, sleeping
+photo.23: cwdc://XUOAhryADQG.jpg
 photo.23.author: kojikoji2011
-photo.23.commitdate: 2021/8/2
-photo.23.link: https://www.instagram.com/kojikoji2011/
-photo.23.tags: bamboo, peek, portrait
-photo.24: ig://CUZgKRWBThk/m
+photo.23.commitdate: 2022/8/26
+photo.23.link: ig://CGIMgTpFCmc
+photo.23.tags: lips, peek, sample, whiskers
+photo.24: cwdc://XWD7zUAADQJ.jpg
 photo.24.author: kojikoji2011
-photo.24.commitdate: 2021/10/9
-photo.24.link: https://www.instagram.com/kojikoji2011/
-photo.24.tags: portrait, smile, whiskers
-photo.25: ig://CXLlb-wBfW0/m
-photo.25.author: makimaru18
-photo.25.commitdate: 2021/12/30
-photo.25.link: https://www.instagram.com/makimaru18/
-photo.25.tags: portrait, whiskers
-photo.26: ig://CemSaY4Bz3P/m
-photo.26.author: hamamatsu.chiita
-photo.26.commitdate: 2022/6/21
-photo.26.link: https://www.instagram.com/hamamatsu.chiita/
-photo.26.tags: close-up, portrait, sample, smile, tongue, whiskers
-photo.27: ig://Cg1yWYfPUr0/m
+photo.24.commitdate: 2022/8/26
+photo.24.link: ig://CHDKJHwBvJz
+photo.24.tags: ear, portrait, sample, whiskers
+photo.25: cwdc://XWD7zUAADQH.jpg
+photo.25.author: kojikoji2011
+photo.25.commitdate: 2026/12/28
+photo.25.link: ig://CHDKJHwBvJ1
+photo.25.tags: portrait, sample
+photo.26: cwdc://XWD7zUAADQI.jpg
+photo.26.author: kojikoji2011
+photo.26.commitdate: 2026/12/28
+photo.26.link: ig://CHDKJHwBvJ2
+photo.26.tags: peek, portrait, sample, whiskers
+photo.27: cwdc://XWtTzELADQK.jpg
 photo.27.author: kojikoji2011
-photo.27.commitdate: 2022/8/5
-photo.27.link: https://www.instagram.com/kojikoji2011/
-photo.27.tags: lips, portrait, sample, whiskers
-photo.28: ig://CiXd4-xJPi1/m
+photo.27.commitdate: 2021/11/11
+photo.27.link: ig://CHX2I_1hDlb
+photo.27.tags: bamboo, blink, itchy, paws, portrait
+photo.28: cwdc://XaQROLlADQP.jpg
 photo.28.author: kojikoji2011
-photo.28.commitdate: 2022/10/7
-photo.28.link: https://www.instagram.com/kojikoji2011/
-photo.28.tags: apple time, paws, portrait, sample, smile, whiskers
-photo.29: ig://CirkGzsvNcf/m
+photo.28.commitdate: 2022/8/26
+photo.28.link: ig://CJJU2jihAUH
+photo.28.tags: bamboo, bite, ear, portrait, sample, tongue, whiskers
+photo.29: cwdc://XaQROLlADQQ.jpg
 photo.29.author: kojikoji2011
-photo.29.commitdate: 2022/10/13
-photo.29.link: https://www.instagram.com/kojikoji2011/
-photo.29.tags: blink, portrait, sample, tongue
-photo.30: ig://ClV1pp_P12A/m
-photo.30.author: daniele.tokyo
-photo.30.commitdate: 2023/1/20
-photo.30.link: https://www.instagram.com/daniele.tokyo/
-photo.30.tags: sample, tree, whiskers
-photo.31: ig://CmBq8PVvx_T/m
-photo.31.author: re_ichimaru
-photo.31.commitdate: 2023/3/11
-photo.31.link: https://www.instagram.com/re_ichimaru/
-photo.31.tags: portrait, sample, smile
-photo.32: ig://Cmok02bPrkk/m
+photo.29.commitdate: 2026/12/28
+photo.29.link: ig://CJJU2jihAUI
+photo.29.tags: bamboo, ear, portrait, sample, whiskers
+photo.30: cwdc://XaQROLlADQR.jpg
+photo.30.author: kojikoji2011
+photo.30.commitdate: 2026/12/28
+photo.30.link: ig://CJJU2jihAUJ
+photo.30.tags: ear, portrait, sample, smile
+photo.31: cwdc://Xa86RhUADQO.jpg
+photo.31.author: kojikoji2011
+photo.31.commitdate: 2021/6/7
+photo.31.link: ig://CJfpYOaByT-
+photo.31.tags: close-up, portrait, sample, tongue, whiskers
+photo.32: cwdc://XdeK8K6ADQS.jpg
 photo.32.author: kojikoji2011
-photo.32.commitdate: 2023/3/9
-photo.32.link: https://www.instagram.com/kojikoji2011/
-photo.32.tags: lips, portrait, sample, tree
-photo.33: ig://Cof3e75B3sj/m
-photo.33.author: hamamatsu.chiita
-photo.33.commitdate: 2023/8/27
-photo.33.link: https://www.instagram.com/hamamatsu.chiita/
-photo.33.tags: mofumofu, portrait, sample
-photo.34: ig://Coue0Xjvyjc/m
+photo.32.commitdate: 2021/6/7
+photo.32.link: ig://CKwRtjNBHnW
+photo.32.tags: bamboo, paws, portrait, sample, smile, tongue
+photo.33: cwdc://XdeK8K6ADQT.jpg
+photo.33.author: kojikoji2011
+photo.33.commitdate: 2026/12/28
+photo.33.link: ig://CKwRtjNBHnX
+photo.33.tags: bamboo, bite, paws, portrait, sample, whiskers
+photo.34: cwdc://XdeK8K6ADQU.jpg
 photo.34.author: kojikoji2011
-photo.34.commitdate: 2023/8/27
-photo.34.link: https://www.instagram.com/kojikoji2011/
-photo.34.tags: portrait, sample, tree
-photo.35: ig://Cr9Zo7MS0vS/m
-photo.35.author: resapanlove
-photo.35.commitdate: 2023/6/30
-photo.35.link: https://www.instagram.com/resapanlove/
-photo.35.tags: close-up, portrait, sample, whiskers
+photo.34.commitdate: 2026/12/28
+photo.34.link: ig://CKwRtjNBHnY
+photo.34.tags: bamboo, bite, mofumofu, portrait, sample
+photo.35: cwdc://XgGhqYUADQV.jpg
+photo.35.author: kojikoji2011
+photo.35.commitdate: 2021/6/7
+photo.35.link: ig://CMEdEp6BKfM
+photo.35.tags: peek, sample, whiskers
+photo.36: cwdc://XgGhqYUADQW.jpg
+photo.36.author: kojikoji2011
+photo.36.commitdate: 2026/12/28
+photo.36.link: ig://CMEdEp6BKfN
+photo.36.tags: ear, peek, sample
+photo.37: cwdc://XgGhqYUADQX.jpg
+photo.37.author: kojikoji2011
+photo.37.commitdate: 2026/12/28
+photo.37.link: ig://CMEdEp6BKfO
+photo.37.tags: peek, sample, whiskers
+photo.38: cwdc://XgrONfdADQb.jpg
+photo.38.author: kojikoji2011
+photo.38.commitdate: 2021/6/7
+photo.38.link: ig://CMWzWNehhe5
+photo.38.tags: lips, portrait, sample, smile, tongue
+photo.39: cwdc://XgrONfdADQc.jpg
+photo.39.author: kojikoji2011
+photo.39.commitdate: 2026/12/28
+photo.39.link: ig://CMWzWNehhe6
+photo.39.tags: lips, mofumofu, portrait, sample, techitechi
+photo.40: cwdc://XmjBIVhADQg.jpg
+photo.40.author: kojikoji2011
+photo.40.commitdate: 2021/6/7
+photo.40.link: ig://CPSszoghXK7
+photo.40.tags: peek, sample, whiskers
+photo.41: cwdc://XqaYCqGADQi.jpg
+photo.41.author: kojikoji2011
+photo.41.commitdate: 2021/7/13
+photo.41.link: ig://CROYQyzBiWP
+photo.41.tags: bamboo, bite, close-up, mofumofu, sample, whiskers
+photo.42: cwdc://Xq-x9-_ADQh.jpg
+photo.42.author: kojikoji2011
+photo.42.commitdate: 2021/8/2
+photo.42.link: ig://CRglOdPh4Cv
+photo.42.tags: bamboo, lips, peek, portrait, sample
+photo.43: cwdc://Xwwn1nMADQk.jpg
+photo.43.author: kojikoji2011
+photo.43.commitdate: 2021/10/9
+photo.43.link: ig://CUZgKRWBThk
+photo.43.tags: lips, portrait, sample, smile, tongue, whiskers
+photo.44: cwdc://X2UyZCAADQC.jpg
+photo.44.author: makimaru18
+photo.44.commitdate: 2021/12/30
+photo.44.link: ig://CXLlb-wBfW0
+photo.44.tags: portrait, sample, whiskers
+photo.45: cwdc://X2UyZCAADQD.jpg
+photo.45.author: makimaru18
+photo.45.commitdate: 2026/12/28
+photo.45.link: ig://CXLlb-wBfW1
+photo.45.tags: grape, peek, portrait, sample
+photo.46: cwdc://X2UyZCAADQE.jpg
+photo.46.author: makimaru18
+photo.46.commitdate: 2026/12/28
+photo.46.link: ig://CXLlb-wBfW2
+photo.46.tags: paws, portrait, sample, standing, window
+photo.47: cwdc://X2UyZCAADQF.jpg
+photo.47.author: makimaru18
+photo.47.commitdate: 2026/12/28
+photo.47.link: ig://CXLlb-wBfW3
+photo.47.tags: keeper, paws, portrait, sample, whiskers
+photo.48: cwdc://YFKMV2QADQB.jpg
+photo.48.author: hamamatsu.chiita
+photo.48.commitdate: 2022/6/21
+photo.48.link: ig://CemSaY4Bz3P
+photo.48.tags: close-up, ear, portrait, sample, smile, tongue, whiskers
+photo.49: cwdc://YFKMV2QADQC.jpg
+photo.49.author: hamamatsu.chiita
+photo.49.commitdate: 2026/12/28
+photo.49.link: ig://CemSaY4Bz3Q
+photo.49.tags: close-up, ear, mofumofu, portrait, sample, smile, tongue, whiskers
+photo.50: cwdc://YJpMN1eADQE.webp
+photo.50.author: kojikoji2011
+photo.50.commitdate: 2022/8/5
+photo.50.link: ig://Cg1yWYfPUr0
+photo.50.tags: lips, portrait, sample, whiskers
+photo.51: cwdc://YJpMN1eADQF.webp
+photo.51.author: kojikoji2011
+photo.51.commitdate: 2026/12/28
+photo.51.link: ig://Cg1yWYfPUr1
+photo.51.tags: close-up, lips, portrait, sample, whiskers
+photo.52: cwdc://YMsjTCCADQM.webp
+photo.52.author: kojikoji2011
+photo.52.commitdate: 2022/10/7
+photo.52.link: ig://CiXd4-xJPi1
+photo.52.tags: apple time, paws, portrait, sample, smile, whiskers
+photo.53: cwdc://YNUvur5ADQL.webp
+photo.53.author: kojikoji2011
+photo.53.commitdate: 2022/10/13
+photo.53.link: ig://CirkGzsvNcf
+photo.53.tags: blink, paws, portrait, sample, tongue
+photo.54: cwdc://YPwxbu6ADQN.webp
+photo.54.author: kojikoji2011
+photo.54.commitdate: 2026/12/28
+photo.54.link: ig://Cj5k9VNBpjL
+photo.54.tags: ear, lips, portrait, sample, whiskers, wink
+photo.55: cwdc://YP82wfnADQA.webp
+photo.55.author: miis_98
+photo.55.commitdate: 2026/12/28
+photo.55.link: ig://Cj_nntjhucN
+photo.55.tags: ear, portrait, sample, tongue, whiskers
+photo.56: cwdc://YP82wfnADQB.webp
+photo.56.author: miis_98
+photo.56.commitdate: 2026/12/28
+photo.56.link: ig://Cj_nntjhucO
+photo.56.tags: apple time, lips, mofumofu, paws, portrait, sample, whiskers
+photo.57: cwdc://YSFhXtsADQA.webp
+photo.57.author: fetorus_mami
+photo.57.commitdate: 2026/12/28
+photo.57.link: ig://ClD87UmPpL7
+photo.57.tags: toys
+photo.58: cwdc://YSFhXtsADQB.webp
+photo.58.author: fetorus_mami
+photo.58.commitdate: 2026/12/28
+photo.58.link: ig://ClD87UmPpL8
+photo.58.tags: ear, sample, toys
+photo.59: cwdc://YSpS0YeADQB.jpg
+photo.59.author: daniele.tokyo
+photo.59.commitdate: 2023/1/20
+photo.59.link: ig://ClV1pp_P12A
+photo.59.tags: sample, tree, whiskers
+photo.60: cwdc://YSpS0YeADQC.jpg
+photo.60.author: daniele.tokyo
+photo.60.commitdate: 2026/12/28
+photo.60.link: ig://ClV1pp_P12B
+photo.60.tags: sample, tree, whiskers
+photo.61: cwdc://YUA9ZjLADQA.webp
+photo.61.author: re_ichimaru
+photo.61.commitdate: 2023/3/11
+photo.61.link: ig://CmBq8PVvx_T
+photo.61.tags: ear, portrait, sample, smile, tongue
+photo.62: cwdc://YUA9ZjLADQB.webp
+photo.62.author: re_ichimaru
+photo.62.commitdate: 2026/12/28
+photo.62.link: ig://CmBq8PVvx_U
+photo.62.tags: laying down, paws, portrait, sample, sleeping
+photo.63: cwdc://YUA9ZjLADQC.webp
+photo.63.author: re_ichimaru
+photo.63.commitdate: 2026/12/28
+photo.63.link: ig://CmBq8PVvx_V
+photo.63.tags: lips, mofumofu, portrait, sample, tail, tongue, whiskers
+photo.64: cwdc://YVOxKxWADQY.webp
+photo.64.author: kojikoji2011
+photo.64.commitdate: 2023/3/9
+photo.64.link: ig://Cmok02bPrkk
+photo.64.tags: bamboo, lips, portrait, sample, tree
+photo.65: cwdc://YVOxKxWADQZ.webp
+photo.65.author: kojikoji2011
+photo.65.commitdate: 2026/12/28
+photo.65.link: ig://Cmok02bPrkl
+photo.65.tags: bamboo, close-up, lips, portrait, sample
+photo.66: cwdc://YVOxKxWADQa.webp
+photo.66.author: kojikoji2011
+photo.66.commitdate: 2026/12/28
+photo.66.link: ig://Cmok02bPrkm
+photo.66.tags: bamboo, portrait, sample, techitechi, whiskers
+photo.67: cwdc://YY9We8SADQE.jpg
+photo.67.author: hamamatsu.chiita
+photo.67.commitdate: 2023/8/27
+photo.67.link: ig://Cof3e75B3sj
+photo.67.tags: close-up, mofumofu, portrait, sample
+photo.68: cwdc://YY9We8SADQF.jpg
+photo.68.author: hamamatsu.chiita
+photo.68.commitdate: 2026/12/28
+photo.68.link: ig://Cof3e75B3sk
+photo.68.tags: mofumofu, portrait, sample
+photo.69: cwdc://YY9We8SADQG.jpg
+photo.69.author: hamamatsu.chiita
+photo.69.commitdate: 2026/12/28
+photo.69.link: ig://Cof3e75B3sl
+photo.69.tags: bamboo, mofumofu, portrait, sample, tongue
+photo.70: cwdc://YY9We8SADQH.jpg
+photo.70.author: hamamatsu.chiita
+photo.70.commitdate: 2026/12/28
+photo.70.link: ig://Cof3e75B3sm
+photo.70.tags: bamboo, mofumofu, portrait, sample, techitechi
+photo.71: cwdc://YY9We8SADQI.jpg
+photo.71.author: hamamatsu.chiita
+photo.71.commitdate: 2026/12/28
+photo.71.link: ig://Cof3e75B3sn
+photo.71.tags: bamboo, mofumofu, portrait, sample
+photo.72: cwdc://YY9We8SADQJ.jpg
+photo.72.author: hamamatsu.chiita
+photo.72.commitdate: 2026/12/28
+photo.72.link: ig://Cof3e75B3so
+photo.72.tags: close-up, mofumofu, portrait, sample, techitechi
+photo.73: cwdc://YY9We8SADQK.jpg
+photo.73.author: hamamatsu.chiita
+photo.73.commitdate: 2026/12/28
+photo.73.link: ig://Cof3e75B3sp
+photo.73.tags: close-up, mofumofu, portrait, sample, techitechi
+photo.74: cwdc://YZalJznADQd.webp
+photo.74.author: kojikoji2011
+photo.74.commitdate: 2023/8/27
+photo.74.link: ig://Coue0Xjvyjc
+photo.74.tags: portrait, sample, tree, whiskers
+photo.75: cwdc://YZalJznADQe.webp
+photo.75.author: kojikoji2011
+photo.75.commitdate: 2026/12/28
+photo.75.link: ig://Coue0Xjvyjd
+photo.75.tags: portrait, sample
+photo.76: cwdc://YZalJznADQf.webp
+photo.76.author: kojikoji2011
+photo.76.commitdate: 2026/12/28
+photo.76.link: ig://Coue0Xjvyje
+photo.76.tags: portrait, sample
+photo.77: cwdc://YZ49mH8ADQA.jpg
+photo.77.author: apple_jasmine33
+photo.77.commitdate: 2026/12/28
+photo.77.link: ig://Co9rChuPxWL
+photo.77.tags: bamboo, sample, tongue
+photo.78: cwdc://YZ49mH8ADQB.jpg
+photo.78.author: apple_jasmine33
+photo.78.commitdate: 2026/12/28
+photo.78.link: ig://Co9rChuPxWM
+photo.78.tags: peek, sample
+photo.79: cwdc://YaNaQblADQL.jpg
+photo.79.author: hamamatsu.chiita
+photo.79.commitdate: 2026/12/28
+photo.79.link: ig://CpH5XrivxRH
+photo.79.tags: bamboo, close-up, portrait, sample, techitechi
+photo.80: cwdc://YfeLSj0ADQM.jpg
+photo.80.author: hamamatsu.chiita
+photo.80.commitdate: 2026/12/28
+photo.80.link: ig://CrwR4vqBu-n
+photo.80.tags: close-up, laying down, mofumofu, portrait, sample, sleeping, whiskers
+photo.81: cwdc://Yf4ay64ADQA.webp
+photo.81.author: resapanlove
+photo.81.commitdate: 2023/6/30
+photo.81.link: ig://Cr9Zo7MS0vS
+photo.81.tags: close-up, portrait, sample, techitechi, whiskers
+photo.82: cwdc://Yf4ay64ADQB.webp
+photo.82.author: resapanlove
+photo.82.commitdate: 2026/12/28
+photo.82.link: ig://Cr9Zo7MS0vT
+photo.82.tags: apple time, bite, close-up, paws, portrait
+photo.83: cwdc://Yf4ay64ADQC.webp
+photo.83.author: resapanlove
+photo.83.commitdate: 2026/12/28
+photo.83.link: ig://Cr9Zo7MS0vU
+photo.83.tags: ear, laying down, portrait, sample, sleeping
+photo.84: cwdc://Yjy8DkpADQj.jpg
+photo.84.author: kojikoji2011
+photo.84.commitdate: 2026/12/28
+photo.84.link: ig://Ct6qRQEvZYu
+photo.84.tags: peek, portrait, sample
+photo.85: cwdc://YoUlRNwADQN.jpg
+photo.85.author: hamamatsu.chiita
+photo.85.commitdate: 2026/12/28
+photo.85.link: ig://CwLe4EoBLYJ
+photo.85.tags: laying down, portrait, sample
+photo.86: cwdc://Y-2eElIADQA.jpg
+photo.86.author: hamamatsu.chiita
+photo.86.commitdate: 2026/12/28
+photo.86.link: ig://C7cbRwUBnPl
+photo.86.tags: close-up, ear, mofumofu, portrait, sample, whiskers
+photo.87: cwdc://ZAwtZhWADQC.webp
+photo.87.author: kojikoji2011
+photo.87.commitdate: 2026/12/28
+photo.87.link: ig://C8Zi8ObSfkW
+photo.87.tags: laying down, mofumofu, portrait, sample, whiskers
+photo.88: cwdc://ZHJTy5xADQD.jpg
+photo.88.author: hamamatsu.chiita
+photo.88.commitdate: 2026/12/28
+photo.88.link: ig://C_l2I6ohYtG
+photo.88.tags: portrait, sample, whiskers
+photo.89: cwdc://ZIokOQzADQA.jpg
+photo.89.author: yuredpanda
+photo.89.commitdate: 2026/12/28
+photo.89.link: ig://DAVeWmJyFzE
+photo.89.tags: ear, grooming, paws, portrait
+photo.90: cwdc://ZMVk-mzADQC.webp
+photo.90.author: fetorus_mami
+photo.90.commitdate: 2026/12/28
+photo.90.link: ig://DCL-uxJyK5u
+photo.90.tags: dish, sample, smile, tail
+photo.91: cwdc://ZMVk-mzADQD.webp
+photo.91.author: fetorus_mami
+photo.91.commitdate: 2026/12/28
+photo.91.link: ig://DCL-uxJyK5w
+photo.91.tags: dish, sample, tail
+photo.92: cwdc://ZMVk-mzADQE.webp
+photo.92.author: fetorus_mami
+photo.92.commitdate: 2026/12/28
+photo.92.link: ig://DCL-uxJyK5x
+photo.92.tags: dish, mofumofu, sample
+photo.93: cwdc://ZNyffBrADQD.webp
+photo.93.author: resapanlove
+photo.93.commitdate: 2026/12/28
+photo.93.link: ig://DC6b--lvc7-
+photo.93.tags: laying down, paws, portrait
+photo.94: cwdc://ZNyffBrADQE.webp
+photo.94.author: resapanlove
+photo.94.commitdate: 2026/12/28
+photo.94.link: ig://DC6b--lvc7_
+photo.94.tags: laying down, paws, portrait, sample, sleeping
+photo.95: cwdc://ZNyffBrADQF.webp
+photo.95.author: resapanlove
+photo.95.commitdate: 2026/12/28
+photo.95.link: ig://DC6b--lvc78
+photo.95.tags: laying down, paws, portrait, sample, tongue
+photo.96: cwdc://ZNyffBrADQG.webp
+photo.96.author: resapanlove
+photo.96.commitdate: 2026/12/28
+photo.96.link: ig://DC6b--lvc79
+photo.96.tags: laying down, paws, portrait, tongue, upside-down
+photo.97: cwdc://ZN3sgR8ADQH.webp
+photo.97.author: resapanlove
+photo.97.commitdate: 2026/12/28
+photo.97.link: ig://DC9CfmuBmHa
+photo.97.tags: itchy, paws, portrait, sample, tail
+photo.98: cwdc://ZN3sgR8ADQI.webp
+photo.98.author: resapanlove
+photo.98.commitdate: 2026/12/28
+photo.98.link: ig://DC9CfmuBmHb
+photo.98.tags: paws, portrait, sample, whiskers
+photo.99: cwdc://ZN3sgR8ADQJ.webp
+photo.99.author: resapanlove
+photo.99.commitdate: 2026/12/28
+photo.99.link: ig://DC9CfmuBmHc
+photo.99.tags: close-up, grooming, paws, portrait, sample, tongue, whiskers
+photo.100: cwdc://ZN3sgR8ADQK.webp
+photo.100.author: resapanlove
+photo.100.commitdate: 2026/12/28
+photo.100.link: ig://DC9CfmuBmHd
+photo.100.tags: close-up, portrait, sample, whiskers
+photo.101: cwdc://Z9N2hTEADQO.jpg
+photo.101.author: hamamatsu.chiita
+photo.101.commitdate: 2026/12/28
+photo.101.link: ig://DaoHgHSE1Cc
+photo.101.tags: ear, portrait, sample, whiskers
 species: 2
 studbook.id: 14163
 zoo: 6
