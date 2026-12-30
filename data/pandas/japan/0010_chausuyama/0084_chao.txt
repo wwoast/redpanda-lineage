@@ -31,91 +31,141 @@ photo.3.author: kobastudio
 photo.3.commitdate: 2018/7/29
 photo.3.link: ig://BZe-BiWFtA6
 photo.3.tags: paws, portrait, profile, sample, tree
-photo.4: ig://BaMTZcQAGLX/m
+photo.4: cwdc://V8WOT9AADQA.jpg
 photo.4.author: peek_a_boo00
 photo.4.commitdate: 2020/4/15
-photo.4.link: https://www.instagram.com/peek_a_boo00/
-photo.4.tags: blink
+photo.4.link: ig://BaMTZcQAGLX
+photo.4.tags: blink, sample, whiskers
 photo.5: cwdc://WJXASk_ADQA.jpg
 photo.5.author: hanamaru_redpanda
 photo.5.commitdate: 2020/3/12
 photo.5.link: ig://BgssYwPl0xr
 photo.5.tags: bamboo, portrait, sample, tongue, whiskers
-photo.6: ig://Bh3uNL8n3Af/m
+photo.6: cwdc://WLtD7cZADQA.jpg
 photo.6.author: nashi.cp
 photo.6.commitdate: 2018/7/29
-photo.6.link: https://www.instagram.com/nashi.cp/
-photo.6.tags: portrait, tree
-photo.7: ig://BiZbxaxl3au/m
+photo.6.link: ig://Bh3uNL8n3Af
+photo.6.tags: portrait, sample, tongue, tree, whiskers
+photo.7: cwdc://WMwfD6DADQA.jpg
 photo.7.author: fetorus_mami
 photo.7.commitdate: 2018/7/19
-photo.7.link: https://www.instagram.com/fetorus_mami/
-photo.7.tags: grooming, tree
-photo.8: ig://BkPoLKMFQtY/m
-photo.8.author: 218_yu
-photo.8.commitdate: 2018/7/19
-photo.8.link: https://www.instagram.com/218_yu/
-photo.8.tags: smile, tree
-photo.9: ig://BqqYPKgH_hO/m
-photo.9.author: yakko____
-photo.9.commitdate: 2018/12/6
-photo.9.link: https://www.instagram.com/yakko____/
-photo.9.tags: techitechi, tree
-photo.10: ig://BrxM4WWFsZl/m
-photo.10.author: minatomirai215
-photo.10.commitdate: 2018/12/25
-photo.10.link: https://www.instagram.com/minatomirai215/
-photo.10.tags: apple time, smile
-photo.11: ig://Br0fwOMFp3J/m
-photo.11.author: minatomirai215
-photo.11.commitdate: 2018/12/26
-photo.11.link: https://www.instagram.com/minatomirai215/
-photo.11.tags: laying down
-photo.12: ig://BsQEgeVlkoY/m
-photo.12.author: jas_forever_love
-photo.12.commitdate: 2019/1/7
-photo.12.link: https://www.instagram.com/jas_forever_love/
-photo.12.tags: smile
-photo.13: ig://Bt2dcB7ll4g/m
-photo.13.author: chibi_ras
-photo.13.commitdate: 2019/2/19
-photo.13.link: https://www.instagram.com/chibi_ras/
-photo.13.tags: laying down
-photo.14: ig://B3CevdaB6wJ/m
-photo.14.author: hamiiiii831_
-photo.14.commitdate: 2019/10/10
-photo.14.link: https://www.instagram.com/hamiiiii831_/
-photo.14.tags: laying down, portrait
-photo.15: ig://B6mKEGXBVje/m
-photo.15.author: minatomirai215
-photo.15.commitdate: 2020/4/18
-photo.15.link: https://www.instagram.com/minatomirai215/
-photo.15.tags: mofumofu, portrait, whiskers
-photo.16: ig://B8saIiEBlCD/m
-photo.16.author: kaoru_a358
-photo.16.commitdate: 2020/2/26
-photo.16.link: https://www.instagram.com/kaoru_a358/
-photo.16.tags: nose
-photo.17: ig://B98-GS2hSXI/m
-photo.17.author: craig_craig_craig
-photo.17.commitdate: 2020/3/22
-photo.17.link: https://www.instagram.com/craig_craig_craig/
-photo.17.tags: laying down, paws, portrait
-photo.18: ig://CASQpDZB7rN/m
-photo.18.author: hamiiiii831_
-photo.18.commitdate: 2020/5/23
-photo.18.link: https://www.instagram.com/hamiiiii831_/
-photo.18.tags: videolink
-photo.19: ig://CAjPH60hR12/m
+photo.7.link: ig://BiZbxaxl3au
+photo.7.tags: blink, grooming, paws, tree
+photo.8: cwdc://WMwfD6DADQB.jpg
+photo.8.author: fetorus_mami
+photo.8.commitdate: 2026/12/30
+photo.8.link: ig://BiZbxaxl3av
+photo.8.tags: blink, grooming, paws, tail, tree
+photo.9: cwdc://WMwfD6DADQC.jpg
+photo.9.author: fetorus_mami
+photo.9.commitdate: 2026/12/30
+photo.9.link: ig://BiZbxaxl3aw
+photo.9.tags: blink, grooming, paws, tail, tree
+photo.10: cwdc://WQc33Y4ADQA.jpg
+photo.10.author: 218_yu
+photo.10.commitdate: 2018/7/19
+photo.10.link: ig://BkPoLKMFQtY
+photo.10.tags: sample, smile, tree
+photo.11: ig://BqqYPKgH_hO/m
+photo.11.author: yakko____
+photo.11.commitdate: 2018/12/6
+photo.11.link: https://www.instagram.com/yakko____/
+photo.11.tags: techitechi, tree
+photo.12: cwdc://WfgBRxMADQC.jpg
+photo.12.author: minatomirai215
+photo.12.commitdate: 2018/12/25
+photo.12.link: ig://BrxM4WWFsZl
+photo.12.tags: apple time, paws, portrait, sample, smile, whiskers
+photo.13: cwdc://WfgBRxMADQD.jpg
+photo.13.author: minatomirai215
+photo.13.commitdate: 2026/12/30
+photo.13.link: ig://BrxM4WWFsZm
+photo.13.tags: apple time, portrait, sample, whiskers
+photo.14: cwdc://WfmnBg4ADQB.jpg
+photo.14.author: minatomirai215
+photo.14.commitdate: 2018/12/26
+photo.14.link: ig://Br0fwOMFp3J
+photo.14.tags: laying down, sample, whiskers
+photo.15: ig://BsQEgeVlkoY/m
+photo.15.author: jas_forever_love
+photo.15.commitdate: 2019/1/7
+photo.15.link: https://www.instagram.com/jas_forever_love/
+photo.15.tags: smile
+photo.16: ig://Bt2dcB7ll4g/m
+photo.16.author: chibi_ras
+photo.16.commitdate: 2019/2/19
+photo.16.link: https://www.instagram.com/chibi_ras/
+photo.16.tags: laying down
+photo.17: cwdc://W2Ck__UADQA.jpg
+photo.17.author: hamiiiii831_
+photo.17.commitdate: 2019/10/10
+photo.17.link: ig://B3CevdaB6wJ
+photo.17.tags: laying down, mofumofu, paws, portrait, sample, whiskers
+photo.18: cwdc://W9J7pROADQA.jpg
+photo.18.author: minatomirai215
+photo.18.commitdate: 2020/4/18
+photo.18.link: ig://B6mKEGXBVje
+photo.18.tags: mofumofu, portrait, sample, whiskers
+photo.19: cwdc://XBWbyIoADQA.jpg
 photo.19.author: kaoru_a358
-photo.19.commitdate: 2020/5/27
-photo.19.link: https://www.instagram.com/kaoru_a358/
-photo.19.tags: lips, nose, peek
-photo.20: ig://Co83g3jvScO/m
-photo.20.author: craig_craig_craig
-photo.20.commitdate: 2023/2/26
-photo.20.link: https://www.instagram.com/craig_craig_craig/
-photo.20.tags: laying down, paws, tail
+photo.19.commitdate: 2020/2/26
+photo.19.link: ig://B8saIiEBlCD
+photo.19.tags: close-up, nose, sample
+photo.20: cwdc://XBWbyIoADQB.jpg
+photo.20.author: kaoru_a358
+photo.20.commitdate: 2026/12/30
+photo.20.link: ig://B8saIiEBlCE
+photo.20.tags: close-up, techitechi, tongue
+photo.21: cwdc://XBWbyIoADQC.jpg
+photo.21.author: kaoru_a358
+photo.21.commitdate: 2026/12/30
+photo.21.link: ig://B8saIiEBlCF
+photo.21.tags: apple time, bite, close-up, portrait, whiskers
+photo.22: cwdc://XBWbyIoADQD.jpg
+photo.22.author: kaoru_a358
+photo.22.commitdate: 2026/12/30
+photo.22.link: ig://B8saIiEBlCG
+photo.22.tags: close-up, portrait
+photo.23: cwdc://XD3jtqNADQA.jpg
+photo.23.author: craig_craig_craig
+photo.23.commitdate: 2020/3/22
+photo.23.link: ig://B98-GS2hSXI
+photo.23.tags: laying down, paws, portrait, sample, whiskers
+photo.24: cwdc://XIiIzLSADQB.jpg
+photo.24.author: hamiiiii831_
+photo.24.commitdate: 2020/5/23
+photo.24.link: ig://CASQpDZB7rN
+photo.24.tags: close-up, videolink, whiskers
+photo.25: cwdc://XIiIzLSADQC.jpg
+photo.25.author: hamiiiii831_
+photo.25.commitdate: 2026/12/30
+photo.25.link: ig://CASQpDZB7rQ
+photo.25.tags: close-up, lips, paws
+photo.26: cwdc://XIiIzLSADQD.jpg
+photo.26.author: hamiiiii831_
+photo.26.commitdate: 2026/12/30
+photo.26.link: ig://CASQpDZB7rR
+photo.26.tags: climb, close-up, paws
+photo.27: cwdc://XIiIzLSADQE.jpg
+photo.27.author: hamiiiii831_
+photo.27.commitdate: 2026/12/30
+photo.27.link: ig://CASQpDZB7rS
+photo.27.tags: close-up, whiskers
+photo.28: cwdc://XIiIzLSADQF.jpg
+photo.28.author: hamiiiii831_
+photo.28.commitdate: 2026/12/30
+photo.28.link: ig://CASQpDZB7rT
+photo.28.tags: paws, sample, whiskers
+photo.29: cwdc://XJEFw6JADQE.jpg
+photo.29.author: kaoru_a358
+photo.29.commitdate: 2020/5/27
+photo.29.link: ig://CAjPH60hR12
+photo.29.tags: close-up, lips, nose, peek
+photo.30: cwdc://YZ3WiznADQB.jpg
+photo.30.author: craig_craig_craig
+photo.30.commitdate: 2023/2/26
+photo.30.link: ig://Co83g3jvScO
+photo.30.tags: laying down, paws, portrait, sample, tail, whiskers
 species: 2
 studbook.id: 0680
 zoo: 10
