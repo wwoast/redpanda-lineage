@@ -383,6 +383,7 @@ export const footer = new FooterComponent();
       // new_content.appendChild(kingin)
       // Current memorials
       const memorial_ids = [
+        "panda.93",
         "panda.294",
         "panda.1415",
         "panda.330"
