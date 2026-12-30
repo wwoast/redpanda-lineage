@@ -1,3 +1,17 @@
 [media]
 _id: media.10.anzu-non
 panda.tags: 87, 93
+photo.1: cwdc://YvH8Z9fADQA.jpg
+photo.1.author: chausuyamazoo
+photo.1.commitdate: 2026/12/29
+photo.1.link: ig://CzlKccfv9KO
+photo.1.tags: friends, laying down, tail
+photo.1.tags.87.coordinates: -1, -1
+photo.1.tags.93.coordinates: -1, -1
+photo.2: cwdc://YvH8Z9fADQB.jpg
+photo.2.author: chausuyamazoo
+photo.2.commitdate: 2026/12/29
+photo.2.link: ig://CzlKccfv9KP
+photo.2.tags: friends, laying down, tail, whiskers
+photo.2.tags.87.coordinates: -1, -1
+photo.2.tags.93.coordinates: -1, -1

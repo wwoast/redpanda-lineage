@@ -1,3 +1,11 @@
 [media]
 _id: media.10.anzu-furin-non
 panda.tags: 85, 87, 93
+photo.1: cwdc://YtwUSn3ADQB.jpg
+photo.1.author: chausuyamazoo
+photo.1.commitdate: 2026/12/29
+photo.1.link: ig://Cy5WYxrvDeS
+photo.1.tags: friends, laying down, peek, tail
+photo.1.tags.85.coordinates: -1, -1
+photo.1.tags.87.coordinates: -1, -1
+photo.1.tags.93.coordinates: -1, -1
