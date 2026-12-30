@@ -21,11 +21,11 @@ photo.1.author: no_life_no_zoo
 photo.1.commitdate: 2018/7/29
 photo.1.link: ig://BLuAyd2jyYI
 photo.1.tags: portrait, sample, smile, tail, whiskers
-photo.2: ig://BTfKLtRgRND/m
-photo.2.author: _natsu_panda_
+photo.2: cwdc://Vu774fDADQA.jpg
+photo.2.author: _natsu_panda
 photo.2.commitdate: 2018/7/29
-photo.2.link: https://www.instagram.com/_natsu_panda_/
-photo.2.tags: tail, tree
+photo.2.link: ig://BTfKLtRgRND
+photo.2.tags: blink, paws, peek, tail, tree
 photo.3: cwdc://V67jkJMADQA.jpg
 photo.3.author: kobastudio
 photo.3.commitdate: 2018/7/29
@@ -66,11 +66,11 @@ photo.10.author: 218_yu
 photo.10.commitdate: 2018/7/19
 photo.10.link: ig://BkPoLKMFQtY
 photo.10.tags: sample, smile, tree
-photo.11: ig://BqqYPKgH_hO/m
+photo.11: cwdc://WdSX_ZgADQA.jpg
 photo.11.author: yakko____
 photo.11.commitdate: 2018/12/6
-photo.11.link: https://www.instagram.com/yakko____/
-photo.11.tags: techitechi, tree
+photo.11.link: ig://BqqYPKgH_hO
+photo.11.tags: paws, portrait, sample, techitechi, tree, whiskers
 photo.12: cwdc://WfgBRxMADQC.jpg
 photo.12.author: minatomirai215
 photo.12.commitdate: 2018/12/25
@@ -86,86 +86,101 @@ photo.14.author: minatomirai215
 photo.14.commitdate: 2018/12/26
 photo.14.link: ig://Br0fwOMFp3J
 photo.14.tags: laying down, sample, whiskers
-photo.15: ig://BsQEgeVlkoY/m
+photo.15: cwdc://WgdwiBLADQC.jpg
 photo.15.author: jas_forever_love
 photo.15.commitdate: 2019/1/7
-photo.15.link: https://www.instagram.com/jas_forever_love/
-photo.15.tags: smile
-photo.16: ig://Bt2dcB7ll4g/m
-photo.16.author: chibi_ras
-photo.16.commitdate: 2019/2/19
-photo.16.link: https://www.instagram.com/chibi_ras/
-photo.16.tags: laying down
-photo.17: cwdc://W2Ck__UADQA.jpg
-photo.17.author: hamiiiii831_
-photo.17.commitdate: 2019/10/10
-photo.17.link: ig://B3CevdaB6wJ
-photo.17.tags: laying down, mofumofu, paws, portrait, sample, whiskers
-photo.18: cwdc://W9J7pROADQA.jpg
-photo.18.author: minatomirai215
-photo.18.commitdate: 2020/4/18
-photo.18.link: ig://B6mKEGXBVje
-photo.18.tags: mofumofu, portrait, sample, whiskers
-photo.19: cwdc://XBWbyIoADQA.jpg
-photo.19.author: kaoru_a358
-photo.19.commitdate: 2020/2/26
-photo.19.link: ig://B8saIiEBlCD
-photo.19.tags: close-up, nose, sample
-photo.20: cwdc://XBWbyIoADQB.jpg
-photo.20.author: kaoru_a358
-photo.20.commitdate: 2026/12/30
-photo.20.link: ig://B8saIiEBlCE
-photo.20.tags: close-up, techitechi, tongue
-photo.21: cwdc://XBWbyIoADQC.jpg
-photo.21.author: kaoru_a358
-photo.21.commitdate: 2026/12/30
-photo.21.link: ig://B8saIiEBlCF
-photo.21.tags: apple time, bite, close-up, portrait, whiskers
-photo.22: cwdc://XBWbyIoADQD.jpg
+photo.15.link: ig://BsQEgeVlkoY
+photo.15.tags: close-up, sample, smile, whiskers
+photo.16: cwdc://WgdwiBLADQA.jpg
+photo.16.author: jas_forever_love
+photo.16.commitdate: 2026/12/30
+photo.16.link: ig://BsQEgeVlkoa
+photo.16.tags: peek, window
+photo.17: cwdc://WgdwiBLADQB.jpg
+photo.17.author: jas_forever_love
+photo.17.commitdate: 2026/12/30
+photo.17.link: ig://BsQEgeVlkoZ
+photo.17.tags: laying down, paws, sample, whiskers
+photo.18: cwdc://WjqiZIXADQA.jpg
+photo.18.author: chibi_ras
+photo.18.commitdate: 2019/2/19
+photo.18.link: ig://Bt2dcB7ll4g
+photo.18.tags: laying down, videolink
+photo.19: cwdc://WjqiZIXADQB.jpg
+photo.19.author: chibi_ras
+photo.19.commitdate: 2026/12/30
+photo.19.link: ig://Bt2dcB7ll4h
+photo.19.tags: peek, videolink
+photo.20: cwdc://W2Ck__UADQA.jpg
+photo.20.author: hamiiiii831_
+photo.20.commitdate: 2019/10/10
+photo.20.link: ig://B3CevdaB6wJ
+photo.20.tags: laying down, mofumofu, paws, portrait, sample, whiskers
+photo.21: cwdc://W9J7pROADQA.jpg
+photo.21.author: minatomirai215
+photo.21.commitdate: 2020/4/18
+photo.21.link: ig://B6mKEGXBVje
+photo.21.tags: mofumofu, portrait, sample, whiskers
+photo.22: cwdc://XBWbyIoADQA.jpg
 photo.22.author: kaoru_a358
-photo.22.commitdate: 2026/12/30
-photo.22.link: ig://B8saIiEBlCG
-photo.22.tags: close-up, portrait
-photo.23: cwdc://XD3jtqNADQA.jpg
-photo.23.author: craig_craig_craig
-photo.23.commitdate: 2020/3/22
-photo.23.link: ig://B98-GS2hSXI
-photo.23.tags: laying down, paws, portrait, sample, whiskers
-photo.24: cwdc://XIiIzLSADQB.jpg
-photo.24.author: hamiiiii831_
-photo.24.commitdate: 2020/5/23
-photo.24.link: ig://CASQpDZB7rN
-photo.24.tags: close-up, videolink, whiskers
-photo.25: cwdc://XIiIzLSADQC.jpg
-photo.25.author: hamiiiii831_
+photo.22.commitdate: 2020/2/26
+photo.22.link: ig://B8saIiEBlCD
+photo.22.tags: close-up, nose, sample
+photo.23: cwdc://XBWbyIoADQB.jpg
+photo.23.author: kaoru_a358
+photo.23.commitdate: 2026/12/30
+photo.23.link: ig://B8saIiEBlCE
+photo.23.tags: close-up, techitechi, tongue
+photo.24: cwdc://XBWbyIoADQC.jpg
+photo.24.author: kaoru_a358
+photo.24.commitdate: 2026/12/30
+photo.24.link: ig://B8saIiEBlCF
+photo.24.tags: apple time, bite, close-up, portrait, whiskers
+photo.25: cwdc://XBWbyIoADQD.jpg
+photo.25.author: kaoru_a358
 photo.25.commitdate: 2026/12/30
-photo.25.link: ig://CASQpDZB7rQ
-photo.25.tags: close-up, lips, paws
-photo.26: cwdc://XIiIzLSADQD.jpg
-photo.26.author: hamiiiii831_
-photo.26.commitdate: 2026/12/30
-photo.26.link: ig://CASQpDZB7rR
-photo.26.tags: climb, close-up, paws
-photo.27: cwdc://XIiIzLSADQE.jpg
+photo.25.link: ig://B8saIiEBlCG
+photo.25.tags: close-up, portrait
+photo.26: cwdc://XD3jtqNADQA.jpg
+photo.26.author: craig_craig_craig
+photo.26.commitdate: 2020/3/22
+photo.26.link: ig://B98-GS2hSXI
+photo.26.tags: laying down, paws, portrait, sample, whiskers
+photo.27: cwdc://XIiIzLSADQB.jpg
 photo.27.author: hamiiiii831_
-photo.27.commitdate: 2026/12/30
-photo.27.link: ig://CASQpDZB7rS
-photo.27.tags: close-up, whiskers
-photo.28: cwdc://XIiIzLSADQF.jpg
+photo.27.commitdate: 2020/5/23
+photo.27.link: ig://CASQpDZB7rN
+photo.27.tags: close-up, videolink, whiskers
+photo.28: cwdc://XIiIzLSADQC.jpg
 photo.28.author: hamiiiii831_
 photo.28.commitdate: 2026/12/30
-photo.28.link: ig://CASQpDZB7rT
-photo.28.tags: paws, sample, whiskers
-photo.29: cwdc://XJEFw6JADQE.jpg
-photo.29.author: kaoru_a358
-photo.29.commitdate: 2020/5/27
-photo.29.link: ig://CAjPH60hR12
-photo.29.tags: close-up, lips, nose, peek
-photo.30: cwdc://YZ3WiznADQB.jpg
-photo.30.author: craig_craig_craig
-photo.30.commitdate: 2023/2/26
-photo.30.link: ig://Co83g3jvScO
-photo.30.tags: laying down, paws, portrait, sample, tail, whiskers
+photo.28.link: ig://CASQpDZB7rQ
+photo.28.tags: close-up, lips, paws
+photo.29: cwdc://XIiIzLSADQD.jpg
+photo.29.author: hamiiiii831_
+photo.29.commitdate: 2026/12/30
+photo.29.link: ig://CASQpDZB7rR
+photo.29.tags: climb, close-up, paws
+photo.30: cwdc://XIiIzLSADQE.jpg
+photo.30.author: hamiiiii831_
+photo.30.commitdate: 2026/12/30
+photo.30.link: ig://CASQpDZB7rS
+photo.30.tags: close-up, whiskers
+photo.31: cwdc://XIiIzLSADQF.jpg
+photo.31.author: hamiiiii831_
+photo.31.commitdate: 2026/12/30
+photo.31.link: ig://CASQpDZB7rT
+photo.31.tags: paws, sample, whiskers
+photo.32: cwdc://XJEFw6JADQE.jpg
+photo.32.author: kaoru_a358
+photo.32.commitdate: 2020/5/27
+photo.32.link: ig://CAjPH60hR12
+photo.32.tags: close-up, lips, nose, peek
+photo.33: cwdc://YZ3WiznADQB.jpg
+photo.33.author: craig_craig_craig
+photo.33.commitdate: 2023/2/26
+photo.33.link: ig://Co83g3jvScO
+photo.33.tags: laying down, paws, portrait, sample, tail, whiskers
 species: 2
 studbook.id: 0680
 zoo: 10
