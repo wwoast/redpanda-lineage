@@ -13,45 +13,75 @@ ja.nicknames: none
 ja.othernames: none
 language.order: ja, en
 litter: 92
-photo.1: ig://BQrodxPlIrZ/m
+photo.1: cwdc://VpU4cm_ADQA.jpg
 photo.1.author: rdpnzoo
 photo.1.commitdate: 2018/7/29
-photo.1.link: https://www.instagram.com/rdpnzoo/
-photo.1.tags: tongue
-photo.2: cwdc://VzIzDlGADQA.jpg
-photo.2.author: panda.daisuki
-photo.2.commitdate: 2018/7/19
-photo.2.link: ig://BVllxQTAfgC
-photo.2.tags: close-up, portrait, profile
-photo.3: ig://Bd41giWjH2C/m
-photo.3.author: craig_craig_craig
-photo.3.commitdate: 2018/7/29
-photo.3.link: https://www.instagram.com/craig_craig_craig/
-photo.3.tags: bamboo
-photo.4: ig://BkRCP7fFwOH/m
+photo.1.link: ig://BQrodxPlIrZ
+photo.1.tags: sample, tongue, whiskers
+photo.2: cwdc://VzIX883ADQA.jpg
+photo.2.author: perie1027vivi
+photo.2.commitdate: 2026/12/29
+photo.2.link: ig://BVlYN8Lhow9
+photo.2.tags: paws, portrait, sample, smile, whiskers
+photo.3: cwdc://VzIzDlGADQA.jpg
+photo.3.author: panda.daisuki
+photo.3.commitdate: 2018/7/19
+photo.3.link: ig://BVllxQTAfgC
+photo.3.tags: close-up, portrait, profile
+photo.4: cwdc://VzIzDlGADQB.jpg
 photo.4.author: panda.daisuki
-photo.4.commitdate: 2018/7/19
-photo.4.link: https://www.instagram.com/panda.daisuki/
-photo.4.tags: portrait, tree
-photo.5: http://livedoor.blogimg.jp/maiaitsuki/imgs/8/2/82dba10b.jpg
-photo.5.author: maiatsuki
-photo.5.commitdate: 2018/7/20
-photo.5.link: http://blog.livedoor.jp/maiaitsuki/
-photo.6: cwdc://W-t12AqADQA.jpg
-photo.6.author: hamiiiii831_
-photo.6.commitdate: 2024/3/14
-photo.6.link: ig://B7YHKeFBRp3
-photo.6.tags: portrait, sample, whiskers
-photo.7: ig://CBsizBuh2eK/m
+photo.4.commitdate: 2026/12/29
+photo.4.link: ig://BVllxQTAfgD
+photo.4.tags: paws, portrait, sample, tree, whiskers
+photo.5: cwdc://WDvSiJNADQA.jpg
+photo.5.author: craig_craig_craig
+photo.5.commitdate: 2018/7/29
+photo.5.link: ig://Bd41giWjH2C
+photo.5.tags: bamboo, bite, dish, paws, portrait, whiskers
+photo.6: cwdc://WDvSiJNADQB.jpg
+photo.6.author: craig_craig_craig
+photo.6.commitdate: 2026/12/29
+photo.6.link: ig://Bd41giWjH2D
+photo.6.tags: bamboo, paws, peek, portrait, sample, tail
+photo.7: cwdc://WQfsA7eADQA.jpg
 photo.7.author: panda.daisuki
-photo.7.commitdate: 2020/6/24
-photo.7.link: https://www.instagram.com/panda.daisuki/
-photo.7.tags: paws, portrait, smile, tail, tongue, tree
-photo.8: ig://CtfyFjYv4Wq/m
-photo.8.author: chausuyamazoo
-photo.8.commitdate: 2023/6/25
-photo.8.link: https://www.instagram.com/chausuyamazoo/
-photo.8.tags: itchy, laying down, paws, tail
+photo.7.commitdate: 2018/7/19
+photo.7.link: ig://BkRCP7fFwOH
+photo.7.tags: paws, portrait, sample, tree, whiskers
+photo.8: http://livedoor.blogimg.jp/maiaitsuki/imgs/8/2/82dba10b.jpg
+photo.8.author: maiatsuki
+photo.8.commitdate: 2018/7/20
+photo.8.link: http://blog.livedoor.jp/maiaitsuki/
+photo.9: cwdc://W-t12AqADQA.jpg
+photo.9.author: hamiiiii831_
+photo.9.commitdate: 2024/3/14
+photo.9.link: ig://B7YHKeFBRp3
+photo.9.tags: portrait, sample, whiskers
+photo.10: cwdc://XLWtHH9ADQC.jpg
+photo.10.author: panda.daisuki
+photo.10.commitdate: 2020/6/24
+photo.10.link: ig://CBsizBuh2eK
+photo.10.tags: paws, portrait, sample, smile, tail, tongue, tree
+photo.11: cwdc://Yi9LsLRADQA.jpg
+photo.11.author: chausuyamazoo
+photo.11.commitdate: 2023/6/25
+photo.11.link: ig://CtfyFjYv4Wq
+photo.11.tags: itchy, laying down, paws, sample, tail
+photo.12: cwdc://YqMur1eADQB.jpg
+photo.12.author: chausuyamazoo
+photo.12.commitdate: 2026/12/29
+photo.12.link: ig://CxHjlYfPn4m
+photo.12.tags: apple time, paws, sample, whiskers
+photo.13: cwdc://YqMur1eADQC.jpg
+photo.13.author: chausuyamazoo
+photo.13.commitdate: 2026/12/29
+photo.13.link: ig://CxHjlYfPn4n
+photo.13.tags: apple time, close-up, lips, paws, sample, videolink, whiskers
+photo.14: cwdc://aLD7HSQADQD.jpg
+photo.14.author: chausuyamazoo
+photo.14.commitdate: 2026/12/29
+photo.14.link: ig://DhjJzG4H2CF
+photo.14.tags: laying down, sample, tail, whiskers
 species: 2
 studbook.id: 13151
 zoo: 10
