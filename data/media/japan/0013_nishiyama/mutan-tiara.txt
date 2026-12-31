@@ -84,22 +84,22 @@ photo.12.author: tomo3700
 photo.12.commitdate: 2026/12/31
 photo.12.link: ig://B9iGAI8Be1E
 photo.12.tags: bridge, couple, paws, peek
-photo.12.tags.118.coordinates: -1, -1
-photo.12.tags.120.coordinates: -1, -1
+photo.12.tags.118.coordinates: 490, 350
+photo.12.tags.120.coordinates: 385, 410
 photo.13: cwdc://XGseutTADQD.jpg
 photo.13.author: tomo3700
 photo.13.commitdate: 2026/12/31
 photo.13.link: ig://B_Xbm0Znz_5
 photo.13.tags: bridge, couple, peek
-photo.13.tags.118.coordinates: -1, -1
-photo.13.tags.120.coordinates: -1, -1
+photo.13.tags.118.coordinates: 545, 390
+photo.13.tags.120.coordinates: 280, 375
 photo.14: cwdc://XLMgw6eADQF.jpg
 photo.14.author: leonard_redmof
 photo.14.commitdate: 2026/12/31
 photo.14.link: ig://CBncn6_BDmA
 photo.14.tags: apple time, couple, dish, peek, portrait
-photo.14.tags.118.coordinates: -1, -1
-photo.14.tags.120.coordinates: -1, -1
+photo.14.tags.118.coordinates: 515, 505
+photo.14.tags.120.coordinates: 330, 350
 photo.15: cwdc://Xbrx2p0ADQD.jpg
 photo.15.author: tomo3700
 photo.15.commitdate: 2021/9/23
@@ -140,15 +140,15 @@ photo.20.author: makimaru18
 photo.20.commitdate: 2026/12/31
 photo.20.link: ig://CJ3JnvDhES5
 photo.20.tags: couple, portrait, tree
-photo.20.tags.118.coordinates: -1, -1
-photo.20.tags.120.coordinates: -1, -1
+photo.20.tags.118.coordinates: 235, 355
+photo.20.tags.120.coordinates: 425, 385
 photo.21: cwdc://Xbr6winADQB.jpg
 photo.21.author: makimaru18
 photo.21.commitdate: 2026/12/31
 photo.21.link: ig://CJ3JnvDhES9
 photo.21.tags: bamboo, couple, portrait, whiskers
-photo.21.tags.118.coordinates: -1, -1
-photo.21.tags.120.coordinates: -1, -1
+photo.21.tags.118.coordinates: 600, 340
+photo.21.tags.120.coordinates: 290, 350
 photo.22: cwdc://Y1uvQZdADQA.jpg
 photo.22.author: minato.yokohama4416
 photo.22.commitdate: 2026/12/21
